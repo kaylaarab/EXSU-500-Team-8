@@ -11,7 +11,8 @@ state of the project without reading code.
 | Manuscript | [`8_final_deliverables/Final_report_FINAL.docx`](../8_final_deliverables/Final_report_FINAL.docx), final; PDF and Word source both checked by hand at 8 pages (6 Dec); ready to upload |
 | Final model | CatBoost with Platt calibration plus extra discharge-time features: test AUROC **0.685 (95% CI 0.670-0.701)**, see [`5_results/final_model/`](../5_results/final_model/README.md) (`scripts/31_final_model.py`) |
 | Main model comparison (Table I) | [`5_results/main_models/model_comparison_patient_ci.csv`](../5_results/main_models/model_comparison_patient_ci.csv): logistic regression 0.667, XGBoost 0.673, MLP 0.674, CatBoost 0.677, ensemble 0.678 |
-| Presentation | rebuilt with the 6 Dec numbers (`8_final_deliverables/presentation/`); speaker slots and the recording still to do |
+| Presentation | rebuilt with the 6 Dec numbers; slide 9 is the live interface demo (`8_final_deliverables/presentation/`); speaker slots and the recording still to do |
+| myCourses upload | checklist and files in [`10_myCourses_submission/`](../10_myCourses_submission/README.md) |
 | Interface | v3 (English / French), tests pass; **public** at <https://exsu-500-team-8-readmission.streamlit.app/> since 6 Dec (deployed from larichiu's fork; sync the fork after each merge) |
 | Roles | data lead Siham; modelling leads Siham and Larissa; interface lead Larissa; writing leads Kayla and Magalie (`statements.md`) |
 
