@@ -1,0 +1,458 @@
+TY  - JOUR
+AU  - American Diabetes Association Professional Practice Committee
+TI  - 16. Diabetes Care in the Hospital: Standards of Care in Diabetes—2026
+PY  - 2026
+JO  - Diabetes Care
+VL  - 49
+IS  - Supplement_1
+SP  - S339
+EP  - S355
+DO  - 10.2337/dc26-s016
+N1  - Report reference [1]
+ER  - 
+
+TY  - JOUR
+AU  - Rubin, Daniel J.
+AU  - Gogineni, Preethi
+AU  - Deak, Andrew
+AU  - Vaz, Cherie
+AU  - Watts, Samantha
+AU  - Recco, Dominic
+AU  - Dillard, Felicia
+AU  - Wu, Jingwei
+AU  - Karunakaran, Abhijana
+AU  - Kondamuri, Neil
+AU  - Zhao, Huaqing
+AU  - Naylor, Mary D.
+AU  - Golden, Sherita H.
+AU  - Allen, Shaneisha
+TI  - The Diabetes Transition of Hospital Care (DiaTOHC) Pilot Study: A Randomized Controlled Trial of an Intervention Designed to Reduce Readmission Risk of Adults with Diabetes
+PY  - 2022
+JO  - Journal of Clinical Medicine
+VL  - 11
+IS  - 6
+SP  - 1471
+DO  - 10.3390/jcm11061471
+N1  - Report reference [2]
+ER  - 
+
+TY  - JOUR
+AU  - Emi-Johnson, Oluwabukola G
+AU  - Nkrumah, Kwame J
+TI  - Predicting 30-Day Hospital Readmission in Patients With Diabetes Using Machine Learning on Electronic Health Record Data
+PY  - 2025
+JO  - Cureus
+VL  - 17
+IS  - 4
+SP  - e82437
+DO  - 10.7759/cureus.82437
+N1  - Report reference [3]
+ER  - 
+
+TY  - JOUR
+AU  - Tan, Juntao
+AU  - He, Yuxin
+AU  - Zhang, Zhengyu
+AU  - Liu, Jiaxiu
+AU  - Du, Jinglong
+AU  - Zhao, Wenlong
+AU  - Liu, Yanbing
+TI  - Derivation and Validation of Prediction Models for Prolonged Length of Stay and 30‐Day Readmission in Elderly Patients With Type 2 Diabetes Mellitus: A Multicenter Study
+PY  - 2025
+JO  - Journal of Diabetes Research
+VL  - 2025
+IS  - 1
+SP  - 3148242
+DO  - 10.1155/jdr/3148242
+N1  - Report reference [4]
+ER  - 
+
+TY  - ELEC
+AU  - Sarthak
+AU  - Shukla, Shikhar
+AU  - Tripathi, Surya Prakash
+TI  - EmbPred30: Assessing 30-days Readmission for Diabetic Patients using Categorical Embeddings
+PY  - 2020
+PB  - arXiv
+M1  - arXiv:2002.11215
+DO  - 10.48550/ARXIV.2002.11215
+N1  - Report reference [5]
+ER  - 
+
+TY  - JOUR
+AU  - Collins, Gary S
+AU  - Moons, Karel G M
+AU  - Dhiman, Paula
+AU  - Riley, Richard D
+AU  - Beam, Andrew L
+AU  - Van Calster, Ben
+AU  - Ghassemi, Marzyeh
+AU  - Liu, Xiaoxuan
+AU  - Reitsma, Johannes B
+AU  - van Smeden, Maarten
+AU  - Boulesteix, Anne-Laure
+AU  - Camaradou, Jennifer Catherine
+AU  - Celi, Leo Anthony
+AU  - Denaxas, Spiros
+AU  - Denniston, Alastair K
+AU  - Glocker, Ben
+AU  - Golub, Robert M
+AU  - Harvey, Hugh
+AU  - Heinze, Georg
+AU  - Hoffman, Michael M
+AU  - Kengne, André Pascal
+AU  - Lam, Emily
+AU  - Lee, Naomi
+AU  - Loder, Elizabeth W
+AU  - Maier-Hein, Lena
+AU  - Mateen, Bilal A
+AU  - McCradden, Melissa D
+AU  - Oakden-Rayner, Lauren
+AU  - Ordish, Johan
+AU  - Parnell, Richard
+AU  - Rose, Sherri
+AU  - Singh, Karandeep
+AU  - Wynants, Laure
+AU  - Logullo, Patricia
+TI  - TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods
+PY  - 2024
+JO  - BMJ
+VL  - 385
+SP  - e078378
+DO  - 10.1136/bmj-2023-078378
+N1  - Report reference [6]
+ER  - 
+
+TY  - JOUR
+AU  - Guo, Changfeng
+AU  - Zhou, Haoran
+AU  - Pires, Ivan Miguel
+AU  - Coelho, Paulo Jorge
+AU  - Tong, Runzhe
+AU  - Farid, Farnaz
+TI  - Towards an explainable machine learning model to reduce readmission risks for diabetes patients
+PY  - 2025
+JO  - Informatics in Medicine Unlocked
+VL  - 58
+SP  - 101686
+DO  - 10.1016/j.imu.2025.101686
+N1  - Report reference [7]
+ER  - 
+
+TY  - JOUR
+AU  - Liu, Vincent B.
+AU  - Sue, Laura Y.
+AU  - Wu, Yingnian
+TI  - Comparison of machine learning models for predicting 30-day readmission rates for patients with diabetes
+PY  - 2024
+JO  - Journal of Medical Artificial Intelligence
+VL  - 7
+SP  - 23
+DO  - 10.21037/jmai-24-70
+N1  - Report reference [8]
+ER  - 
+
+TY  - JOUR
+AU  - Strack, Beata
+AU  - DeShazo, Jonathan P.
+AU  - Gennings, Chris
+AU  - Olmo, Juan L.
+AU  - Ventura, Sebastian
+AU  - Cios, Krzysztof J.
+AU  - Clore, John N.
+TI  - Impact of HbA1c Measurement on Hospital Readmission Rates: Analysis of 70,000 Clinical Database Patient Records
+PY  - 2014
+JO  - BioMed Research International
+VL  - 2014
+SP  - 781670
+DO  - 10.1155/2014/781670
+N1  - Report reference [9]
+ER  - 
+
+TY  - JOUR
+AU  - Mishra, Vinaytosh
+AU  - Tanniru, Mohan R.
+AU  - Sreedharan, Jayadevan
+TI  - Prediction of 30-day readmission in diabetes management using Machine learning
+PY  - 2025
+JO  - Computers in Biology and Medicine
+VL  - 195
+SP  - 110616
+DO  - 10.1016/j.compbiomed.2025.110616
+N1  - Report reference [10]
+ER  - 
+
+TY  - JOUR
+AU  - Salim, Safaa Saad
+AU  - Ibrahim, Abdullahi Abdu
+TI  - A Machine Learning Approach for Predicting 30-Day Hospital Readmission in Patients with Diabetes
+PY  - 2026
+JO  - Healthcare
+VL  - 14
+IS  - 9
+SP  - 1185
+DO  - 10.3390/healthcare14091185
+N1  - Report reference [11]
+ER  - 
+
+TY  - JOUR
+AU  - Afridi, Adil Ayaz
+AU  - Usman, Muhammad
+AU  - Rubin, Daniel J.
+AU  - Rana, Muhammad Rizwan Rashid
+TI  - A Robust and Explainable Framework for Predicting Hospital Readmission in Patients with Diabetes
+PY  - 2026
+JO  - Diabetology
+VL  - 7
+IS  - 10
+SP  - 197
+DO  - 10.3390/diabetology7100197
+N1  - Report reference [12]
+ER  - 
+
+TY  - JOUR
+AU  - Huang, Yinan
+AU  - Talwar, Ashna
+AU  - Lin, Ying
+AU  - Aparasu, Rajender R.
+TI  - Machine learning methods to predict 30-day hospital readmission outcome among US adults with pneumonia: analysis of the national readmission database
+PY  - 2022
+JO  - BMC Medical Informatics and Decision Making
+VL  - 22
+IS  - 1
+SP  - 288
+DO  - 10.1186/s12911-022-01995-3
+N1  - Report reference [13]
+ER  - 
+
+TY  - JOUR
+AU  - Chen, Kevin A.
+AU  - Joisa, Chinmaya U.
+AU  - Stitzenberg, Karyn B.
+AU  - Stem, Jonathan
+AU  - Guillem, Jose G.
+AU  - Gomez, Shawn M.
+AU  - Kapadia, Muneera R.
+TI  - Development and Validation of Machine Learning Models to Predict Readmission After Colorectal Surgery
+PY  - 2022
+JO  - Journal of Gastrointestinal Surgery
+VL  - 26
+IS  - 11
+SP  - 2342
+EP  - 2350
+DO  - 10.1007/s11605-022-05443-5
+N1  - Report reference [14]
+ER  - 
+
+TY  - JOUR
+AU  - Maisonnave, Mariano
+AU  - Rajabi, Enayat
+AU  - Taghavi, Majid
+AU  - VanBerkel, Peter
+TI  - Explainable machine learning to identify risk factors for unplanned hospital readmissions in Nova Scotian hospitals
+PY  - 2025
+JO  - Computers in Biology and Medicine
+VL  - 190
+SP  - 110024
+DO  - 10.1016/j.compbiomed.2025.110024
+N1  - Report reference [15]
+ER  - 
+
+TY  - JOUR
+AU  - Steiner, Laura Maria
+AU  - Zwakhalen, Sandra M. G.
+AU  - Bonetti, Loris
+AU  - Hahn, Sabine
+TI  - Development and internal validation of a 30-day readmission risk model for older adults using Swiss electronic health record data: a retrospective cohort study
+PY  - 2026
+JO  - BMC Geriatrics
+VL  - 26
+IS  - 1
+SP  - 846
+DO  - 10.1186/s12877-026-07468-w
+N1  - Report reference [16]
+ER  - 
+
+TY  - JOUR
+AU  - Yau, Fei-Fei Flora
+AU  - Chiu, I-Min
+AU  - Wu, Kuan-Han
+AU  - Cheng, Chi-Yung
+AU  - Lee, Wei-Chieh
+AU  - Chen, Huang-Chung
+AU  - Cheng, Cheng-I
+AU  - Chen, Tien-Yu
+TI  - Machine learning-based prediction of coronary care unit readmission: A multihospital validation study
+PY  - 2024
+JO  - Digital Health
+VL  - 10
+SP  - 20552076241277030
+DO  - 10.1177/20552076241277030
+N1  - Report reference [17]
+ER  - 
+
+TY  - JOUR
+AU  - Saito, Takaya
+AU  - Rehmsmeier, Marc
+TI  - The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets
+PY  - 2015
+JO  - PLoS ONE
+VL  - 10
+IS  - 3
+SP  - e0118432
+DO  - 10.1371/journal.pone.0118432
+N1  - Report reference [18]
+ER  - 
+
+TY  - DATA
+AU  - Clore, John
+AU  - Cios, Krzysztof
+AU  - DeShazo, Jon
+AU  - Strack, Beata
+TI  - Diabetes 130-US Hospitals for Years 1999-2008
+PY  - 2014
+PB  - UCI Machine Learning Repository
+DO  - 10.24432/C5230J
+N1  - Report reference [19]
+ER  - 
+
+TY  - CPAPER
+AU  - Chen, Tianqi
+AU  - Guestrin, Carlos
+TI  - XGBoost: A scalable tree boosting system
+PY  - 2016
+T2  - Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining
+SP  - 785
+EP  - 794
+DO  - 10.1145/2939672.2939785
+N1  - Report reference [20]
+ER  - 
+
+TY  - CPAPER
+AU  - Prokhorenkova, Liudmila
+AU  - Gusev, Gleb
+AU  - Vorobev, Aleksandr
+AU  - Dorogush, Anna Veronika
+AU  - Gulin, Andrey
+TI  - CatBoost: Unbiased boosting with categorical features
+PY  - 2018
+T2  - Advances in Neural Information Processing Systems 31 (NeurIPS 2018)
+SP  - 6638
+EP  - 6648
+UR  - https://proceedings.neurips.cc/paper/2018/hash/14491b756b3a51daac41c24863285549-Abstract.html
+N1  - Report reference [21]
+ER  - 
+
+TY  - JOUR
+AU  - van Walraven, C.
+AU  - Dhalla, I. A.
+AU  - Bell, C.
+AU  - Etchells, E.
+AU  - Stiell, I. G.
+AU  - Zarnke, K.
+AU  - Austin, P. C.
+AU  - Forster, A. J.
+TI  - Derivation and validation of an index to predict early death or unplanned readmission after discharge from hospital to the community
+PY  - 2010
+JO  - Canadian Medical Association Journal
+VL  - 182
+IS  - 6
+SP  - 551
+EP  - 557
+DO  - 10.1503/cmaj.091117
+N1  - Report reference [22]
+ER  - 
+
+TY  - JOUR
+AU  - Charlson, Mary E.
+AU  - Pompei, Peter
+AU  - Ales, Kathy L.
+AU  - MacKenzie, C.Ronald
+TI  - A new method of classifying prognostic comorbidity in longitudinal studies: Development and validation
+PY  - 1987
+JO  - Journal of Chronic Diseases
+VL  - 40
+IS  - 5
+SP  - 373
+EP  - 383
+DO  - 10.1016/0021-9681(87)90171-8
+N1  - Report reference [23]
+ER  - 
+
+TY  - CPAPER
+AU  - Lundberg, Scott M.
+AU  - Lee, Su-In
+TI  - A unified approach to interpreting model predictions
+PY  - 2017
+T2  - Advances in Neural Information Processing Systems 30 (NeurIPS 2017)
+SP  - 4765
+EP  - 4774
+UR  - https://proceedings.neurips.cc/paper/2017/hash/8a20a8621978632d76c43dfd28b67767-Abstract.html
+N1  - Report reference [24]
+ER  - 
+
+TY  - JOUR
+AU  - Vickers, Andrew J.
+AU  - Elkin, Elena B.
+TI  - Decision Curve Analysis: A Novel Method for Evaluating Prediction Models
+PY  - 2006
+JO  - Medical Decision Making
+VL  - 26
+IS  - 6
+SP  - 565
+EP  - 574
+DO  - 10.1177/0272989x06295361
+N1  - Report reference [25]
+ER  - 
+
+TY  - JOUR
+AU  - Chawla, N. V.
+AU  - Bowyer, K. W.
+AU  - Hall, L. O.
+AU  - Kegelmeyer, W. P.
+TI  - SMOTE: Synthetic Minority Over-sampling Technique
+PY  - 2002
+JO  - Journal of Artificial Intelligence Research
+VL  - 16
+SP  - 321
+EP  - 357
+DO  - 10.1613/jair.953
+N1  - Report reference [26]
+ER  - 
+
+TY  - ELEC
+AU  - Chowdhury, Sayeed Shafayet
+AU  - Jahan, Nusrat
+AU  - Mukhopadhyay, Snehasis
+AU  - Fang, Shiaofen
+AU  - Ramakrishnan, Vijay R.
+TI  - The Ceiling Is in the Channel: Auditing Learner Gaps and Measurement Frontiers in Clinical Prediction
+PY  - 2026
+PB  - arXiv
+M1  - arXiv:2609.01909
+DO  - 10.48550/ARXIV.2609.01909
+N1  - Report reference [27]
+ER  - 
+
+TY  - CPAPER
+AU  - Grinsztajn, Léo
+AU  - Oyallon, Edouard
+AU  - Varoquaux, Gaël
+TI  - Why do tree-based models still outperform deep learning on typical tabular data?
+PY  - 2022
+T2  - Advances in Neural Information Processing Systems 35 (NeurIPS 2022), Datasets and Benchmarks Track
+UR  - https://proceedings.neurips.cc/paper_files/paper/2022/hash/0378c7692da36807bdec87ab043cdadc-Abstract-Datasets_and_Benchmarks.html
+N1  - Report reference [28]
+ER  - 
+
+TY  - JOUR
+AU  - Gupta, Amit Kumar
+AU  - Choudhary, Arun
+TI  - Benchmarking machine learning classifiers for hospital readmission prediction in diabetes care
+PY  - 2026
+JO  - Genetics and Molecular Research
+VL  - 25
+IS  - 11s
+UR  - https://geneticsmr.com/index.php/gmr/article/view/2444
+N1  - Report reference [29]
+ER  - 
