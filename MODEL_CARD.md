@@ -1,13 +1,14 @@
 # Model card: 30-day readmission risk for diabetic inpatients
 
 **Status:** research prototype for EXSU 500 (Fall 2026, Team 8). **Not a medical device. Not for clinical use.**
-**Last updated:** 2026-11-10 · Code: this repository · Licence: MIT (code); dataset CC BY 4.0, not included.
+**Last updated:** 2026-12-06 · Code: this repository · Licence: MIT (code); dataset CC BY 4.0, not included.
 
-**Note:** this card describes the model actually deployed in `7_interface/` (CatBoost, AUROC 0.677). A stacked meta-learner and a wider-tuned CatBoost were also tried (post-midterm); on the correctly cleaned cohort neither improvement is statistically significant over this deployed model (paired bootstrap CIs cross zero) — see `5_results/model_variations_log.md` stage 8 for the full comparison and the correction history.
+**Note:** this card describes the model actually deployed in `7_interface/` (CatBoost, AUROC 0.677). A stacked meta-learner and a wider-tuned CatBoost were also tried in later refinement experiments; on the correctly cleaned cohort neither improvement is statistically significant over this deployed model (paired bootstrap CIs cross zero) — see `5_results/model_variations_log.md` stage 8 for the full comparison and the correction history.
 
 ## Model
 - **Task:** binary classification: will a diabetic inpatient be readmitted to hospital within 30 days of discharge, using information known at discharge.
 - **Model:** CatBoost gradient boosting (depth 4, learning rate 0.1, early stopping on validation), with class weighting for the 11% positive rate, followed by Platt calibration fitted on the validation set so the output is a probability. Built by `scripts/17_build_demo_model.py`; saved in `7_interface/model/`.
+- **Feature-set choice:** keeping `payer_code` and `medical_specialty` was first decided on the test set (log E27, +0.008 AUROC). Re-checked on the validation set only (`scripts/23_validation_feature_check.py`): +0.006 AUROC (paired patient-level bootstrap 95% CI +0.0025 to +0.0095), so the feature set and the deployed model are unchanged.
 - **Inputs (48 features):** age band, sex, race, payer, admitting specialty, admission type and source, discharge destination, length of stay, counts of lab tests, procedures, medications and diagnoses, prior-year inpatient/outpatient/emergency visits, HbA1c and glucose results, 23 medication fields and change flags, three diagnosis groups, and three derived features.
 - **Output:** a risk percentage, a band (low under 8.2%, moderate, high from 16.1%, set on validation quantiles), and SHAP contributions for one patient.
 
