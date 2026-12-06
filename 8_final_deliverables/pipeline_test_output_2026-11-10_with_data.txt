@@ -1,0 +1,18 @@
+============================= test session starts =============================
+platform win32 -- Python 3.11.9, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\PC\AppData\Local\Programs\Python\Python311\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\PC\OneDrive - McGill University\Desktop\EXSU500 AI IN MEDICINE FUNDAMENTALS\Team Project\Diabetics Dataset
+plugins: anyio-4.12.1
+collecting ... collected 9 items
+
+8_final_deliverables/test_pipeline_integrity.py::test_splits_exist_and_are_nonempty PASSED [ 11%]
+8_final_deliverables/test_pipeline_integrity.py::test_no_patient_overlap_between_splits PASSED [ 22%]
+8_final_deliverables/test_pipeline_integrity.py::test_split_sizes_match_model_card PASSED [ 33%]
+8_final_deliverables/test_pipeline_integrity.py::test_death_hospice_excluded PASSED [ 44%]
+8_final_deliverables/test_pipeline_integrity.py::test_target_is_binary PASSED [ 55%]
+8_final_deliverables/test_pipeline_integrity.py::test_model_loads PASSED [ 66%]
+8_final_deliverables/test_pipeline_integrity.py::test_model_predicts_in_valid_range PASSED [ 77%]
+8_final_deliverables/test_pipeline_integrity.py::test_model_output_responds_to_known_risk_factors PASSED [ 88%]
+8_final_deliverables/test_pipeline_integrity.py::test_local_data_schema_matches_deployed_model PASSED [100%]
+
+============================== 9 passed in 1.93s ==============================

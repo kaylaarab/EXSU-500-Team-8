@@ -5,14 +5,16 @@ draft, with the role table built from the commit history, is in [`archive/statem
 versions before the CRediT updates are [`archive/statements_before_CRediT_update.md`](archive/statements_before_CRediT_update.md) and
 [`archive/statements_before_writing_role_update.md`](archive/statements_before_writing_role_update.md) and
 [`archive/statements_before_validation_and_data_role_update.md`](archive/statements_before_validation_and_data_role_update.md) and
-[`archive/statements_before_Siham_conceptualization.md`](archive/statements_before_Siham_conceptualization.md).
+[`archive/statements_before_Siham_conceptualization.md`](archive/statements_before_Siham_conceptualization.md) and
+[`archive/statements_before_AI_interface_and_CRediT_order_update.md`](archive/statements_before_AI_interface_and_CRediT_order_update.md)
+(before the CRediT lines were put in author order and "the interface" was added to the AI statement).
 
 ## CRediT contribution statement
 
 - **Kayla Arab:** Conceptualization, Investigation, Project administration, Writing original draft, Writing review & editing.
-- **Magalie Achim:** Conceptualization, Investigation, Writing original draft, Writing review & editing.
 - **Siham Khaldoun:** Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Software, Visualization,
   Writing review & editing.
+- **Magalie Achim:** Conceptualization, Investigation, Writing original draft, Writing review & editing.
 - **Larissa Chiu:** Conceptualization, Formal analysis, Project administration, Resources, Software, Validation,
   Visualization, Writing review & editing.
 
@@ -53,8 +55,8 @@ Each line was compared with the commit history (`git log --all --no-merges --aut
 The authors used ChatGPT (OpenAI, GPT-6) to assist with scientific writing, language editing, and reference
 identification for the manuscript text. Claude (Anthropic; Sonnet 5, Sonnet 5.5 and Opus 5.5) was used for data
 preprocessing, model development and evaluation, statistical analyses (bootstrap CIs, calibration, SHAP,
-decision-curve, subgroup fairness, leakage demonstration), the automated test suite, checking the manuscript's
-numbers and references against the code, manuscript formatting, and the presentation deck. All generated content
+decision-curve, subgroup fairness, leakage demonstration), the automated test suite, the interface, checking the
+manuscript's numbers and references against the code, manuscript formatting, and the presentation deck. All generated content
 and code were reviewed and verified by the authors, who take full responsibility for the accuracy and integrity of
 the submitted work.
 

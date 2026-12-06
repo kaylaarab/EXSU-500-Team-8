@@ -1,17 +1,26 @@
-============================= test session starts =============================
-platform win32 -- Python 3.11.9, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\PC\AppData\Local\Programs\Python\Python311\python.exe
-cachedir: .pytest_cache
-rootdir: C:\Users\PC\OneDrive - McGill University\Desktop\EXSU500 AI IN MEDICINE FUNDAMENTALS\Team Project\Diabetics Dataset
-plugins: anyio-4.12.1
-collecting ... collected 8 items
+# Run 2026-12-06, Python 3.13, packages from 7_interface/requirements.txt (+ pytest), headless
+# Command: python -m pytest 7_interface/test_app.py -v
 
-7_interface/test_app.py::test_loads_without_exception PASSED             [ 12%]
-7_interface/test_app.py::test_disclaimer_shown PASSED                    [ 25%]
-7_interface/test_app.py::test_default_patient_scores PASSED              [ 37%]
-7_interface/test_app.py::test_lower_risk_example_runs PASSED             [ 50%]
-7_interface/test_app.py::test_higher_risk_example_runs PASSED            [ 62%]
-7_interface/test_app.py::test_died_or_hospice_is_not_scored PASSED       [ 75%]
-7_interface/test_app.py::test_race_selectbox_default_matches_config PASSED [ 87%]
-7_interface/test_app.py::test_all_models_table_present PASSED            [100%]
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- <venv>/bin/python
+rootdir: /home/user/EXSU-500-Team-8
+plugins: anyio-4.16.0
+collecting ... collected 15 items
 
-============================== 8 passed in 6.70s ==============================
+7_interface/test_app.py::test_every_string_has_both_languages PASSED     [  6%]
+7_interface/test_app.py::test_loads_and_shows_disclaimer PASSED          [ 13%]
+7_interface/test_app.py::test_default_patient_scores PASSED              [ 20%]
+7_interface/test_app.py::test_examples_land_in_expected_band[example_low-Low risk] PASSED [ 26%]
+7_interface/test_app.py::test_examples_land_in_expected_band[example_high-High risk] PASSED [ 33%]
+7_interface/test_app.py::test_hidden_attributes_not_asked_or_shown PASSED [ 40%]
+7_interface/test_app.py::test_died_or_hospice_not_scored PASSED          [ 46%]
+7_interface/test_app.py::test_french_toggle PASSED                       [ 53%]
+7_interface/test_app.py::test_patient_view_after_check PASSED            [ 60%]
+7_interface/test_app.py::test_worklist_demo_ranks_and_flags PASSED       [ 66%]
+7_interface/test_app.py::test_worklist_validation_reports_bad_rows PASSED [ 73%]
+7_interface/test_app.py::test_how_this_works_stepper PASSED              [ 80%]
+7_interface/test_app.py::test_french_dropdowns_are_translated PASSED     [ 86%]
+7_interface/test_app.py::test_french_tables_and_figures_are_translated PASSED [ 93%]
+7_interface/test_app.py::test_french_subgroup_table PASSED               [100%]
+
+============================== 15 passed in 4.05s ==============================

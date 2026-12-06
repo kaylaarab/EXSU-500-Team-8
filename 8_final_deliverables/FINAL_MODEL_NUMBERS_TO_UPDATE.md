@@ -23,8 +23,8 @@ the source of each number.
 prior-stay history using earlier encounters only; diabetes-drug counts), chosen by validation AUROC (script 26), and a
 shuffled-label negative control (script 31).
 
-**Results, add one sentence:** "In a shuffled-label negative control, test AUROC fell to 0.51 (range 0.48–0.53, five
-seeds), indicating no leakage of outcome information."
+**Results, add one sentence:** "In a shuffled-label negative control, test AUROC fell to 0.51 (range 0.51–0.52, five
+seeds; 0.48–0.53 is the range for the original features), indicating no leakage of outcome information."
 
 **Discussion, optional:** hyperparameter tuning and other model families gave no AUROC gain (`5_results/extended/README.md`,
 script 27); pipelines reporting about 0.80 on this dataset can be reproduced by counting each patient's encounters over
