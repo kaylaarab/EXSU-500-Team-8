@@ -142,10 +142,13 @@ requirements.txt          pinned packages
                           (benchmarking_report.md, EmbPred30 review, sources table, downloaded papers)
 5_results/                all tables and figures; start with model_variations_log.md (every model variation we ran)
 7_interface/              demo web app (Streamlit): risk calculator + results, examples, run steps (local or GitHub Codespaces); private, not deployed, not for clinical use
-8_final_deliverables/     manuscript outline and 7-minute presentation script (drafts)
+8_final_deliverables/     final report (with review) and 7-minute presentation script
 6_project_progress/       PROJECT_STATUS.md (current status + to-dos), progress_log.md, statements.md, CONTRIBUTING.md
 .devcontainer/           one-click GitHub Codespaces setup for the interface
 scripts/                  all code, numbered in run order
+
+archive/ subfolders       superseded drafts and old versions, kept unchanged (2_midterm_report/archive,
+                          5_results/archive, 7_interface/archive, 8_final_deliverables/archive)
 data/                     raw CSV + generated splits (git-ignored; never committed)
 ```
 
@@ -154,9 +157,9 @@ patient-level split) · `02_train_evaluate` (baseline, LogReg, XGBoost) · `03_i
 (SHAP) · `04_deep_learning` (MLP) · `05_catboost` · `06_ensemble` · `07_sensitivity`
 (specialty/payer, first-encounter, patient-level CIs) · `08_trajectory_features` (patient history) ·
 `09_smote_ablation` · `10_hospice_death_ablation` · `11_smote_leakage_demo` ·
-`12_embeddings_tuning` · `13_target_definitions` · `14_combined_targets` · `15_lace_and_comorbidity` · `16_tabular_dl` (RealMLP, TabM, FT-Transformer) · `17_build_demo_model` (final model for the interface) · `18_calibration_subgroups` · `19_learning_curve` · `20_sex_gap` · `21_patient_level_cis` (patient-level confidence intervals for every headline model, `5_results/main_models/README.md`).
+`12_embeddings_tuning` · `13_target_definitions` · `14_combined_targets` · `15_lace_and_comorbidity` · `16_tabular_dl` (RealMLP, TabM, FT-Transformer) · `17_build_demo_model` (final model for the interface) · `18_calibration_subgroups` · `19_learning_curve` · `20_sex_gap` · `21_patient_level_cis` (patient-level confidence intervals for every headline model, `5_results/main_models/README.md`) · `22_stacking_and_wider_search` · `23_validation_feature_check` (payer/specialty choice re-checked on validation only) · `24_clinical_utility` (threshold table, risk bands, clinical impact curve, `5_results/extended/`).
 
-Run order: `00` (optional) then `01` to `06`; `07` to `20` are analyses and the interface model (full list in `3_dataset/dataset_analysis_report.md` section 10). Run all
+Run order: `00` (optional) then `01` to `06`; `07` to `24` are analyses and the interface model (full list in `3_dataset/dataset_analysis_report.md` section 10). Run all
 from the repo root after downloading the data per above and installing the pinned
 `requirements.txt`.
 

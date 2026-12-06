@@ -1,5 +1,5 @@
 """
-Step 23: Clinical-utility reporting for the final model (calibrated CatBoost, the model in 7_interface/).
+Step 24: Clinical-utility reporting for the final model (calibrated CatBoost, the model in 7_interface/).
 
 Adds what comparable papers report and we did not (Salim & Ibrahim 2026; Zhao et al. 2019):
   1. Threshold table at 5-30% predicted risk: sensitivity, specificity, PPV, NPV, patients flagged and
