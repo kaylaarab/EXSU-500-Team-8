@@ -36,9 +36,8 @@ sessions started by Larissa. Each commit that Claude wrote or helped with names 
 
 ## Open for the team
 
-- **Report: sign off `8_final_deliverables/Final_report_FINAL.docx`** (8 pages, clean). Every change behind it is a
-  tracked change in `8_final_deliverables/archive/Final_report_LCcomments.docx` (Larissa's review, then the final-model
-  update by "Claude"), with Larissa's 11 comments. Siham's 2 comments (in `archive/Final report Siham Comments.docx`)
-  appear already handled: the section reference is now "Section V-D", and Table I's model names now wrap between words;
-  check the table in Word.
+- **Report: sign off `8_final_deliverables/Final_report_FINAL.docx`** (8 pages, clean). All 13 review comments are
+  answered in `8_final_deliverables/COMMENT_RESPONSES.md` ([9] removed from the 11% sentence; ADA 14-20% claim
+  confirmed; Siham's two already handled). **Still for the team:** author order, the ChatGPT model name, and a page
+  count check in Word. The full history is in `Final_report_FINAL (tracked changes and comments).docx`.
 - Speaker slots and the recording; the GenAI statement's model versions; the SHAP figure file still explains XGBoost.

@@ -2,6 +2,15 @@
 
 Newest first. One entry per significant piece of work, added when it is finished. The current summary, to-dos and key dates are in [`PROJECT_STATUS.md`](PROJECT_STATUS.md).
 
+## 2026-12-06 (review comments answered)
+
+- **All 13 review comments answered** in `8_final_deliverables/COMMENT_RESPONSES.md` (Siham's 2, Larissa's 11). Two
+  need the team: author order and the ChatGPT model name. ADA Standards of Care Section 16 confirmed for the 14-20%
+  readmission figure.
+- `Final_report_FINAL.docx` updated: [9] removed from the 11% sentence (Larissa's comment 4); still 8 pages. The
+  history file is now `8_final_deliverables/Final_report_FINAL (tracked changes and comments).docx`; the earlier FINAL
+  is in `archive/` as `Final_report_FINAL (before comment answers).docx`.
+
 ## 2026-12-06 (final report combined)
 
 - **One final report.** The final-model update (AUROC 0.685, shuffled-label test, model-tuning sentence, Table I row)

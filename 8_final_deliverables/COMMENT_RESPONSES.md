@@ -1,0 +1,32 @@
+# Answers to the review comments (6 Dec 2026)
+
+The report to submit, [`Final_report_FINAL.docx`](Final_report_FINAL.docx), has every tracked change accepted and
+every comment removed. This file records what each comment asked and how it was settled, so nothing is lost. The same
+report with all tracked changes and Larissa's comments still visible is
+[`Final_report_FINAL (tracked changes and comments).docx`](Final_report_FINAL%20(tracked%20changes%20and%20comments).docx).
+
+**Two items still need the team (not answerable from the repository):** comment 2 (author order) and
+comment 8 (which ChatGPT model). Both are marked **TEAM** below.
+
+## Siham's comments (in `archive/Final report Siham Comments.docx`)
+
+| # | Comment | Answer |
+|---|---|---|
+| S1 | Table I: "the Model column is too narrow, so names wrap mid-word" | **Settled.** Larissa rebuilt Table I on 6 Dec; names now break only between words or at the hyphen ("Stacked meta-learner"). No change needed. |
+| S2 | "Is it F or D???" on "(Section V-F)" in the fairness limitation | **D.** Sex subgroups are in Results, subsection D ("Subgroup performance"). Larissa had already corrected it to "Section V-D". |
+
+## Larissa's comments
+
+| # | Comment | Answer |
+|---|---|---|
+| 2 | Author order: Kayla first here, Siham first on the midterm | **TEAM.** Agree the order before submitting. The clean file keeps the current order (Kayla first). |
+| 3 | Check that ADA Standards of Care Section 16 [1] gives 14-20% and "roughly twice" | **Confirmed.** Section 16 (2024, 2025 and 2026 editions): "For people with diabetes, the hospital readmission rate is between 14% and 20%, which is nearly twice that for people without diabetes." No change needed. |
+| 4 | Remove [9] (Strack, first encounters only) from the 11% sentence | **Done** (tracked deletion by "Claude"). [9] stays in the reference list because it is still cited for HbA1c in Related work, so the numbering does not change. |
+| 5 | Removed the +0.004 from an unsaved scratch run; CI sources listed | Note on an edit already made. **No action.** |
+| 6 | SHAP ranks now come from CatBoost (script 24) | Note. **No action.** The XGBoost SHAP figure in `5_results/main_models` is still not used. |
+| 7 | EmbPred30 article checked (80/20 row split, best AUROC 0.6079) | Note. **No action.** |
+| 8 | Which ChatGPT model was used? | **TEAM.** The statement says "ChatGPT (OpenAI)" with no version; the member who used it should add the model name. |
+| 9 | Reference list rebuilt from DOI records (IEEE CSL) | Note. **No action.** Library in `references/`. |
+| 10 | Length: 8 pages is the maximum; check the PDF page count | **Checked.** `Final_report_FINAL.docx` is **8 pages** in LibreOffice ([preview PDF](Final_report_FINAL%20preview.pdf)), with a few lines to spare on page 8 (repeated text was cut to make room for the final model). Word can lay pages out slightly differently: export to PDF from Word and confirm 8 pages before submitting. |
+| 11 | Table I updated to the 6 Dec re-run | Note. **No action.** The final-model row was added below it. |
+| 12 | Data percentages recomputed on the 99,343-stay cohort | Note. **No action.** |
