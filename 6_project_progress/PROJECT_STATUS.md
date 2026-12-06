@@ -8,7 +8,7 @@ state of the project without reading code.
 
 | Item | Status |
 |---|---|
-| Manuscript | [`8_final_deliverables/Final_report_FINAL.docx`](../8_final_deliverables/Final_report_FINAL.docx), 8 pages, final (CRediT updated 6 Dec evening); export the PDF from Word and confirm 8 pages |
+| Manuscript | [`8_final_deliverables/Final_report_FINAL.docx`](../8_final_deliverables/Final_report_FINAL.docx), final; PDF and Word source both checked by hand at 8 pages (6 Dec); ready to upload |
 | Final model | CatBoost with Platt calibration plus extra discharge-time features: test AUROC **0.685 (95% CI 0.670-0.701)**, see [`5_results/final_model/`](../5_results/final_model/README.md) (`scripts/31_final_model.py`) |
 | Main model comparison (Table I) | [`5_results/main_models/model_comparison_patient_ci.csv`](../5_results/main_models/model_comparison_patient_ci.csv): logistic regression 0.667, XGBoost 0.673, MLP 0.674, CatBoost 0.677, ensemble 0.678 |
 | Presentation | rebuilt with the 6 Dec numbers (`8_final_deliverables/presentation/`); speaker slots and the recording still to do |

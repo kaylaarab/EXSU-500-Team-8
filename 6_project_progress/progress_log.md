@@ -2,6 +2,13 @@
 
 Newest first. One entry per significant piece of work, added when it is finished. The current summary, to-dos and key dates are in [`PROJECT_STATUS.md`](PROJECT_STATUS.md).
 
+## 2026-12-06 (ready to submit)
+
+- Larissa's fork synced; the live app shows the French drop-down fix (checked in a fresh browser).
+- `Final_report_FINAL.pdf` and `Final_report_FINAL.docx` checked by hand: both 8 pages.
+- Left before 11 Dec: record the 7-minute presentation (all four on camera, live interface demo), upload everything
+  on myCourses, peer evaluations.
+
 ## 2026-12-06 (interface: French drop-downs)
 
 - **French drop-downs fixed.** After switching to French, choices already selected (for example "Skilled nursing
