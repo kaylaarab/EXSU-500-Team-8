@@ -26,7 +26,7 @@ Paired differences (same resampled patients for both models):
 - **Why the saved model and not a retrain.** Retraining the same CatBoost settings on macOS arm64 stopped at 308 trees instead of 423 and gave 0.675, so early stopping is not identical across machines. Loading the saved model removes that difference.
 - **MLP and logistic regression moved without any change to their code** (MLP 0.668 to 0.674, logistic regression 0.668 to 0.667). This run used the pinned package versions on a Mac; the October run used another machine. The MLP shift is the size of normal run-to-run variation for a neural network, so the MLP is now tied with CatBoost rather than reliably lower. Only logistic regression stays reliably below CatBoost.
 - **Conclusion:** the boosted models, the ensemble and the MLP are statistically tied (all within 0.004 AUROC of CatBoost); logistic regression is about 0.009 lower. The ensemble weights chosen on validation are now 0.5 XGBoost, 0.5 CatBoost, 0 logistic regression.
-- The final report's Table I still shows the October numbers.
+- Table I in `8_final_deliverables/Final_report_LCcomments_final_model (tracked changes).docx` uses these 6 Dec numbers; Siham's version (`Final report - final model numbers (clean).docx`) still shows the October ones.
 - Test-set probabilities are saved in `data/preds_21_v3.npz` (git-ignored), so the intervals can be recomputed without retraining.
 
 ## Earlier notes (October run)

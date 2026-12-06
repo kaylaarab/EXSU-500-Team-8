@@ -2,6 +2,10 @@
 
 Newest first. One entry per significant piece of work, added when it is finished. The current summary, to-dos and key dates are in [`PROJECT_STATUS.md`](PROJECT_STATUS.md).
 
+## 2026-12-06 (3) (Larissa, with Claude Code)
+- Final-model update added to Larissa's reviewed report as tracked changes: `8_final_deliverables/Final_report_LCcomments_final_model (tracked changes).docx` (13 changes, pictures in `manuscript_changes/LCcomments_version/`). Each change needs team approval in Word.
+- `Final_report_LCcomments_accepted.docx` (its base) moved unchanged to `8_final_deliverables/archive/`.
+
 ## 2026-12-06 (2) (Larissa, with Claude Code)
 
 - **Final model adopted** (`scripts/31_final_model.py`, `5_results/final_model/`): CatBoost plus features known at discharge, AUROC 0.685 (0.670–0.701), +0.008 (0.003–0.014) over the original features; shuffled-label test 0.51, so no leakage. Model tuning (Optuna, focal loss, bagging, stacking) gave no AUROC gain (`5_results/extended/`).

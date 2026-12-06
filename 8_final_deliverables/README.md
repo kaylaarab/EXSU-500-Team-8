@@ -1,11 +1,16 @@
 # 8. Final deliverables (due Fri 11 Dec 2026, 45% of the course grade)
 
 > **Folder layout (updated 6 Dec 2026):** the current manuscript is
-> **two versions of the report, both started from `Final report Siham Comments.docx` on 6 Dec; the team must
-> combine them before submission:**
-> - [`Final_report_LCcomments.docx`](Final_report_LCcomments.docx): Larissa's review as tracked changes and comments;
->   [`Final_report_LCcomments_accepted.docx`](Final_report_LCcomments_accepted.docx) is the same report with every
->   change accepted.
+> **two versions of the report, both started from `Final report Siham Comments.docx` on 6 Dec. Since 6 Dec the
+> LCcomments version also holds the final-model update, so it is the one to finish; Siham's version differs only
+> by her 2 comments, which the team should check before submission:**
+> - **Newest: [`Final_report_LCcomments_final_model (tracked changes).docx`](Final_report_LCcomments_final_model%20(tracked%20changes).docx)**
+>   (6 Dec): Larissa's review with all her changes accepted (her 11 comments kept), plus the final-model update as
+>   **tracked changes by "Claude" that each need to be accepted or rejected** (final model AUROC 0.685 in the Abstract,
+>   Methods, Table I, Results, Discussion, Limitations and Conclusion; shuffled-label test). Pictures of the 13 changes:
+>   [`manuscript_changes/LCcomments_version/`](manuscript_changes/LCcomments_version/README.md).
+>   Larissa's original marked-up review is still [`Final_report_LCcomments.docx`](Final_report_LCcomments.docx); the
+>   accepted copy it was built from is in [`archive/`](archive/README.md).
 > - [`Final report - final model numbers (clean).docx`](Final%20report%20-%20final%20model%20numbers%20(clean).docx):
 >   Siham's reviewed report (her comments kept) with the 6 Dec final-model changes accepted: the adopted final model
 >   (AUROC 0.685), the shuffled-label test, and a Discussion sentence on the model-tuning experiments

@@ -36,8 +36,8 @@ sessions started by Larissa. Each commit that Claude wrote or helped with names 
 
 ## Open for the team
 
-- **Two report versions must be combined.** `Final_report_LCcomments*.docx` (Larissa's review, 6 Dec Table I,
-  rebuilt references) does not yet have the final-model changes; `Final report - final model numbers (clean).docx`
-  has them but still shows the October Table I and the old reference list. The slides use the 6 Dec Table I plus
-  the final model, i.e. what the combined report should say.
+- **Report: finish `Final_report_LCcomments_final_model (tracked changes).docx`.** Added later on 6 Dec: Larissa's
+  accepted review plus the final-model update as 13 tracked changes by "Claude" (pictures in
+  `8_final_deliverables/manuscript_changes/LCcomments_version/`). The team accepts or rejects each change, then checks
+  Siham's 2 comments in `Final report - final model numbers (clean).docx`, the only content not yet in this file.
 - Speaker slots and the recording; the GenAI statement's model versions; the SHAP figure file still explains XGBoost.
