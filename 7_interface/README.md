@@ -7,8 +7,7 @@ shows how the model was built and tested.
 **Course prototype for research and educational purposes. Not a medical device. Not for clinical use.**
 The app shows this notice on every tab. Never enter real patient information.
 
-**Public link:** *not deployed yet.* See [Put it online](#put-it-online-public-link) below. Once it is live,
-put the link here, in the main `README.md` and in the report.
+**Public link: <https://exsu-500-team-8-readmission.streamlit.app/>** (live since 6 Dec 2026; how it is hosted: [Where the public app runs](#where-the-public-app-runs)).
 
 | Screen | For | What it does |
 |---|---|---|
@@ -30,30 +29,33 @@ put the link here, in the main `README.md` and in the report.
   Font License), so the app does not call a font service.
 - **Earlier versions** are kept unchanged in [`archive/`](archive/README.md).
 
-## Put it online (public link)
+## Where the public app runs
 
-The team chose **Streamlit Community Cloud** (free; see decision 4 in
-[`REDESIGN_PROPOSAL.md`](REDESIGN_PROPOSAL.md)). The repository is public, the model ships with it and
-`requirements.txt` sits next to the app, so nothing else needs to change. It has to be done once, by a team
-member, from their own GitHub login:
+The public app is on **Streamlit Community Cloud** (free; decision 4 in [`REDESIGN_PROPOSAL.md`](REDESIGN_PROPOSAL.md))
+at <https://exsu-500-team-8-readmission.streamlit.app/>, deployed on 6 Dec 2026 from **larichiu's fork** of this repository
+(`larichiu/EXSU-500-Team-8`, branch `main`, file `7_interface/app.py`).
 
-1. Go to <https://share.streamlit.io> and sign in with GitHub, using an account with write access to
-   `kaylaarab/EXSU-500-Team-8`.
-2. Click **Create app**, then **Deploy a public app from GitHub**, and fill in:
-   - **Repository:** `kaylaarab/EXSU-500-Team-8`
-   - **Branch:** `main`
-   - **Main file path:** `7_interface/app.py`
-   - **App URL:** the app's own address, for example `exsu500-team8-readmission` →
-     `https://exsu500-team8-readmission.streamlit.app` (pick another name if it is taken)
-   - **Advanced settings → Python version: 3.12.** No secrets are needed.
-3. Click **Deploy** and wait a few minutes for the first build.
-4. Check it: press both example buttons, open each tab, try the worklist demo and switch to French.
-5. Make sure it is public: in the app's **Settings → Sharing**, *Who can view this app* must be
-   **"This app is public and searchable"** (or public by link). Open the URL in a private browser window to confirm.
-6. Put the link at the top of this README, in the main `README.md` and in the report.
+Why a fork: Streamlit only deploys from a repository where the GitHub account is an **admin**
+([Streamlit docs](https://docs.streamlit.io/deploy/streamlit-community-cloud/get-started/connect-your-github-account)).
+This repository belongs to Kayla's personal account, where only the owner is an admin, so a collaborator deploys
+from their own fork.
+
+**After anything is merged into `main` here, update the live app:** open
+<https://github.com/larichiu/EXSU-500-Team-8>, click **Sync fork**, then **Update branch**. Streamlit redeploys
+within about a minute. Until the fork is synced, the live app shows the older version.
+
+To deploy it again from scratch (for example if the fork is deleted):
+1. Fork this repository on GitHub (**Fork**, keep "Copy the `main` branch only").
+2. Go to <https://share.streamlit.io>, **Continue with GitHub**, and authorize Streamlit.
+3. **Create app → Deploy a public app from GitHub**: repository = your fork, branch `main`,
+   main file path `7_interface/app.py`, App URL `exsu-500-team-8-readmission` (only if the old app was deleted;
+   otherwise choose another name). No secrets are needed.
+4. **Deploy**, wait 3–5 minutes, then check both examples, each tab and the French switch, and open the URL in a
+   private browser window to confirm it is public.
 
 Good to know:
-- Every push to `main` updates the app automatically.
+- The first deployment built on Python 3.14 (Streamlit's default) and works; `7_interface/requirements.txt` is the
+  file it installs from.
 - The app goes to sleep after some days without visitors; whoever opens the link next can wake it (about 30 s).
   It must stay reachable until **1 May 2027** for the bonus.
 - Nothing typed or uploaded is stored.
