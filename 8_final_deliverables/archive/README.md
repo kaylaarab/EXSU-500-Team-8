@@ -18,3 +18,4 @@ Nothing was deleted; each file's history is still in git (`git log --follow -- "
 | `Final_report_FINAL (before CRediT update).docx` | Clean report after the final polish, before the CRediT update (Siham: + Formal analysis, Investigation, Visualization, Writing – original draft; Kayla: + Project administration) and the AI-statement heading fix. Moved here unchanged on 6 Dec |
 | `Final_report_FINAL (before writing-role update).docx` | Report after the first CRediT update, before Writing original draft was removed from Siham and Larissa and the dash after "Writing" was dropped. Moved here unchanged on 6 Dec |
 | `Final_report_FINAL (before validation and data-role update).docx` | Report before Validation was removed from Siham and Data curation and Investigation from Larissa. Moved here unchanged on 6 Dec |
+| `Final_report_FINAL (before Siham conceptualization).docx` | Report before Conceptualization was added to Siham's CRediT line. Moved here unchanged on 6 Dec |
