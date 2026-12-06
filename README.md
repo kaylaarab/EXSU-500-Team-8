@@ -117,7 +117,7 @@ What changed and why: [`5_results/main_models/README.md`](5_results/main_models/
 +0.005 to +0.011). Restricting to each patient's first
 encounter gives about 0.652, and patient-history features add about +0.007 (paired 95% CI +0.003 to +0.011).
 
-**Further experiments (all in [`5_results/model_variations_log.md`](5_results/model_variations_log.md), 80 variations; none beats CatBoost reliably):**
+**Further experiments (all in [`5_results/model_variations_log.md`](5_results/model_variations_log.md), 84 variations; none beats CatBoost reliably):**
 tuned MLP 0.674, entity embeddings 0.668, RealMLP 0.669, TabM 0.674, FT-Transformer 0.675 (AUROC); different target definitions and combined targets;
 LACE clinical score alone 0.575 and as an added feature (no gain); SMOTE worse than class weights; adding history features +0.007.
 A learning curve shows boosted trees still gain about +0.005 AUROC per doubling of data (0.640 at 5% to 0.677 at 100%), so the ceiling is soft, not a wall.
@@ -154,9 +154,9 @@ patient-level split) · `02_train_evaluate` (baseline, LogReg, XGBoost) · `03_i
 (SHAP) · `04_deep_learning` (MLP) · `05_catboost` · `06_ensemble` · `07_sensitivity`
 (specialty/payer, first-encounter, patient-level CIs) · `08_trajectory_features` (patient history) ·
 `09_smote_ablation` · `10_hospice_death_ablation` · `11_smote_leakage_demo` ·
-`12_embeddings_tuning` · `13_target_definitions` · `14_combined_targets` · `15_lace_and_comorbidity` · `16_tabular_dl` (RealMLP, TabM, FT-Transformer) · `17_build_demo_model` (final model for the interface) · `18_calibration_subgroups` · `19_learning_curve` · `20_sex_gap` · `21_patient_level_cis` (patient-level confidence intervals for every headline model, `5_results/main_models/README.md`) · `22_stacking_and_wider_search` · `23_validation_feature_check` (payer/specialty choice re-checked on validation only) · `24_shap_stability_and_no_payer` · `25_repeated_grouped_cv` (5 folds x 3 seeds, grouped by patient) · `26_clinical_utility` (threshold table, risk bands, clinical impact curve, `5_results/extended/`).
+`12_embeddings_tuning` · `13_target_definitions` · `14_combined_targets` · `15_lace_and_comorbidity` · `16_tabular_dl` (RealMLP, TabM, FT-Transformer) · `17_build_demo_model` (final model for the interface) · `18_calibration_subgroups` · `19_learning_curve` · `20_sex_gap` · `21_patient_level_cis` (patient-level confidence intervals for every headline model, `5_results/main_models/README.md`) · `22_stacking_and_wider_search` · `23_validation_feature_check` (payer/specialty choice re-checked on validation only) · `24_shap_stability_and_no_payer` · `25_repeated_grouped_cv` (5 folds x 3 seeds, grouped by patient) · `27_figure2_leakage` (redraws the report's Fig. 2 from script 11's results) · `26_clinical_utility` (threshold table, risk bands, clinical impact curve, `5_results/extended/`).
 
-Run order: `00` (optional) then `01` to `06`; `07` to `26` are analyses and the interface model (full list in `3_dataset/dataset_analysis_report.md` section 10). Run all
+Run order: `00` (optional) then `01` to `06`; `07` to `27` are analyses and the interface model (full list in `3_dataset/dataset_analysis_report.md` section 10). Run all
 from the repo root after downloading the data per above and installing the pinned
 `requirements.txt`.
 

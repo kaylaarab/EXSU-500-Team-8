@@ -123,5 +123,5 @@ Checklist before publishing: the notice is visible on both tabs; the default pat
 
 ## Known limits of the interface
 - Unlisted diabetes drugs are assumed "No" (over 99% of training rows), and untouched fields use the training median or mode.
-- Race is an input because it is in the dataset. Performance by race, age and sex has not yet been audited, so do not read the output as fair across groups.
+- Race is an input because it is in the dataset. Performance by race, age and sex was audited (`5_results/evaluation/`): sensitivity is lower for men than for women (0.52 vs 0.62) and AUROC falls with age, so do not read the output as equally reliable across groups.
 - The calibrated percentage is only as good as a model with AUROC about 0.68.

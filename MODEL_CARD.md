@@ -9,7 +9,7 @@
 - **Task:** binary classification: will a diabetic inpatient be readmitted to hospital within 30 days of discharge, using information known at discharge.
 - **Model:** CatBoost gradient boosting (depth 4, learning rate 0.1, early stopping on validation), with class weighting for the 11% positive rate, followed by Platt calibration fitted on the validation set so the output is a probability. Built by `scripts/17_build_demo_model.py`; saved in `7_interface/model/`.
 - **Feature-set choice:** keeping `payer_code` and `medical_specialty` was first decided on the test set (log E27, +0.008 AUROC). Re-checked on the validation set only (`scripts/23_validation_feature_check.py`): +0.006 AUROC (paired patient-level bootstrap 95% CI +0.0025 to +0.0095), so the feature set and the deployed model are unchanged.
-- **Inputs (48 features):** age band, sex, race, payer, admitting specialty, admission type and source, discharge destination, length of stay, counts of lab tests, procedures, medications and diagnoses, prior-year inpatient/outpatient/emergency visits, HbA1c and glucose results, 23 medication fields and change flags, three diagnosis groups, and three derived features.
+- **Inputs (49 features):** age band, sex, race, payer, admitting specialty, admission type and source, discharge destination, length of stay, counts of lab tests, procedures, medications and diagnoses, prior-year inpatient/outpatient/emergency visits, HbA1c and glucose results, 23 medication fields and change flags, three diagnosis groups, and three derived features.
 - **Output:** a risk percentage, a band (low under 8.2%, moderate, high from 16.1%, set on validation quantiles), and SHAP contributions for one patient.
 
 ## Intended use
@@ -55,4 +55,4 @@ Children and adolescents (very few in the data), patients who died or went to ho
 De-identified public data; no attempt at re-identification. Race is included because it is in the dataset and is used for auditing, not as a recommendation for use. Any deployment would need local validation, clinician oversight, a subgroup audit, and an assessment of whether acting on flags would help or harm.
 
 ## How to reproduce
-See `README.md` and `3_dataset/dataset_analysis_report.md` section 10: download the data, `pip install -r requirements.txt`, run scripts 01 to 18.
+See `README.md` and `3_dataset/dataset_analysis_report.md` section 10: download the data, `pip install -r requirements.txt`, run scripts 01 to 27 (script 17 builds this model; 18 and 20 evaluate it).
