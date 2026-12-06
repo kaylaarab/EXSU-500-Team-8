@@ -4,6 +4,10 @@
 `7_interface/app_v2.py` (lines 65–114), both from branch `claude/vibrant-ramanujan-suegds` (commit 5d03dda).
 The file is not on `main` or on this branch.
 
+**Status:** sections 1–3 are applied to `strings.json` on `claude/vibrant-ramanujan-suegds` (commit e1e80f8).
+The banner's second sentence was also given a subject: *Il a été entraîné… et n’a été validé…*.
+Section 4 (labels in `app_v2.py`) is not applied yet.
+
 **Who reviewed it:** Claude, reading the English and French side by side, aiming at Québec French and OQLF usage.
 This is not a check by a francophone clinician. The file's own `_note` asks for one before any public use, and
 it is still needed.
