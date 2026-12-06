@@ -1,0 +1,4 @@
+version,auroc,diff_vs_visible,diff_lo,diff_hi
+"visible: sex, race, payer entered",0.6768,0.0,0.0,0.0
+hidden: averaged over training mix (app_v2),0.6737,-0.0031,-0.0052,-0.0012
+hidden: fixed default values (app.py),0.6737,-0.0032,-0.0057,-0.0005

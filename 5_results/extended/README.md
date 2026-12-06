@@ -13,7 +13,7 @@ Run from the repo root, e.g. `python scripts/27_models_and_tuning.py` (data down
 | 27 | Other models and hyperparameter tuning | No significant AUROC gain (see below) | `models_and_tuning.csv`, `optuna_trials_*.csv` |
 | 28 | Sex gap fix, subgroup calibration, conformal, temporal / external checks | Sex sensitivity gap 0.103 → 0.035 with sex-aware thresholds (ethics caveat). Pseudo-temporal AUROC 0.644 vs 0.689 random | `sex_gap_mitigation.csv`, `subgroup_calibration.csv`, `conformal.csv`, `temporal_external.csv` |
 | 29 | Lookup tables for the redesigned interface | Hidden-attribute mix (73 combinations, 98% of stays), capacity table | `7_interface/model/v2_assets.json` |
-| 30 | What would push AUROC to ~0.80? What does hiding sex / race / payer cost? | See `what_reaches_0_8.csv` and `hidden_vs_visible_attributes.csv` | |
+| 30 | What would push AUROC to ~0.80? What does hiding sex / race / payer cost? | One leaked feature (patient's encounter count across the whole dataset, future stays included) gives 0.79–0.80; with the easier target, 0.91. Hiding sex / race / payer costs −0.003 AUROC (−0.005 to −0.001) | `what_reaches_0_8.csv`, `hidden_vs_visible_attributes.csv` |
 
 ## Model and hyperparameter tuning (script 27)
 
@@ -37,3 +37,23 @@ stacking give small AUPRC gains that do not justify a more complex model for a 0
 the Discussion point that the information in the data, not the algorithm, limits performance.
 Optional sentence for the Discussion: *"Bayesian hyperparameter search (Optuna), focal loss, undersampling-bagging and
 stacking did not improve test AUROC (all differences ≤ 0.002, 95% CIs including 0; LightGBM was worse by 0.015)."*
+
+## How a 0.80 AUROC arises on this dataset (script 30)
+
+Same patient-level split and CatBoost settings; only one thing changed per row.
+
+| Version | Test AUROC (95% CI) | Valid? |
+|---|---|---|
+| Our pipeline | 0.677 (0.660–0.689) | yes |
+| + past-only history features (legitimate) | 0.680 (0.664–0.694); 0.687 with all new features (script 26) | yes |
+| + number of encounters the patient has in the whole dataset | **0.788 (0.778–0.799)** | no: counts stays after discharge |
+| + number of later encounters | **0.801 (0.791–0.811)** | no: counts stays after discharge |
+| + encounter count and target "<30 d vs never" (>30 d dropped) | 0.907 (0.898–0.916) | no: leakage and an easier question |
+| Easier targets alone (script 13) | 0.70 (any readmission), 0.73 (<30 d vs never) | different question |
+| SMOTE before splitting (script 11) | 0.96 | no: synthetic copies of test patients in training |
+
+A patient who appears again in the dataset was, by definition, readmitted at some point, so any per-patient count or
+"total visits" computed over the full file tells the model the answer. At discharge this number is not knowable.
+Questions for any pipeline that reports ~0.80: is the split by patient? Are any per-patient aggregates computed on the
+whole file? Is SMOTE or scaling applied before the split? Is the target <30 d vs everything else, with died / hospice
+removed? Is the reported number on an untouched test set?
