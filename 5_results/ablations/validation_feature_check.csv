@@ -1,0 +1,2 @@
+comparison,split,n_encounters,n_patients,auroc_dropped,auroc_kept,paired_diff,diff_ci_lo,diff_ci_hi
+payer_code + medical_specialty kept vs dropped,validation,14911,10498,0.6717965366265315,0.6778759849442828,0.0060794483177513126,0.002507872140232706,0.0094767707744518
