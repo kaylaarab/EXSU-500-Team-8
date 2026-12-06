@@ -2,6 +2,17 @@
 
 Newest first. One entry per significant piece of work, added when it is finished. The current summary, to-dos and key dates are in [`PROJECT_STATUS.md`](PROJECT_STATUS.md).
 
+## 2026-12-06 (interface fixes live; presentation and status updated)
+
+- **Interface fixes merged and live** (PRs #24 to #28): readable small text, the limits sentence as body text,
+  Material icons instead of emoji, larger touch targets, French table headers and values, French charts; a cache fix
+  so the live app picks up new files. All 16 screenshots in `7_interface/walkthrough/` and `examples/` retaken from
+  the live app; checked on a real iPhone.
+- **Presentation** (PRs #29, #30, #32): slide 9 shows the current app; the script has the four demo steps; the deck
+  link is in `10_myCourses_submission/README.md`.
+- **`PROJECT_STATUS.md` rewritten:** the 17 Nov sections had gone out of date (midterm tasks, "interface stays
+  private", "licence proposed", "Larissa has no commits"); the file now holds only the current state and the open items.
+
 ## 2026-12-06 (slide 9 live demo; myCourses folder)
 
 - **Slide 9 now presents the live interface demo** (spec 8.1: "demonstrate it on screen"): the app link, four demo
