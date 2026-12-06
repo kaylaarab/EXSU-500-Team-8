@@ -169,6 +169,7 @@ requirements.txt          pinned packages
 7_interface/              demo web app (Streamlit, English/French): risk check, patient view, worklist, how it works; run steps and public-deployment steps; not for clinical use
 8_final_deliverables/     final report (Final_report_FINAL.docx), review history, presentation script and slides
 9_mimic_experimental/     optional MIMIC-IV external validation (protocol, scripts, aggregate results; no data)
+10_myCourses_submission/  what to upload on myCourses: checklist, the report PDF + Word copies, links to paste
 6_project_progress/       PROJECT_STATUS.md (current status + to-dos), progress_log.md, statements.md, CONTRIBUTING.md
 .devcontainer/           one-click GitHub Codespaces setup for the interface
 scripts/                  all code, numbered in run order

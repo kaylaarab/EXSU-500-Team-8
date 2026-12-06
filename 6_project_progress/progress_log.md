@@ -2,6 +2,15 @@
 
 Newest first. One entry per significant piece of work, added when it is finished. The current summary, to-dos and key dates are in [`PROJECT_STATUS.md`](PROJECT_STATUS.md).
 
+## 2026-12-06 (slide 9 live demo; myCourses folder)
+
+- **Slide 9 now presents the live interface demo** (spec 8.1: "demonstrate it on screen"): the app link, four demo
+  steps (higher-risk example → 23.3% high risk → Patient and family, 23 of 100 → Français) and a result screenshot as
+  fallback; speaker notes tell the presenter to switch to the app. Script, slide notes and previews updated; old
+  previews in `8_final_deliverables/presentation/archive/slides_preview_before_live_demo/`.
+- **New folder `10_myCourses_submission/`**: checklist of the four required uploads and the two bonuses, exact copies
+  of the report PDF and Word file, and the text to paste in the submission box.
+
 ## 2026-12-06 (ready to submit)
 
 - Larissa's fork synced; the live app shows the French drop-down fix (checked in a fresh browser).

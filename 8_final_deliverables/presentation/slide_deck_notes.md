@@ -1,7 +1,7 @@
 # Slide deck (7-minute recorded presentation)
 
 **Status (6 Dec 2026):** rebuilt with the 6 Dec numbers: Table I re-run, final model (AUROC 0.685), tuning
-results and the shuffled-label test. Speaker-slot assignment and the recording are still open.
+results and the shuffled-label test. Slide 9 changed the same evening to a live interface demo (old preview in `archive/slides_preview_before_live_demo/`). Speaker-slot assignment and the recording are still open.
 
 **Deck link:** https://claude.ai/artifact/8oiLC7KM88GiUa4XX7xhxA
 ("30-Day Readmission Prediction — Team 8 Final Presentation (6 Dec numbers)"). It is private to its owner until
@@ -23,12 +23,13 @@ rendered from the deck's files, so they match its layout closely but are not the
 | 6 | What helped | Optuna +0.001, focal +0.001, stacking +0.002, bagging −0.001, LightGBM −0.015; features +0.008; shuffled labels 0.51 | `5_results/extended/models_and_tuning.csv`, `5_results/final_model/shuffle_test.csv` |
 | 7 | Cautionary result | 0.974 published; 0.964 / 0.640 / 0.614 | `5_results/ablations/fig2_smote_leakage.png` |
 | 8 | Trust and fairness | Brier 0.093, ECE 0.007; bands 5.4 / 11.5 / 22.5%; sensitivity women 66% (62–70) vs men 58% (54–62), gap 8 points (was 10); age AUROC 0.72 → 0.64 | `5_results/final_model/` |
-| 9 | Limits and demo | Interface screenshot; interface uses the 8-input model (0.677) | `7_interface/examples/desktop_patient.png` |
+| 9 | Limits and live demo | Live app link (exsu-500-team-8-readmission.streamlit.app), 4 demo steps (higher-risk example → 23.3% high risk → Patient and family 23 of 100 → Français), result screenshot as fallback; interface uses the 8-input model (0.677) | `7_interface/walkthrough/02_desktop_result.png` |
 | 10 | Take-aways | +0.008 from features, nothing from tuning | |
 
 Each slide has speaker notes with the script below; time ranges are in the notes.
 
 ## Still needed before recording
 - [ ] Assign who presents which slide(s) ([A]/[B]/[C]/[D] in `presentation_script_draft.md`).
-- [ ] Rehearse to the 7-minute limit.
+- [ ] Rehearse to the 7-minute limit, including the live demo on slide 9 (about 30 s).
+- [ ] Open the live app a minute before recording so it is awake.
 - [ ] Record and upload per the course submission instructions.

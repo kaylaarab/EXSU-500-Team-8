@@ -15,6 +15,9 @@
 > - Number sources: [`FINAL_MODEL_NUMBERS_TO_UPDATE.md`](FINAL_MODEL_NUMBERS_TO_UPDATE.md),
 >   [`../5_results/main_models/`](../5_results/main_models/) and [`../5_results/final_model/`](../5_results/final_model/).
 >
+> **Uploading:** the checklist of what goes on myCourses, with copies of the two report files, is in
+> [`../10_myCourses_submission/`](../10_myCourses_submission/README.md).
+>
 > Earlier versions are in [`archive/`](archive/README.md), next to `Final report Siham Comments.docx`: the per-section
 > Word files, `Final report.docx`, the superseded final-model drafts, and the first full draft `Manuscript_Draft.docx` /
 > `manuscript_draft.md` with its outline. New analyses added on 6 Dec are summarised in
