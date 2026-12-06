@@ -1,0 +1,6 @@
+analysis,test_n,prevalence,auroc,auroc_lo,auroc_hi,auprc,note
+L0 honest reference (our pipeline),14913,0.1112,0.6768,0.6597,0.6887,0.2282,headline model
+L1 + number of encounters in whole dataset (uses future stays),14913,0.1112,0.7883,0.7776,0.7986,0.3018,leakage
+L2 + number of later encounters (uses future stays),14913,0.1112,0.8012,0.7907,0.8113,0.3264,leakage
+L3 = L1 + easier target (<30 d vs never; >30 d dropped),9519,0.1742,0.907,0.8984,0.9162,0.7165,leakage + different question
+"H  + past-only history features (legitimate, script 26)",14913,0.1112,0.6801,0.6644,0.6935,0.2338,legitimate

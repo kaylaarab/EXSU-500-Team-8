@@ -10,4 +10,4 @@ Taken on 6 Dec 2026 from a local run (`streamlit run 7_interface/app.py`). The p
 | `04_how_well_it_works.png` | test metrics, calibration and decision curves, model comparison |
 | `05_fairness_and_limits.png` | subgroup audit and limitations |
 
-Screenshots of the first version are in [`../archive/v1/examples/`](../archive/v1/examples/README.md).
+Screenshots of the first version are in [`../archive/v1/examples/`](../../v1/examples/README.md).

@@ -1,0 +1,6 @@
+method,sens_women,sens_men,gap,gap_lo,gap_hi,sens_all,spec_all,ppv_all,share_flagged,note
+F0 one global threshold (current),0.622,0.5189,0.1032,0.0423,0.1622,0.5742,0.6656,0.1768,0.3611,threshold 0.116
+"F1 Fairlearn ThresholdOptimizer (TPR parity, fitted on validation)",0.6074,0.5722,0.0353,-0.0223,0.0936,0.5911,0.6533,0.1758,0.3739,randomised thresholds per sex
+F2 sex-specific thresholds (equal sensitivity on validation),0.604,0.5592,0.0449,-0.0132,0.1045,0.5832,0.6592,0.1763,0.3677,"women 0.120, men 0.111"
+F3 sex-specific recalibration + global threshold,0.631,0.5176,0.1135,0.0538,0.1717,0.5784,0.6655,0.1778,0.3616,
+F4 model without the gender feature,0.5636,0.4577,0.1058,0.0461,0.1655,0.5145,0.7295,0.1922,0.2976,test AUROC 0.6751 vs 0.6768

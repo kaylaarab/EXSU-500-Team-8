@@ -1,0 +1,13 @@
+feature_set,seed,test_auroc_real_labels,summary_mean,summary_min,summary_max
+final (0.687 features),0.0,0.5137,,,
+final (0.687 features),1.0,0.5068,,,
+final (0.687 features),2.0,0.5102,,,
+final (0.687 features),3.0,0.509,,,
+final (0.687 features),4.0,0.5234,,,
+original features,0.0,0.4831,,,
+original features,1.0,0.5303,,,
+original features,2.0,0.4823,,,
+original features,3.0,0.5251,,,
+original features,4.0,0.5192,,,
+final (0.687 features),,,0.5126,0.5068,0.5234
+original features,,,0.508,0.4823,0.5303

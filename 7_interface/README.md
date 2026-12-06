@@ -1,33 +1,98 @@
-# 7. Demo interface (optional course bonus)
+# 7. Demo interface: Discharge readmission check
+
+## ▶ Open the live app: **<https://exsu-500-team-8-readmission.streamlit.app/>**
+
+Public, free, no login and nothing to install. Fully usable: every button, tab, example, upload and download works.
+If nobody has opened it for a few days it shows a "wake up" screen first; press the button and wait about 30 seconds.
+
+| Device | How to open | What you get |
+|---|---|---|
+| **Desktop or laptop** (Chrome, Edge, Safari, Firefox) | open the link | two columns: the form on the left, the result on the right |
+| **iPad / tablet** | open the link in Safari or Chrome | the same two-column layout, sized to the screen |
+| **iPhone / phone** | open the link in Safari or Chrome | one column: form first, result below it; the tabs scroll sideways |
+
+There is one link for all three. The app detects the screen size by itself and scales to it, so there is no
+separate mobile version to choose. Tip: on iPhone or iPad, tap **Share → Add to Home Screen** to open it like an app.
+
+**Course prototype for research and educational purposes. Not a medical device. Not for clinical use.**
+The app shows this notice on every tab. Never enter real patient information; all examples are made up.
+
+## What the interface shows
 
 A bilingual (English / French) web app for the **discharge-planning team**. It estimates a diabetic patient's
 chance of being readmitted within 30 days, explains the estimate in plain words, suggests next steps, and
 shows how the model was built and tested.
 
-**Course prototype for research and educational purposes. Not a medical device. Not for clinical use.**
-The app shows this notice on every tab. Never enter real patient information.
-
-**Public link: <https://exsu-500-team-8-readmission.streamlit.app/>** (live since 6 Dec 2026; how it is hosted: [Where the public app runs](#where-the-public-app-runs)).
-
-| Screen | For | What it does |
+| Tab | For | What it does |
 |---|---|---|
 | **Quick risk check** | discharge nurse or physician | 8 key inputs (the rest under *More details*); the % risk; the risk group with how often such patients were really readmitted; the top 3 reasons in plain words; suggested next steps, marked as a draft for the clinical lead to approve |
 | **Patient & family** | to go through together with a clinician | a 100-person picture, plain sentences and a "what helps" list; no chart, and it never says "you will be readmitted" |
 | **Worklist** | care coordinator | upload a CSV (template provided) or use made-up demo patients; ranked list; choose how many the team can follow up (top X%) and see what that catches; download the list |
 | **How this works** | graders and curious users | an 8-step walk-through with Back / Next, reusing the result tables and figures |
 
-- **English / French** switch at the top. All text is in [`i18n/strings.json`](i18n/strings.json). The French was
-  reviewed by hand and corrected on 6 Dec 2026 ([`i18n/FR_REVIEW.md`](i18n/FR_REVIEW.md)); a francophone
-  clinician still needs to approve it before real use.
-- **Sex, race and insurance are not asked.** The estimate is averaged over how these were distributed in the
-  training patients ([`model/interface_assets.json`](model/interface_assets.json), built by
+## Walk-through demo (screenshots)
+
+All screenshots were taken on 6 Dec 2026 from the same code that runs at the public link, using the made-up
+**higher-risk example**. More shots (French on iPhone) are in [`examples/`](examples/README.md).
+
+**1. Start screen (desktop).** Title, English / Français switch, the "not for clinical use" notice, the four tabs and
+two example buttons.
+
+<img src="walkthrough/01_desktop_start.png" alt="Start screen on desktop" width="800">
+
+**2. Quick risk check.** Press **Example: higher risk**, then **Estimate risk**. The result shows 23.3% (high risk),
+where that sits against the 11% average, how often similar patients were readmitted (22 of 100), the three main reasons
+and a checklist of suggested next steps.
+
+<img src="walkthrough/02_desktop_result.png" alt="Risk result for the higher-risk example" width="800">
+
+**3. Patient & family.** The same result in plain words for the patient: 23 of 100 people in colour, the things that
+raise the chance, and what helps.
+
+<img src="walkthrough/03_desktop_patient_family.png" alt="Patient and family view" width="800">
+
+**4. Worklist.** Press **Use made-up demo patients** (or upload a CSV). Patients are ranked by risk; choose how many the
+team can follow up (here the top 20%, which catches about 38% of readmissions) and download the list.
+
+<img src="walkthrough/04_desktop_worklist.png" alt="Ranked worklist of made-up patients" width="800">
+
+**5. How this works.** Eight steps, with Back / Next, from the question and the data to the results and limits.
+
+<img src="walkthrough/05_desktop_how_it_works.png" alt="How this works, step 1" width="800">
+
+**6. Français.** Press **Français** at the top: every label, result and explanation switches to French.
+
+<img src="walkthrough/06_desktop_french.png" alt="The same result in French" width="800">
+
+**7. iPad and iPhone.** Same link, scaled automatically.
+
+| iPad: start | iPad: result | iPhone: start | iPhone: result |
+|---|---|---|---|
+| <img src="walkthrough/07_ipad_start.png" alt="iPad start screen" width="200"> | <img src="walkthrough/08_ipad_result.png" alt="iPad result" width="200"> | <img src="walkthrough/07_iphone_start.png" alt="iPhone start screen" width="160"> | <img src="walkthrough/08_iphone_result.png" alt="iPhone result" width="160"> |
+
+## How it was built
+
+- **App:** one Python file, [`app.py`](app.py), written with [Streamlit](https://streamlit.io) (a Python library
+  that turns a script into a web page). Streamlit's layout adapts to the screen width, which is why one link works on
+  desktop, tablet and phone. All text is in [`i18n/strings.json`](i18n/strings.json), English and French.
+- **Model:** CatBoost gradient boosting with Platt calibration, test AUROC 0.677, built by
+  [`scripts/17_build_demo_model.py`](../scripts/17_build_demo_model.py) and saved in [`model/`](model/) (details in
+  [`../MODEL_CARD.md`](../MODEL_CARD.md)). The app loads the saved model; it does not retrain. The report's best model
+  (0.685) needs features the form does not ask for, so the interface keeps this simpler model.
+- **Reasons:** the top three reasons come from SHAP values (how much each input pushed this patient's estimate up or
+  down), turned into plain sentences.
+- **Fairness choice:** sex, race and insurance are not asked. The estimate is averaged over how these were distributed
+  in the training patients ([`model/interface_assets.json`](model/interface_assets.json), built by
   [`scripts/28_interface_assets.py`](../scripts/28_interface_assets.py)), and they are never shown as reasons.
-- **Works on desktop, iPad and iPhone** browsers. Screenshots: [`examples/`](examples/README.md).
-- **Same model as before:** CatBoost with Platt calibration, test AUROC 0.677 ([`model/`](model/), see
-  [`../MODEL_CARD.md`](../MODEL_CARD.md)). Only the interface changed.
+- **Numbers on screen** (risk groups, "22 of 100", worklist capacity) come from the unseen test patients
+  ([`assets/`](assets/)).
+- **French** reviewed by hand and corrected on 6 Dec 2026 ([`i18n/FR_REVIEW.md`](i18n/FR_REVIEW.md)); a francophone
+  clinician still needs to approve it before real use. Known gap: some drop-down choices (for example "Skilled nursing
+  facility") still show in English on the French screen.
 - **Typeface:** Atkinson Hyperlegible, designed for low-vision readers, stored in [`fonts/`](fonts/) (SIL Open
   Font License), so the app does not call a font service.
-- **Earlier versions** are kept unchanged in [`archive/`](archive/README.md).
+- **Hosting:** Streamlit Community Cloud, free, deployed from GitHub (next section).
+- **Tests:** 12 automated tests (below). **Earlier versions** are kept unchanged in [`archive/`](archive/README.md).
 
 ## Where the public app runs
 
@@ -112,7 +177,8 @@ patients, and so on. Last run 6 Dec 2026: 12 passed.
 | `model/` | the saved CatBoost model, its input settings (`config.json`) and lookup tables (`interface_assets.json`) |
 | `assets/` | result tables and figures shown in *How this works* |
 | `fonts/` | the Atkinson Hyperlegible typeface and its licence |
-| `examples/` | screenshots and the made-up worklist CSV |
+| `walkthrough/` | the walk-through screenshots used in this README (desktop, iPad, iPhone) |
+| `examples/` | earlier screenshots and the made-up worklist CSV |
 | `REDESIGN_PROPOSAL.md` | why the app is built this way, and the team's decisions (6 Dec 2026) |
 | `requirements.txt` | pinned packages (also used by Streamlit Community Cloud) |
 | `archive/` | earlier versions, unchanged: v1 (Oct 2026), v2 (layout clean-up, 6 Dec 2026), the first draft of the proposal and first-draft screenshots of v3 |

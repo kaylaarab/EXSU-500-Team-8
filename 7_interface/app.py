@@ -571,7 +571,8 @@ with tab_list:
             st.error(f"{T('worklist_bad_file')} ({e})")
             good, bad = [], []
         st.session_state.setdefault("wl_share", 20)
-        share = st.radio(T("capacity"), CAP["share_pct"].tolist(), format_func=lambda v: f"{v}{'%' if LANG == 'en' else '\u00a0%'}",
+        PCT_SUFFIX = "%" if LANG == "en" else "\u00a0%"   # no backslash inside the f-string (Python 3.11)
+        share = st.radio(T("capacity"), CAP["share_pct"].tolist(), format_func=lambda v: f"{v}{PCT_SUFFIX}",
                          horizontal=True, key="wl_share")
         crow = CAP.set_index("share_pct").loc[share]
         st.markdown(T("capacity_result", sens=round(crow["sensitivity"] * 100), nne=f"{1 / crow['ppv']:.1f}".replace(".", "," if LANG == "fr" else ".")))

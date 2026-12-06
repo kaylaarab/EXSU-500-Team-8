@@ -2,7 +2,24 @@
 
 For the team, not for submission. Plain language, so everyone can follow the
 state of the project without reading code.
-**Last updated:** 2026-11-17 (see `progress_log.md` for the dated history). Details and reasoning behind every decision:
+**Last updated:** 2026-12-06 (see `progress_log.md` for the dated history).
+
+## Current status (6 Dec 2026)
+
+| Item | Status |
+|---|---|
+| Manuscript | [`8_final_deliverables/Final_report_FINAL.docx`](../8_final_deliverables/Final_report_FINAL.docx), 8 pages, final (CRediT updated 6 Dec evening); export the PDF from Word and confirm 8 pages |
+| Final model | CatBoost with Platt calibration plus extra discharge-time features: test AUROC **0.685 (95% CI 0.670-0.701)**, see [`5_results/final_model/`](../5_results/final_model/README.md) (`scripts/31_final_model.py`) |
+| Main model comparison (Table I) | [`5_results/main_models/model_comparison_patient_ci.csv`](../5_results/main_models/model_comparison_patient_ci.csv): logistic regression 0.667, XGBoost 0.673, MLP 0.674, CatBoost 0.677, ensemble 0.678 |
+| Presentation | rebuilt with the 6 Dec numbers (`8_final_deliverables/presentation/`); speaker slots and the recording still to do |
+| Interface | v3 (English / French), tests pass; **public** at <https://exsu-500-team-8-readmission.streamlit.app/> since 6 Dec (deployed from larichiu's fork; sync the fork after each merge) |
+| Roles | data lead Siham; modelling leads Siham and Larissa; interface lead Larissa; writing leads Kayla and Magalie (`statements.md`) |
+
+## Earlier status (as of 17 Nov 2026, kept for the record)
+
+The sections below were written on 17 Nov 2026 and have not been updated; numbers and file names in them may be out of date. Use the table above for the current state.
+
+Earlier header: last updated 2026-11-17 (see `progress_log.md` for the dated history). Details and reasoning behind every decision:
 [`3_dataset/dataset_analysis_report.md`](../3_dataset/dataset_analysis_report.md). Literature and
 numbers to compare against: [`4_benchmarking/benchmarking_report.md`](../4_benchmarking/benchmarking_report.md).
 

@@ -66,7 +66,7 @@ Notes
 |---|---|
 | ![higher-risk example](examples/03_higher_risk_example.png) | ![lower-risk example](examples/02_lower_risk_example.png) |
 
-More screenshots (start screen and the two results tabs): [`examples/`](examples/README.md). The first version of the app, its tests, screenshots and README are kept unchanged in [`archive/v1/`](archive/README.md).
+More screenshots (start screen and the two results tabs): [`examples/`](examples/README.md). The first version of the app, its tests, screenshots and README are kept unchanged in [`archive/v1/`](../v1/README.md).
 
 ## What it shows
 - **Risk calculator:** the form (patient, this stay, past year and diabetes care) sits on the left and the result on the right. The result shows the calibrated risk %, the risk band on a colour scale with the patient and the average marked, and the readmission rate seen in that band among unseen test patients. Below, a chart shows the ten features that pushed the estimate up or down (SHAP), with coded values such as discharge destination written out in words. Patients who died or went to hospice are not scored, because they were excluded from training.

@@ -1,35 +1,56 @@
-# Required statements (DRAFT for the team to confirm)
+# Required statements (final, 6 Dec 2026; CRediT updated the same evening)
 
-The course requires a **CRediT contribution statement** and a **Use of Generative AI statement** in the repository, the midterm report and the final manuscript. These are drafts built from the commit history and this project record. **Each member must edit their own line before submission**; the statement is read together with the commit history and the peer evaluation.
+The same text appears at the end of the final report (`8_final_deliverables/Final_report_FINAL.docx`). The earlier
+draft, with the role table built from the commit history, is in [`archive/statements_draft.md`](archive/statements_draft.md); the
+versions before the CRediT updates are [`archive/statements_before_CRediT_update.md`](archive/statements_before_CRediT_update.md) and
+[`archive/statements_before_writing_role_update.md`](archive/statements_before_writing_role_update.md).
 
-## CRediT contribution statement (draft)
-Roles per the CRediT taxonomy. Fill in or correct; leave a role empty if nobody did it.
+## CRediT contribution statement
 
-| Role | Siham Khaldoun | Larissa Chiu | Magalie Achim | Kayla Arab |
-|---|---|---|---|---|
-| Conceptualization | ✔ (topic, task definition) | ✔ (topic, task definition) | TBD | ✔ (repository, topic selection, per early commits) |
-| Data curation | ✔ | ✔ | TBD | |
-| Methodology | ✔ |  | TBD | |
-| Software | ✔ | ✔ | TBD | |
-| Validation | ✔ | ✔ | TBD | |
-| Formal analysis | ✔ |  | TBD | |
-| Investigation (literature) | ✔ | ✔ (manual citation screening) | TBD | ✔ (reference list) |
-| Visualization | ✔ | ✔ (interface design) | TBD | |
-| Writing, original draft | ✔ | ✔ (edits) | TBD | ✔ (midterm draft) |
-| Writing, review and editing | ✔ | ✔ | ✔ | ✔ |
-| Project administration | ✔ | ✔ | TBD | ✔ |
-| Supervision | n/a | n/a | n/a | n/a |
+- **Kayla Arab:** Conceptualization, Investigation, Project administration, Writing original draft, Writing review & editing.
+- **Magalie Achim:** Conceptualization, Investigation, Writing original draft, Writing review & editing.
+- **Siham Khaldoun:** Data curation, Formal analysis, Investigation, Methodology, Software, Validation, Visualization,
+  Writing review & editing.
+- **Larissa Chiu:** Conceptualization, Data curation, Formal analysis, Investigation, Project administration,
+  Resources, Software, Validation, Visualization, Writing review & editing.
 
-Team roles required by the specification (data lead, modelling lead, interface lead, writing lead): **to be declared**; the repository does not yet say who holds which. Commit history so far shows commits from Siham and Kayla only, because Larissa and Magalie did offline work, respectively for the other two group members, who made the final commits to the repository to avoid repeats and overdocumentation
+The dash after "Writing" was dropped at the team's request. Writing original draft is credited to Kayla and Magalie,
+who wrote the report; Siham and Larissa provided edits only (Writing review & editing).
 
-## Use of Generative AI statement (draft)
-Generative AI was used in this project as follows, and all of it was directed and reviewed by team members, who are responsible for everything submitted.
+## Team roles (Section 3 of the specification)
 
-- **Tool:** Claude Code (Anthropic), an AI coding assistant, used in a cloud session on behalf of Siham Khaldoun.
-- **Code:** drafting and debugging the data preprocessing, model training, evaluation, ablation, calibration, subgroup-audit and interface scripts (`scripts/`, `7_interface/`). Results were produced by running that code on the public dataset; no result was written by the assistant without being computed.
-- **Analysis and documentation:** drafting the dataset analysis, decision log, benchmarking report, model card and progress notes from computed results and from papers that were retrieved and read by the assistant.
-- **Literature:** the assistant searched PubMed and the web, retrieved open-access papers, and wrote abstract-based summaries. **These summaries are screening aids, not evidence that anyone read the papers.** Every reference cited in the report must be read and verified by a team member; the assistant's earlier notes contained attribution errors that were corrected after reading the primary sources (see `6_project_progress/progress_log.md`).
-- **Checks by humans:** to be recorded here by each member: which outputs you reviewed, reran or corrected.
-  - Larissa Chiu: reviewed the final report against this repository (numbers, references, CRediT, figures) and re-ran the payer/specialty feature comparison on the validation set only (`scripts/23_validation_feature_check.py`).
-- **Not used for:** generating data, fabricating results or references, or any patient-level data beyond the public de-identified dataset.
-- **Responsibility:** the team verifies every claim, number and citation before submission. Undisclosed use is an academic offence; update this statement if usage changes.
+| Role | Lead |
+|---|---|
+| Data lead | Siham Khaldoun |
+| Modelling lead | Siham Khaldoun and Larissa Chiu |
+| Interface lead | Larissa Chiu |
+| Writing lead | Kayla Arab and Magalie Achim |
+
+The midterm declared Siham as modelling lead; Larissa was added as co-lead because she built and ran the final model.
+
+### How the CRediT lines were checked
+
+Each line was compared with the commit history (`git log --all --no-merges --author=...`) on 6 Dec 2026:
+- **Siham:** scripts 00-22 (all original models, ablations, stacking, wider search), interface v1-v2, test suites, the
+  manuscript file with its figures, the presentation script, the two-reviewer audit (edits to the report, not its writing).
+- **Kayla:** repository and problem statement (1 Oct), midterm drafts, abstract, introduction, methods and results
+  sections, and assembly of the final report (2 Dec); project administration as repository owner.
+- **Magalie:** midterm sections, related work, data, discussion, conclusion, and the first statements draft.
+- **Larissa:** scripts 23-31, the Table I re-run, the final model, Fig. 2, interface v3, the reference rebuild, comment
+  answers (edits to the report) and the final integration (project administration of the final version). Conceptualization and Resources
+  were contributed outside the repository: the project idea and verbal feedback were passed to Siham, so that one
+  person ran the model testing instead of two people overwriting each other's experiments. These two roles therefore
+  do not show up in the commits.
+
+## Use of Generative AI statement
+
+The authors used ChatGPT (OpenAI, GPT-6) to assist with scientific writing, language editing, and reference
+identification for the manuscript text. Claude (Anthropic; Sonnet 5, Sonnet 5.5 and Opus 5.5) was used for data
+preprocessing, model development and evaluation, statistical analyses (bootstrap CIs, calibration, SHAP,
+decision-curve, subgroup fairness, leakage demonstration), the automated test suite, checking the manuscript's
+numbers and references against the code, manuscript formatting, and the presentation deck. All generated content
+and code were reviewed and verified by the authors, who take full responsibility for the accuracy and integrity of
+the submitted work.
+
+In the repository, commits made by Claude are authored "Claude" or carry a "Co-Authored-By: Claude" line, so the
+commit history shows which work it did.

@@ -2,6 +2,74 @@
 
 Newest first. One entry per significant piece of work, added when it is finished. The current summary, to-dos and key dates are in [`PROJECT_STATUS.md`](PROJECT_STATUS.md).
 
+## 2026-12-06 (writing roles corrected; interface walk-through)
+
+- **CRediT corrected:** Writing original draft removed from Siham and Larissa (the report was written by Kayla and
+  Magalie; Siham and Larissa provided edits only). The dash after "Writing" dropped in all roles. Report still 8 pages;
+  previous copy archived.
+- **Interface README rebuilt** around the public link: device table (desktop, iPad, iPhone; one link that scales),
+  what each tab shows, how it was built, and a 7-step screenshot walk-through (`7_interface/walkthrough/`). The main
+  README now leads with the live link and the walk-through.
+
+## 2026-12-06 (CRediT and roles settled; merged to main)
+
+- **CRediT updated** in the report and `statements.md`, checked against the commit history: Siham + Formal analysis,
+  Investigation, Visualization, Writing – original draft; Kayla + Project administration. Larissa's Conceptualization
+  and Resources stay: done outside the repository (idea and verbal feedback passed to Siham so that one person ran the
+  model testing). Report still 8 pages; previous copy archived.
+- **Leads:** data Siham; modelling Siham and Larissa; interface Larissa; writing Kayla and Magalie.
+- **Interface public** at https://exsu-500-team-8-readmission.streamlit.app/ (deployed by Larissa from her fork; checked
+  at desktop, tablet and phone widths in a fresh browser, no login).
+
+## 2026-12-06 (team decisions recorded)
+
+- **Decisions confirmed by Larissa:** MIT licence; GenAI statement keeps "ChatGPT (OpenAI, GPT-6)"; the midterm that
+  was submitted is Siham's `EXSU500 Team8 Midterm paper (final version)` (uploaded 9 Nov). Kayla's
+  `midterm paper (final version)` pair moved to `2_midterm_report/archive/` (unchanged).
+- **Interface checked at three screen sizes** (desktop 1440 px, tablet 820 px, phone 390 px): no sideways scrolling,
+  disclaimer visible at the top, tabs scroll on the phone. One public Streamlit URL will serve all three.
+
+## 2026-12-06 (final check against the specification)
+
+- **Report polished** (`8_final_deliverables/Final_report_FINAL.docx`, still 8 pages, abstract 248 words): citation
+  spacing, IEEE subheading style, left-aligned references, Fig. 2 caption, shuffled-label range corrected to 0.51-0.52,
+  AI model names (ChatGPT GPT-6; Claude Sonnet 5, 5.5, Opus 5.5). Author order kept. List in `COMMENT_RESPONSES.md`.
+- **Repository checked against Section 5.4:** README now has the HCUP CCS download step and a full run order
+  (scripts 00-31); `MODEL_CARD.md` covers the best (final) model as well as the interface model; `requirements.txt`
+  adds optuna and fairlearn; `6_project_progress/statements.md` now holds the final CRediT and GenAI statements (draft
+  archived); interface runs on Python 3.11 and 3.12 (12 tests pass on both); interface comparison table and stale
+  status pages updated; duplicate root `GAP_ANALYSIS_AND_UI_PLAN.md` moved to `6_project_progress/archive/`.
+
+## 2026-12-06 (review comments answered)
+
+- **All 13 review comments answered** in `8_final_deliverables/COMMENT_RESPONSES.md` (Siham's 2, Larissa's 11). Two
+  need the team: author order and the ChatGPT model name. ADA Standards of Care Section 16 confirmed for the 14-20%
+  readmission figure.
+- `Final_report_FINAL.docx` updated: [9] removed from the 11% sentence (Larissa's comment 4); still 8 pages. The
+  history file is now `8_final_deliverables/Final_report_FINAL (tracked changes and comments).docx`; the earlier FINAL
+  is in `archive/` as `Final_report_FINAL (before comment answers).docx`.
+
+## 2026-12-06 (final report combined)
+
+- **One final report.** The final-model update (AUROC 0.685, shuffled-label test, model-tuning sentence, Table I row)
+  was re-applied as tracked changes (author "Claude") on top of Larissa's review, in
+  `8_final_deliverables/archive/Final_report_LCcomments.docx`. Accepting every change and removing the comments gives
+  `8_final_deliverables/Final_report_FINAL.docx` (8 pages, abstract 250 words). A few repeated sentences were cut, as
+  tracked deletions, to stay within 8 pages. Superseded drafts moved to `8_final_deliverables/archive/`.
+- **Final model re-run** (`scripts/31_final_model.py`, after `scripts/01_preprocess.py` on a fresh download): every
+  output table matched the committed one exactly.
+
+## 2026-12-06 (3) (Larissa, with Claude Code)
+- Final-model update added to Larissa's reviewed report as tracked changes: `8_final_deliverables/Final_report_LCcomments_final_model (tracked changes).docx` (13 changes, pictures in `manuscript_changes/LCcomments_version/`). Each change needs team approval in Word.
+- `Final_report_LCcomments_accepted.docx` (its base) moved unchanged to `8_final_deliverables/archive/`.
+
+## 2026-12-06 (2) (Larissa, with Claude Code)
+
+- **Final model adopted** (`scripts/31_final_model.py`, `5_results/final_model/`): CatBoost plus features known at discharge, AUROC 0.685 (0.670–0.701), +0.008 (0.003–0.014) over the original features; shuffled-label test 0.51, so no leakage. Model tuning (Optuna, focal loss, bagging, stacking) gave no AUROC gain (`5_results/extended/`).
+- **Manuscript (Siham's version) updated** with the final model, the shuffle test and a tuning sentence, all accepted into `8_final_deliverables/Final report - final model numbers (clean).docx`; pictures of each change in `8_final_deliverables/manuscript_changes/`. It still has to be combined with `Final_report_LCcomments.docx`.
+- **Presentation rebuilt** with the 6 Dec numbers (new deck link and slide pictures in `8_final_deliverables/presentation/`).
+- Summary of all 6 Dec work, terminal and cloud: [`session_summary_2026-12-06.md`](session_summary_2026-12-06.md).
+
 ## 2026-12-06 (Larissa)
 
 - **Final report reviewed** (`8_final_deliverables/Final_report_LCcomments.docx`, with tracked changes and comments, plus `_accepted.docx` with every change accepted). The review covers wording, citations (seven missing references added as [23] to [29]), the CRediT statement, and a check of each number against the results files. Siham's version is kept unchanged in `8_final_deliverables/archive/`.
