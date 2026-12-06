@@ -7,6 +7,7 @@ Newest first. One entry per significant piece of work, added when it is finished
 - **CRediT:** Validation removed from Siham (data collection, curation and the original model runs are hers);
   Data curation and Investigation removed from Larissa (validation, final checks and visualizations are hers).
   Report still 8 pages; previous copy archived.
+- **Siham: Conceptualization added** (team decision). Still 8 pages.
 
 ## 2026-12-06 (writing roles corrected; interface walk-through)
 

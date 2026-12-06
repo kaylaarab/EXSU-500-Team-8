@@ -4,13 +4,14 @@ The same text appears at the end of the final report (`8_final_deliverables/Fina
 draft, with the role table built from the commit history, is in [`archive/statements_draft.md`](archive/statements_draft.md); the
 versions before the CRediT updates are [`archive/statements_before_CRediT_update.md`](archive/statements_before_CRediT_update.md) and
 [`archive/statements_before_writing_role_update.md`](archive/statements_before_writing_role_update.md) and
-[`archive/statements_before_validation_and_data_role_update.md`](archive/statements_before_validation_and_data_role_update.md).
+[`archive/statements_before_validation_and_data_role_update.md`](archive/statements_before_validation_and_data_role_update.md) and
+[`archive/statements_before_Siham_conceptualization.md`](archive/statements_before_Siham_conceptualization.md).
 
 ## CRediT contribution statement
 
 - **Kayla Arab:** Conceptualization, Investigation, Project administration, Writing original draft, Writing review & editing.
 - **Magalie Achim:** Conceptualization, Investigation, Writing original draft, Writing review & editing.
-- **Siham Khaldoun:** Data curation, Formal analysis, Investigation, Methodology, Software, Visualization,
+- **Siham Khaldoun:** Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Software, Visualization,
   Writing review & editing.
 - **Larissa Chiu:** Conceptualization, Formal analysis, Project administration, Resources, Software, Validation,
   Visualization, Writing review & editing.

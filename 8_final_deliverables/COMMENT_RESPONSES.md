@@ -65,3 +65,4 @@ Previous copy: `archive/Final_report_FINAL (before validation and data-role upda
 - Siham: Validation removed. She did the data collection and curation, investigation and original model runs.
 - Larissa: Data curation and Investigation removed. She did the validation and final checks across the project and the
   visualization checks.
+- Siham: Conceptualization added (team decision, 6 Dec). Previous copy: `archive/Final_report_FINAL (before Siham conceptualization).docx`.
