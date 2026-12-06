@@ -1,7 +1,8 @@
 # Manuscript numbers to update after adopting the final model (6 Dec 2026)
 
-The final model changed (see `5_results/final_model/README.md`). The manuscript itself
-(`Final report Siham Comments.docx`) has not been edited; use this list when revising it.
+The final model changed (see `5_results/final_model/README.md`). **Applied 6 Dec 2026** as tracked changes in
+`Final report - final model numbers (tracked changes).docx` (the earlier version is in `archive/`). This list is kept as
+the source of each number.
 
 | Where | Old | New |
 |---|---|---|

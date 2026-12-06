@@ -1,9 +1,14 @@
 # 8. Final deliverables (due Fri 11 Dec 2026, 45% of the course grade)
 
 > **Folder layout (updated 6 Dec 2026):** the current manuscript is
-> [`Final report Siham Comments.docx`](Final%20report%20Siham%20Comments.docx) (the team's merged report with the
-> latest review comments). Earlier versions were moved, unchanged, to [`archive/`](archive/): the per-section Word files,
-> `Final report.docx` (the version before Siham's review), and the first full draft `Manuscript_Draft.docx` /
+> [`Final report - final model numbers (tracked changes).docx`](Final%20report%20-%20final%20model%20numbers%20(tracked%20changes).docx):
+> Siham's reviewed report with her comments kept, plus tracked changes (author "Claude") that add the adopted final
+> model (AUROC 0.685) and the shuffled-label test to the Abstract, Methods, Results, Table I, Discussion and Conclusion.
+> Accept or reject each change in Word (Review > Track Changes); rejecting all of them gives back Siham's version exactly.
+> Number sources: [`FINAL_MODEL_NUMBERS_TO_UPDATE.md`](FINAL_MODEL_NUMBERS_TO_UPDATE.md) and
+> [`../5_results/final_model/`](../5_results/final_model/). Earlier versions were moved, unchanged, to
+> [`archive/`](archive/): `Final report Siham Comments.docx` (before the final-model update), the per-section Word
+> files, `Final report.docx` (before Siham's review), and the first full draft `Manuscript_Draft.docx` /
 > `manuscript_draft.md` with its outline. New analyses added on 6 Dec are summarised in
 > [`../5_results/extended/README.md`](../5_results/extended/README.md).
 
