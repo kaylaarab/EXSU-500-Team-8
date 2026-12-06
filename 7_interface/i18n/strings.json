@@ -73,7 +73,7 @@
  },
  "f_ndx": {
   "en": "Number of diagnoses recorded",
-  "fr": "Nombre de diagnostics inscrits"
+  "fr": "Nombre de diagnostics documentés"
  },
  "f_d1": {
   "en": "Main reason for this stay",
@@ -125,7 +125,7 @@
  },
  "f_changed": {
   "en": "Any diabetes medication changed?",
-  "fr": "Un médicament contre le diabète a-t-il été modifié?"
+  "fr": "Un antidiabétique a-t-il été modifié?"
  },
  "f_on_dm": {
   "en": "On any diabetes medication?",
@@ -428,8 +428,8 @@
   "fr": "Ce fichier n’a pas pu être lu. Veuillez utiliser le modèle."
  },
  "how_intro": {
-  "en": "A step-by-step walk-through of how the model was built and tested, for full transparency.",
-  "fr": "Une présentation étape par étape de la construction et de l’évaluation du modèle, en toute transparence."
+  "en": "A step-by-step walk-through of how the model was built and tested.",
+  "fr": "Une présentation étape par étape de la construction et de l’évaluation du modèle."
  },
  "back": {
   "en": "← Back",
@@ -500,8 +500,8 @@
   "fr": "Comment 0,68 devient 0,97 : une mise en garde sur les résultats publiés"
  },
  "how_7_b": {
-  "en": "One published model reports 0.97 AUROC on this dataset. We reproduced 0.96 with an ordinary model simply by creating synthetic patients before splitting the data; the same model scores 0.64 on real held-out patients.",
-  "fr": "Un modèle publié rapporte une ASC de 0,97 sur ces données. Nous avons obtenu 0,96 avec un modèle ordinaire simplement en créant des patients synthétiques avant de séparer les données; le même modèle obtient 0,64 sur de vrais patients non vus."
+  "en": "EmbPred30 (Sarthak et al., 2020) reports 0.97 AUROC on this dataset. We reproduced 0.96 with an ordinary model simply by creating synthetic patients before splitting the data; the same model scores 0.64 on real held-out patients.",
+  "fr": "EmbPred30 (Sarthak et coll., 2020) rapporte une ASC de 0,97 sur ces données. Nous avons obtenu 0,96 avec un modèle ordinaire simplement en créant des patients synthétiques avant de séparer les données; le même modèle obtient 0,64 sur de vrais patients non vus."
  },
  "how_8_t": {
   "en": "Limits, and what would be needed before clinical use",
@@ -512,8 +512,8 @@
   "fr": "- Données anciennes (1999–2008), uniquement américaines, sans valeurs de laboratoire, facteurs sociaux ni plans de suivi\n- Précision modérée : classe les patients, ne décide pas pour une personne\n- La performance baisse chez les patients plus récents et pour des provenances d’admission non vues (0,02 à 0,05 d’ASC)\n- Avant tout usage clinique : validation sur des données locales actuelles, essais avec cliniciens et patients, examen éthique de l’écart selon le sexe et examen réglementaire"
  },
  "how_links": {
-  "en": "Full code, results and the manuscript are in the project repository.",
-  "fr": "Le code complet, les résultats et le manuscrit se trouvent dans le dépôt du projet."
+  "en": "Full code, results and the manuscript are in the project repository: [github.com/kaylaarab/EXSU-500-Team-8](https://github.com/kaylaarab/EXSU-500-Team-8).",
+  "fr": "Le code complet, les résultats et le manuscrit se trouvent dans le dépôt du projet : [github.com/kaylaarab/EXSU-500-Team-8](https://github.com/kaylaarab/EXSU-500-Team-8)."
  },
  "masthead": {
   "en": "EXSU 500, Team 8. Research prototype.",
