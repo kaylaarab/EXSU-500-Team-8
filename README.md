@@ -5,6 +5,17 @@
 
 Team members: Siham Khaldoun, Larissa Chiu, Magalie Achim, Kayla Arab
 
+## Interactive demo
+
+**[Open the interface (English / French) →](7_interface/)**: discharge readmission check, patient view,
+worklist and a walk-through of how the model was built. Screenshots in
+[`7_interface/examples/`](7_interface/examples/README.md); how to run it in
+[`7_interface/README.md`](7_interface/README.md).
+
+**Live app:** *not online yet; the public link will be added here once it is deployed on Streamlit Community Cloud.*
+
+Course prototype for research and education. Not a medical device. Not for clinical use.
+
 ## Problem statement
 
 Diabetic patients are at elevated risk of early hospital readmission, which is
