@@ -23,6 +23,19 @@ ranked worklist, and a step-by-step explanation of how the model was built and t
 
 Course prototype for research and education. Not a medical device. Not for clinical use.
 
+## Presentation
+
+### ▶ Slide deck: **[claude.ai/artifact/8oiLC7KM88GiUa4XX7xhxA](https://claude.ai/artifact/8oiLC7KM88GiUa4XX7xhxA)**
+
+Ten slides for the 7-minute recorded presentation, with speaker notes; slide 9 is the live demo of the app above.
+The deck exports to PowerPoint or PDF.
+
+[Script with timings and demo steps](8_final_deliverables/presentation/presentation_script_draft.md) ·
+[where each number on the slides comes from](8_final_deliverables/presentation/slide_deck_notes.md) ·
+[pictures of every slide](8_final_deliverables/presentation/slides_preview/)
+
+<a href="8_final_deliverables/presentation/slides_preview/"><img src="8_final_deliverables/presentation/slides_preview/00_all_slides.png" alt="All ten slides of the presentation" width="640"></a>
+
 ## Problem statement
 
 Diabetic patients are at elevated risk of early hospital readmission, which is
