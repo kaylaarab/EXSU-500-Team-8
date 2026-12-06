@@ -38,7 +38,10 @@ Public interface (no login): https://exsu-500-team-8-readmission.streamlit.app/
 - [ ] **Live interface demo on screen** (slide 9). Open the app a minute before recording so it is awake.
 - [ ] Screen recording with narration is enough.
 
-Script and slide notes: `8_final_deliverables/presentation/` (deck link in `slide_deck_notes.md`).
+Slide deck (record from it): <https://claude.ai/artifact/8oiLC7KM88GiUa4XX7xhxA>. It is private to its owner until
+shared (Share in the deck), and exports to PowerPoint or PDF. Script with timings and demo steps:
+[`presentation_script_draft.md`](../8_final_deliverables/presentation/presentation_script_draft.md); slide notes and
+pictures: [`8_final_deliverables/presentation/`](../8_final_deliverables/presentation/).
 
 ## Before and after submitting
 
