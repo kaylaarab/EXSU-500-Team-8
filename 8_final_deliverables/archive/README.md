@@ -6,5 +6,6 @@ Nothing was edited or deleted; each file's history is still in git (`git log --f
 | File(s) | What it is |
 |---|---|
 | `Abstract - final manuscript.docx` ... `Results- final manuscript.docx`, `Credit contribution and AI statement - Final manuscript.docx` | Per-section drafts, later merged into `Final report.docx` |
-| `Final report.docx` | Merged report before the review comments (superseded by `../Final report Siham Comments.docx`) |
+| `Final report.docx` | Merged report before the review comments |
+| `Final report Siham Comments.docx` | The merged report with Siham's comments; Larissa's review was made on this file (`../Final_report_LCcomments.docx`) |
 | `Manuscript_Draft.docx`, `manuscript_draft.md`, `manuscript_outline.md` | First full draft (IEEE build with 3 figures) and the outline it was built from |

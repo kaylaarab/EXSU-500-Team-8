@@ -1,10 +1,11 @@
 # 8. Final deliverables (due Fri 11 Dec 2026, 45% of the course grade)
 
 > **Folder layout (updated 6 Dec 2026):** the current manuscript is
-> [`Final report Siham Comments.docx`](Final%20report%20Siham%20Comments.docx) (the team's merged report with the
-> latest review comments). Earlier versions were moved, unchanged, to [`archive/`](archive/): the per-section Word files,
-> `Final report.docx` (the version before Siham's review), and the first full draft `Manuscript_Draft.docx` /
-> `manuscript_draft.md` with its outline. New analyses added on 6 Dec are summarised in
+> [`Final_report_LCcomments.docx`](Final_report_LCcomments.docx), the team report with Larissa's review as tracked
+> changes and comments. [`Final_report_LCcomments_accepted.docx`](Final_report_LCcomments_accepted.docx) is the same
+> report with every change accepted. Earlier versions were moved, unchanged, to [`archive/`](archive/README.md): the
+> per-section Word files, `Final report.docx`, `Final report Siham Comments.docx` (the version Larissa reviewed), and
+> the first full draft `Manuscript_Draft.docx` / `manuscript_draft.md` with its outline. New analyses added on 6 Dec are summarised in
 > [`../5_results/extended/README.md`](../5_results/extended/README.md).
 
 | Item | File | Status |
