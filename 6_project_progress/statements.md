@@ -35,13 +35,13 @@ The midterm declared Siham as modelling lead; Larissa was added as co-lead becau
 ### How the CRediT lines were checked
 
 Each line was compared with the commit history (`git log --all --no-merges --author=...`) on 6 Dec 2026:
-- **Siham:** initial data collection and curation, scripts 00-22 (all original models, ablations, stacking, wider search), interface v1-v2, the
+- **Siham:** initial data collection and curation, scripts 00-22 (all original models, ablations, stacking, wider search), interface v1-v2, the test suites (software), the
   manuscript file with its figures, the presentation script, the two-reviewer audit (edits to the report, not its writing).
 - **Kayla:** repository and problem statement (1 Oct), midterm drafts, abstract, introduction, methods and results
   sections, and assembly of the final report (2 Dec); project administration as repository owner.
 - **Magalie:** midterm sections, related work, data, discussion, conclusion, and the first statements draft.
 - **Larissa:** validation and final checks across the project (scripts 23-31, the Table I re-run, the final model, the
-  test suites, the shuffled-label check), visualizations (Fig. 2 and the figure checks), interface v3, the reference rebuild, comment
+  shuffled-label check, the final test runs), visualizations (Fig. 2 and the figure checks), interface v3, the reference rebuild, comment
   answers (edits to the report) and the final integration (project administration of the final version). Conceptualization and Resources
   were contributed outside the repository: the project idea and verbal feedback were passed to Siham, so that one
   person ran the model testing instead of two people overwriting each other's experiments. These two roles therefore
