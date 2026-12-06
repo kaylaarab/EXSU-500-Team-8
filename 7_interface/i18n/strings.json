@@ -654,5 +654,129 @@
  "err_missing_cols": {
   "en": "missing columns: {cols}",
   "fr": "colonnes manquantes : {cols}"
+ },
+ "tval:Baseline (majority-class)": {
+  "en": "Baseline (majority-class)",
+  "fr": "Modèle de base (classe majoritaire)"
+ },
+ "tval:Logistic Regression": {
+  "en": "Logistic Regression",
+  "fr": "Régression logistique"
+ },
+ "tval:Logistic regression": {
+  "en": "Logistic regression",
+  "fr": "Régression logistique"
+ },
+ "tval:XGBoost (tuned on val)": {
+  "en": "XGBoost (tuned on val)",
+  "fr": "XGBoost (réglé sur l’ensemble d’ajustement)"
+ },
+ "tval:CatBoost (engineered features)": {
+  "en": "CatBoost (engineered features)",
+  "fr": "CatBoost (variables construites)"
+ },
+ "tval:Ensemble (CatBoost+XGBoost+LogReg blend)": {
+  "en": "Ensemble (CatBoost+XGBoost+LogReg blend)",
+  "fr": "Ensemble (mélange CatBoost + XGBoost + régression logistique)"
+ },
+ "tval:MLP (deep learning)": {
+  "en": "MLP (deep learning)",
+  "fr": "MLP (apprentissage profond)"
+ },
+ "tval:CatBoost": {
+  "en": "CatBoost",
+  "fr": "CatBoost"
+ },
+ "tval:XGBoost": {
+  "en": "XGBoost",
+  "fr": "XGBoost"
+ },
+ "tval:LightGBM": {
+  "en": "LightGBM",
+  "fr": "LightGBM"
+ },
+ "tval:race": {
+  "en": "race",
+  "fr": "origine ethnique"
+ },
+ "tval:sex": {
+  "en": "sex",
+  "fr": "sexe"
+ },
+ "tval:age": {
+  "en": "age",
+  "fr": "âge"
+ },
+ "tval:Caucasian": {
+  "en": "Caucasian",
+  "fr": "Blanc"
+ },
+ "tval:AfricanAmerican": {
+  "en": "AfricanAmerican",
+  "fr": "Afro-Américain"
+ },
+ "tval:Unknown": {
+  "en": "Unknown",
+  "fr": "Inconnu"
+ },
+ "tval:Other": {
+  "en": "Other",
+  "fr": "Autre"
+ },
+ "tval:Asian": {
+  "en": "Asian",
+  "fr": "Asiatique"
+ },
+ "tval:Hispanic": {
+  "en": "Hispanic",
+  "fr": "Hispanique"
+ },
+ "tval:Female": {
+  "en": "Female",
+  "fr": "Femme"
+ },
+ "tval:Male": {
+  "en": "Male",
+  "fr": "Homme"
+ },
+ "tval:under 50": {
+  "en": "under 50",
+  "fr": "moins de 50 ans"
+ },
+ "tval:50-69": {
+  "en": "50-69",
+  "fr": "50 à 69 ans"
+ },
+ "tval:70-79": {
+  "en": "70-79",
+  "fr": "70 à 79 ans"
+ },
+ "tval:80+": {
+  "en": "80+",
+  "fr": "80 ans et plus"
+ },
+ "tval:too few to conclude (under 30 readmissions)": {
+  "en": "too few to conclude (under 30 readmissions)",
+  "fr": "trop peu pour conclure (moins de 30 réadmissions)"
+ },
+ "tval:pseudo-temporal (latest 15% of patients as test)": {
+  "en": "pseudo-temporal (latest 15% of patients as test)",
+  "fr": "pseudo-temporelle (les 15 % de patients les plus récents en test)"
+ },
+ "tval:random patient split, same sizes (comparison)": {
+  "en": "random patient split, same sizes (comparison)",
+  "fr": "partage aléatoire par patient, mêmes tailles (comparaison)"
+ },
+ "tval:pseudo-external: admission source 'emergency room' held out": {
+  "en": "pseudo-external: admission source 'emergency room' held out",
+  "fr": "pseudo-externe : provenance « Urgence » mise de côté"
+ },
+ "tval:pseudo-external: admission source 'physician referral' held out": {
+  "en": "pseudo-external: admission source 'physician referral' held out",
+  "fr": "pseudo-externe : provenance « Orientation par un médecin » mise de côté"
+ },
+ "tval:pseudo-external: admission source 'transfer from another hospital' held out": {
+  "en": "pseudo-external: admission source 'transfer from another hospital' held out",
+  "fr": "pseudo-externe : provenance « Transfert d’un hôpital » mise de côté"
  }
 }
