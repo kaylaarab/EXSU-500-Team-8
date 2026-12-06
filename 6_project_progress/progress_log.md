@@ -2,6 +2,16 @@
 
 Newest first. One entry per significant piece of work, added when it is finished. The current summary, to-dos and key dates are in [`PROJECT_STATUS.md`](PROJECT_STATUS.md).
 
+## 2026-12-06 (CRediT and roles settled; merged to main)
+
+- **CRediT updated** in the report and `statements.md`, checked against the commit history: Siham + Formal analysis,
+  Investigation, Visualization, Writing – original draft; Kayla + Project administration. Larissa's Conceptualization
+  and Resources stay: done outside the repository (idea and verbal feedback passed to Siham so that one person ran the
+  model testing). Report still 8 pages; previous copy archived.
+- **Leads:** data Siham; modelling Siham and Larissa; interface Larissa; writing Kayla and Magalie.
+- **Interface public** at https://exsu-500-team-8-readmission.streamlit.app/ (deployed by Larissa from her fork; checked
+  at desktop, tablet and phone widths in a fresh browser, no login).
+
 ## 2026-12-06 (team decisions recorded)
 
 - **Decisions confirmed by Larissa:** MIT licence; GenAI statement keeps "ChatGPT (OpenAI, GPT-6)"; the midterm that

@@ -41,3 +41,12 @@ Applied to `Final_report_FINAL.docx` only (not marked in the tracked-changes fil
 - Fig. 2: the loose paragraph under the caption was merged into the caption.
 - Subheadings numbered "A." instead of "A-" (IEEE style) and kept with the text that follows; references left-aligned.
 - GenAI statement: model names added (above).
+
+## CRediT update (6 Dec 2026, later the same evening)
+
+Applied to `Final_report_FINAL.docx` only; the version before it is `archive/Final_report_FINAL (before CRediT update).docx`.
+- Siham Khaldoun: added Formal analysis, Investigation, Visualization and Writing – original draft (backed by her commits).
+- Kayla Arab: added Project administration (repository owner; assembled the report on 2 Dec).
+- Larissa Chiu: unchanged. Conceptualization and Resources were contributed outside the repository (see `../6_project_progress/statements.md`).
+- "Use of generative AI statement" heading now set in the same small capitals as the CRediT heading; an empty spacer
+  line above it was removed so the report stays at 8 pages.
