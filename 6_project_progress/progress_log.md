@@ -2,6 +2,15 @@
 
 Newest first. One entry per significant piece of work, added when it is finished. The current summary, to-dos and key dates are in [`PROJECT_STATUS.md`](PROJECT_STATUS.md).
 
+## 2026-12-06 (writing roles corrected; interface walk-through)
+
+- **CRediT corrected:** Writing original draft removed from Siham and Larissa (the report was written by Kayla and
+  Magalie; Siham and Larissa provided edits only). The dash after "Writing" dropped in all roles. Report still 8 pages;
+  previous copy archived.
+- **Interface README rebuilt** around the public link: device table (desktop, iPad, iPhone; one link that scales),
+  what each tab shows, how it was built, and a 7-step screenshot walk-through (`7_interface/walkthrough/`). The main
+  README now leads with the live link and the walk-through.
+
 ## 2026-12-06 (CRediT and roles settled; merged to main)
 
 - **CRediT updated** in the report and `statements.md`, checked against the commit history: Siham + Formal analysis,

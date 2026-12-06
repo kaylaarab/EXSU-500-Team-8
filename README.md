@@ -7,12 +7,19 @@ Team members: Siham Khaldoun, Larissa Chiu, Magalie Achim, Kayla Arab
 
 ## Interactive demo
 
-**[Open the interface (English / French) →](7_interface/)**: discharge readmission check, patient view,
-worklist and a walk-through of how the model was built. Screenshots in
-[`7_interface/examples/`](7_interface/examples/README.md); how to run it in
-[`7_interface/README.md`](7_interface/README.md).
+### ▶ Live app: **[exsu-500-team-8-readmission.streamlit.app](https://exsu-500-team-8-readmission.streamlit.app/)**
 
-**Live app: <https://exsu-500-team-8-readmission.streamlit.app/>** (public, no login; may take about 30 s to wake up).
+Public, no login, nothing to install, fully usable. One link for **desktop, iPad / tablet and iPhone / phone**: the app
+detects the screen size and scales to it. If it has been idle for a few days, press the wake-up button and wait
+about 30 seconds.
+
+What it shows: a 30-day readmission risk check for the discharge team, a plain-language patient and family view, a
+ranked worklist, and a step-by-step explanation of how the model was built and tested, in English and French.
+
+**[Walk-through demo with screenshots →](7_interface/README.md#walk-through-demo-screenshots)** ·
+[how it was built](7_interface/README.md#how-it-was-built) · [run it on your own computer](7_interface/README.md#run-it-on-your-computer)
+
+<a href="7_interface/README.md#walk-through-demo-screenshots"><img src="7_interface/walkthrough/02_desktop_result.png" alt="The interface showing a risk result" width="640"></a>
 
 Course prototype for research and education. Not a medical device. Not for clinical use.
 

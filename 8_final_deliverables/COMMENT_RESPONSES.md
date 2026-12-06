@@ -50,3 +50,11 @@ Applied to `Final_report_FINAL.docx` only; the version before it is `archive/Fin
 - Larissa Chiu: unchanged. Conceptualization and Resources were contributed outside the repository (see `../6_project_progress/statements.md`).
 - "Use of generative AI statement" heading now set in the same small capitals as the CRediT heading; an empty spacer
   line above it was removed so the report stays at 8 pages.
+
+## Writing-role update (6 Dec 2026, last change)
+
+Previous copy: `archive/Final_report_FINAL (before writing-role update).docx`.
+- Writing original draft removed from Siham and Larissa: the report was written by Kayla and Magalie; Siham and Larissa
+  provided edits (Writing review & editing).
+- The dash after "Writing" dropped in every CRediT role ("Writing original draft", "Writing review & editing").
+- The empty line above the AI-statement heading restored; still 8 pages.
