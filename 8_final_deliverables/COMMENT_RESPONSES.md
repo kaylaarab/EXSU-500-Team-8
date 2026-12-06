@@ -58,3 +58,10 @@ Previous copy: `archive/Final_report_FINAL (before writing-role update).docx`.
   provided edits (Writing review & editing).
 - The dash after "Writing" dropped in every CRediT role ("Writing original draft", "Writing review & editing").
 - The empty line above the AI-statement heading restored; still 8 pages.
+
+## Validation and data-role update (6 Dec 2026, last change)
+
+Previous copy: `archive/Final_report_FINAL (before validation and data-role update).docx`. Still 8 pages.
+- Siham: Validation removed. She did the data collection and curation, investigation and original model runs.
+- Larissa: Data curation and Investigation removed. She did the validation and final checks across the project and the
+  visualization checks.

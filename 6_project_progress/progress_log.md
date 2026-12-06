@@ -2,6 +2,12 @@
 
 Newest first. One entry per significant piece of work, added when it is finished. The current summary, to-dos and key dates are in [`PROJECT_STATUS.md`](PROJECT_STATUS.md).
 
+## 2026-12-06 (validation and data roles corrected)
+
+- **CRediT:** Validation removed from Siham (data collection, curation and the original model runs are hers);
+  Data curation and Investigation removed from Larissa (validation, final checks and visualizations are hers).
+  Report still 8 pages; previous copy archived.
+
 ## 2026-12-06 (writing roles corrected; interface walk-through)
 
 - **CRediT corrected:** Writing original draft removed from Siham and Larissa (the report was written by Kayla and
