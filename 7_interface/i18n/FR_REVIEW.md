@@ -84,3 +84,23 @@ whether their axis labels are in English only.
 `app_title`, `subtitle`, all `band_*`, `risk_label`, `patient_*`, `help_1`–`help_5`, `act_low_*`, `act_mod_*`,
 `excluded_dispo`, `next_steps_note` (keeping the ADA title in English is right), `how_1_b`, `how_8_b`, `masthead`,
 *ASC* for AUROC, decimal commas (`0,68`, `11,4 %`), *téléverser*, *coordonnateur*.
+
+---
+
+## Follow-up, 6 Dec 2026: English wording pass ("unslop") and second French read
+
+The English text was checked with the *unslop* writing skill (word, sentence and structure level, for plain UI and
+patient copy). It is mostly clean. Three changes, made in both languages:
+
+| Key | Before (EN) | After (EN) | Why |
+|---|---|---|---|
+| `how_7_b` | One published model reports 0.97 AUROC… | EmbPred30 (Sarthak et al., 2020) reports 0.97 AUROC… | Name the source instead of a vague reference (from `4_benchmarking/embpred30_review.md`). FR: *Sarthak et coll., 2020*. |
+| `how_intro` | …built and tested, for full transparency. | …built and tested. | "For full transparency" adds nothing checkable. FR: *en toute transparence* removed. |
+| `how_links` | …are in the project repository. | …are in the project repository: [github.com/kaylaarab/EXSU-500-Team-8](https://github.com/kaylaarab/EXSU-500-Team-8). | The sentence pointed to the repository without linking it. |
+
+Kept on purpose: the "X, not Y" sentences (`limits_line`, `shap_caption`, `how_8_b`, `patient_not_prediction`) are
+clinical caveats, not style; the question titles in *How this works* suit a lay walk-through; the emoji in the
+"what helps" list are deliberate visual cues for patients.
+
+Second French read of all 136 strings: two consistency fixes. `f_changed` now says *antidiabétique*, like `f_on_dm`;
+`f_ndx` says *documentés*, like the *Non documenté* option labels. No other issues found.
