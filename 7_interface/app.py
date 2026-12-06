@@ -119,7 +119,40 @@ ADM_SRC_OPTS = coded("admission_source_id", ADM_SRC)
 assert set(DISCH_OPTS) == set(cfg["choices"]["discharge_disposition_id"])
 
 
+# Admitting service: dataset codes shown as readable names
+SPECIALTY = {
+    "Unknown": ("Not recorded", "Non précisé"),
+    "InternalMedicine": ("Internal medicine", "Médecine interne"),
+    "Emergency/Trauma": ("Emergency / trauma", "Urgence / traumatologie"),
+    "Family/GeneralPractice": ("Family / general practice", "Médecine familiale / générale"),
+    "Cardiology": ("Cardiology", "Cardiologie"),
+    "Surgery-General": ("General surgery", "Chirurgie générale"),
+    "Nephrology": ("Nephrology", "Néphrologie"),
+    "Orthopedics": ("Orthopedics", "Orthopédie"),
+    "Orthopedics-Reconstructive": ("Reconstructive orthopedics", "Orthopédie reconstructive"),
+    "Radiologist": ("Radiology", "Radiologie"),
+    "Pulmonology": ("Pulmonology", "Pneumologie"),
+    "Psychiatry": ("Psychiatry", "Psychiatrie"),
+    "Urology": ("Urology", "Urologie"),
+    "Surgery-Cardiovascular/Thoracic": ("Cardiovascular / thoracic surgery", "Chirurgie cardiovasculaire / thoracique"),
+    "ObstetricsandGynecology": ("Obstetrics and gynecology", "Obstétrique et gynécologie"),
+    "Gastroenterology": ("Gastroenterology", "Gastroentérologie"),
+    "Surgery-Vascular": ("Vascular surgery", "Chirurgie vasculaire"),
+    "Surgery-Neuro": ("Neurosurgery", "Neurochirurgie"),
+    "PhysicalMedicineandRehabilitation": ("Physical medicine and rehabilitation", "Médecine physique et réadaptation"),
+    "Oncology": ("Oncology", "Oncologie"),
+    "Pediatrics": ("Pediatrics", "Pédiatrie"),
+    "Hematology/Oncology": ("Hematology / oncology", "Hématologie / oncologie"),
+    "Neurology": ("Neurology", "Neurologie"),
+    "Pediatrics-Endocrinology": ("Pediatric endocrinology", "Endocrinologie pédiatrique"),
+    "Otolaryngology": ("Otolaryngology (ENT)", "Oto-rhino-laryngologie (ORL)"),
+}
+assert set(cfg["choices"]["medical_specialty"]) <= set(SPECIALTY)
+
+
 def show_value(f, v):
+    if f == "medical_specialty":
+        return L(SPECIALTY.get(v, (v, v)))
     if f == "discharge_disposition_id":
         return L(DISCH_OPTS.get(v, (v, v)))
     if f == "admission_type_id":
@@ -206,6 +239,19 @@ if not st.session_state.get("_booted"):
 def load_preset(name):
     st.session_state.update(PRESETS[name])
     st.session_state.pop("last", None)
+
+
+# Drop-down boxes whose choices are translated. The browser keeps showing the text of the choice that was
+# selected before a language switch, so the switch re-sets each one; Streamlit then sends the selection
+# again and the box redraws it in the new language.
+TRANSLATED_SELECTS = ("k_disch", "k_d1", "k_insulin", "k_adm_type", "k_adm_src", "k_a1c", "k_glu",
+                      "k_metformin", "k_changed", "k_on_dm", "k_d2", "k_d3", "k_specialty")
+
+
+def refresh_selects():
+    for k in TRANSLATED_SELECTS:
+        if k in st.session_state:
+            st.session_state[k] = st.session_state[k]
 
 
 # ---------------------------------------------------------------- layout: phone / tablet friendly
@@ -325,7 +371,7 @@ div[data-baseweb="select"] > div, .stNumberInput input {{ min-height: 2.8rem; }}
 top_l, top_r = st.columns([5, 2], vertical_alignment="bottom")
 with top_r:
     st.radio(T("lang_label"), ["en", "fr"], format_func=lambda v: {"en": "English", "fr": "Français"}[v],
-             horizontal=True, key="lang", label_visibility="collapsed")
+             horizontal=True, key="lang", label_visibility="collapsed", on_change=refresh_selects)
 with top_l:
     st.markdown(f"""<div class="masthead">
 <h1>{T('app_title')}</h1><div class="sub">{T('subtitle')}</div></div>""", unsafe_allow_html=True)
@@ -378,7 +424,8 @@ with tab_check:
                 dg = [g for g in DIAG if g in cfg["choices"]["diag_2_group"]]
                 d2 = st.selectbox(T("f_d2"), dg, format_func=lambda v: L(DIAG[v]), key="k_d2")
                 d3 = st.selectbox(T("f_d3"), dg, format_func=lambda v: L(DIAG[v]), key="k_d3")
-                specialty = st.selectbox(T("f_specialty"), cfg["choices"]["medical_specialty"], key="k_specialty")
+                specialty = st.selectbox(T("f_specialty"), cfg["choices"]["medical_specialty"],
+                                         format_func=lambda v: L(SPECIALTY.get(v, (v, v))), key="k_specialty")
             st.caption("🔒 " + T("hidden_note"))
             go = st.form_submit_button(T("estimate"), type="primary", width="stretch")
 

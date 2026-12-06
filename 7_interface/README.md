@@ -87,12 +87,12 @@ team can follow up (here the top 20%, which catches about 38% of readmissions) a
 - **Numbers on screen** (risk groups, "22 of 100", worklist capacity) come from the unseen test patients
   ([`assets/`](assets/)).
 - **French** reviewed by hand and corrected on 6 Dec 2026 ([`i18n/FR_REVIEW.md`](i18n/FR_REVIEW.md)); a francophone
-  clinician still needs to approve it before real use. Known gap: some drop-down choices (for example "Skilled nursing
-  facility") still show in English on the French screen.
+  clinician still needs to approve it before real use. Every drop-down choice, including the admitting service, is
+  translated, and switching language redraws the choices already selected (fixed 6 Dec 2026).
 - **Typeface:** Atkinson Hyperlegible, designed for low-vision readers, stored in [`fonts/`](fonts/) (SIL Open
   Font License), so the app does not call a font service.
 - **Hosting:** Streamlit Community Cloud, free, deployed from GitHub (next section).
-- **Tests:** 12 automated tests (below). **Earlier versions** are kept unchanged in [`archive/`](archive/README.md).
+- **Tests:** 13 automated tests (below). **Earlier versions** are kept unchanged in [`archive/`](archive/README.md).
 
 ## Where the public app runs
 
@@ -162,9 +162,9 @@ Stop the codespace when you are done so it does not use your free hours.
 python -m pytest 7_interface/test_app.py -v
 ```
 
-12 headless tests (Streamlit's test harness): every string has English and French, both examples score, the
+13 headless tests (Streamlit's test harness): every string has English and French, both examples score, the
 excluded "died or hospice" case is refused, the French switch works, the worklist demo and CSV upload rank
-patients, and so on. Last run 6 Dec 2026: 12 passed.
+patients, French drop-downs show French choices, and so on. Last run 6 Dec 2026: 13 passed.
 
 ## Files
 
