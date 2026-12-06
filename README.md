@@ -191,7 +191,7 @@ independent and can run in either order.
 `ext_common.py` holds shared helpers for scripts 23-31; `build_experiment_log.py` rebuilds
 `5_results/model_variations_log.md`. Tests: `pytest 8_final_deliverables/test_pipeline_integrity.py 7_interface/test_app.py`.
 
-**Required repository items:** model card ([`MODEL_CARD.md`](MODEL_CARD.md)); licence ([`LICENSE`](LICENSE), MIT); CRediT and Generative-AI statements ([`6_project_progress/statements.md`](6_project_progress/statements.md), the same text as in the final report); calibration and subgroup analysis ([`5_results/evaluation/`](5_results/evaluation/README.md), [`5_results/final_model/`](5_results/final_model/README.md)).
+**Required repository items:** model card ([`MODEL_CARD.md`](MODEL_CARD.md)); licence ([`LICENSE`](LICENSE), MIT: it covers the code and documents in this repository; the dataset is not included and is distributed by the UCI Machine Learning Repository under CC BY 4.0, and third-party papers in `4_benchmarking/` keep their own licences); CRediT and Generative-AI statements ([`6_project_progress/statements.md`](6_project_progress/statements.md), the same text as in the final report); calibration and subgroup analysis ([`5_results/evaluation/`](5_results/evaluation/README.md), [`5_results/final_model/`](5_results/final_model/README.md)).
 
 ## Use of Generative AI
 
