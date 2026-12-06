@@ -1,8 +1,10 @@
 # 8. Final deliverables (due Fri 11 Dec 2026, 45% of the course grade)
 
 > **Folder layout (updated 6 Dec 2026, evening):** the current manuscript is
-> **[`Final_report_FINAL.docx`](Final_report_FINAL.docx)**, the clean copy to submit (8 pages, abstract 248 words, no
-> comments or tracked changes; [LibreOffice preview PDF](Final_report_FINAL%20preview.pdf)).
+> **[`Final_report_FINAL.pdf`](Final_report_FINAL.pdf)** and its Word source **[`Final_report_FINAL.docx`](Final_report_FINAL.docx)**,
+> the clean copies to submit (8 pages, abstract 248 words, no comments or tracked changes). The specification
+> (Section 7) asks for **both**: the PDF and the editable source. The PDF was made with LibreOffice; if a member
+> exports a new PDF from Word, check it is still 8 pages and replace this one.
 > - **Review comments answered:** what each of Siham's 2 and Larissa's 11 comments asked and how it was settled is in
 >   [`COMMENT_RESPONSES.md`](COMMENT_RESPONSES.md). All are settled. Word may paginate slightly differently: export a PDF from Word and confirm 8 pages.
 > - The same report with the whole review history visible (Larissa's tracked changes, author "larichiu"; the final-model
@@ -20,7 +22,7 @@
 
 | Item | File | Status |
 |---|---|---|
-| Manuscript (6-8 pages, IEEE) | [`Final_report_FINAL.docx`](Final_report_FINAL.docx) (8 pages); review history in [`Final_report_FINAL (tracked changes and comments).docx`](Final_report_FINAL%20(tracked%20changes%20and%20comments).docx); comment answers in [`COMMENT_RESPONSES.md`](COMMENT_RESPONSES.md) | **final, publication-ready** (export the PDF from Word before submitting); every reference read by a team member (2026-11-17, `4_benchmarking/team_literature_log.md`); CRediT updated 6 Dec from the commit history and Larissa's account of offline work (`../6_project_progress/statements.md`) |
+| Manuscript (6-8 pages, IEEE; PDF + source) | [`Final_report_FINAL.pdf`](Final_report_FINAL.pdf) and [`Final_report_FINAL.docx`](Final_report_FINAL.docx) (8 pages); review history in [`Final_report_FINAL (tracked changes and comments).docx`](Final_report_FINAL%20(tracked%20changes%20and%20comments).docx); comment answers in [`COMMENT_RESPONSES.md`](COMMENT_RESPONSES.md) | **final, publication-ready**; submit both files on myCourses; every reference read by a team member (2026-11-17, `4_benchmarking/team_literature_log.md`); CRediT updated 6 Dec from the commit history and Larissa's account of offline work (`../6_project_progress/statements.md`) |
 | — outline it was built from | [`manuscript_outline.md`](archive/manuscript_outline.md) | mapping to repo material, kept for reference |
 | 7-minute recorded presentation | [`presentation/`](presentation/): script, slide deck notes, [`slides_preview/`](presentation/slides_preview/) | **rebuilt 6 Dec 2026** with the 6 Dec numbers (Table I re-run, final model 0.685, tuning, shuffled-label test); new deck link in `presentation/slide_deck_notes.md`; old notes in `presentation/archive/`; **still needed**: speaker-slot assignment, the recording |
 | Repository (public release optional, +3%) | this repository | model card (best model and interface model), MIT licence, final CRediT and GenAI statements (`../6_project_progress/statements.md`, same text as the report) |

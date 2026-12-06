@@ -19,3 +19,4 @@ Nothing was deleted; each file's history is still in git (`git log --follow -- "
 | `Final_report_FINAL (before writing-role update).docx` | Report after the first CRediT update, before Writing original draft was removed from Siham and Larissa and the dash after "Writing" was dropped. Moved here unchanged on 6 Dec |
 | `Final_report_FINAL (before validation and data-role update).docx` | Report before Validation was removed from Siham and Data curation and Investigation from Larissa. Moved here unchanged on 6 Dec |
 | `Final_report_FINAL (before Siham conceptualization).docx` | Report before Conceptualization was added to Siham's CRediT line. Moved here unchanged on 6 Dec |
+| `Final_report_FINAL preview (LibreOffice, superseded by Final_report_FINAL.pdf).pdf` | The LibreOffice preview PDF, identical to `../Final_report_FINAL.pdf`, which replaces it under a clearer name. Moved here on 6 Dec |
