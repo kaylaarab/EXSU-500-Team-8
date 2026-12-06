@@ -148,3 +148,23 @@ python -m pytest 7_interface/test_app_v2.py 7_interface/test_app.py -v
   deployed app does not call a font service. Styling is CSS inside `app_v2.py` only, so `app.py` looks exactly as before.
 - **Demo data only:** `examples/worklist_demo_made_up.csv` is invented. Never upload identifiable patient information.
 - New copies of the extended results in `assets/` (`threshold_table.csv`, `clinical_impact_curve.png`, `grouped_cv_summary.csv`, `temporal_external.csv`).
+
+## Deploying `app_v2.py` publicly (Streamlit Community Cloud, free)
+
+The repository is public, the model file is small (it ships with the repo) and `requirements.txt` sits next to the app,
+so no code changes are needed.
+
+1. Go to <https://share.streamlit.io>, sign in with a GitHub account that has write access to `kaylaarab/EXSU-500-Team-8`.
+2. **Create app → Deploy a public app from GitHub**:
+   - Repository: `kaylaarab/EXSU-500-Team-8`
+   - Branch: `main` once the interface work is merged (until then, the working branch)
+   - Main file path: `7_interface/app_v2.py`
+   - **App URL**: choose the subdomain here, e.g. `exsu500-team8-readmission` → `https://exsu500-team8-readmission.streamlit.app`
+     (the name is only reserved once the app is deployed; pick another if it is taken)
+   - Advanced settings → Python 3.12. No secrets are needed.
+3. Deploy, open the URL, run the two example buttons, the worklist demo and the French toggle, then put the link in
+   the main README and the report.
+
+Keep in mind: the app must stay live until 1 May 2027 for the bonus. Community Cloud puts apps to sleep after a period
+without visitors; anyone opening the link can wake it (about 30 s). Inputs are not stored. The "not a medical device"
+notice and "do not enter real patient information" stay on every tab.

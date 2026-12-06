@@ -437,8 +437,8 @@ with tab_check:
                 st.caption(T("shap_caption"))
 
             st.markdown(f'<div class="section-title">{T("next_steps")}</div>', unsafe_allow_html=True)
-            acts = {"low": ["act_low_1", "act_low_2"], "moderate": ["act_mod_1", "act_mod_2", "act_mod_3"],
-                    "high": ["act_high_1", "act_high_2", "act_high_3", "act_high_4"]}[band]
+            acts = {"low": ["act_low_1", "act_low_2", "act_low_3"], "moderate": ["act_mod_1", "act_mod_2", "act_mod_3", "act_mod_4"],
+                    "high": ["act_high_1", "act_high_2", "act_high_3", "act_high_4", "act_high_5"]}[band]
             for a in acts:
                 st.checkbox(T(a), key=f"act_{a}")
             st.caption("📝 " + T("next_steps_note"))

@@ -158,7 +158,18 @@ A step-by-step walk-through with Next/Back buttons:
 7. Limits and what would be needed before clinical use.
 8. Links to the repository and the paper.
 
-## 5. Decisions still needed from the team
+## 5. Decisions (recorded 6 Dec 2026)
+
+| # | Question | Decision |
+|---|---|---|
+| 1 | Primary user | Transitions-of-care team, as recommended |
+| 2 | Suggested actions | Agreed, provided they follow current guidance. Wording now follows the ADA Standards of Care in Diabetes 2026, section 16 (follow-up within 1 month, or 1–2 weeks if diabetes medications changed) and the AHRQ minimum discharge plan; still shown as a draft for the clinical lead |
+| 3 | Worklist | Included, with the demo CSV upload ready for the demo |
+| 4 | Public deployment | Yes (Streamlit Community Cloud); see `README.md`, "Deploying" |
+| 5 | French review | French text to be checked with DeepL's correction tool, then by a francophone clinician |
+| 6 | Sex, race, payer | Hidden in the clinician view (see `5_results/extended/hidden_vs_visible_attributes.csv`) |
+
+## 6. Original list of decisions needed (kept for the record)
 1. Is the primary user the transitions-of-care team, as recommended?
 2. The suggested-actions wording: who approves it? A nurse or physician on or near the team, or a cited guideline (ADA Standards
    of Care, section 16: hospital discharge planning).

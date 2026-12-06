@@ -212,44 +212,44 @@
   "fr": "Prochaines étapes suggérées"
  },
  "next_steps_note": {
-  "en": "Draft wording for the team’s clinical lead to approve; based on general discharge-planning recommendations (ADA Standards of Care, section 16).",
-  "fr": "Formulation provisoire à faire approuver par le responsable clinique de l’équipe; fondée sur les recommandations générales de planification du congé (ADA Standards of Care, section 16)."
+  "en": "Draft for the clinical lead to approve. Based on the ADA Standards of Care in Diabetes 2026, section 16 (transition from hospital: follow-up within 1 month, or 1–2 weeks if medications changed) and the AHRQ minimum discharge plan (medication reconciliation, structured discharge communication, education).",
+  "fr": "Version provisoire à faire approuver par le responsable clinique. Fondée sur les ADA Standards of Care in Diabetes 2026, section 16 (transition après l’hospitalisation : suivi dans un délai d’un mois, ou de 1 à 2 semaines si les médicaments ont changé) et sur le plan de congé minimal de l’AHRQ (bilan comparatif des médicaments, communication structurée au congé, enseignement)."
  },
  "act_low_1": {
-  "en": "Standard discharge teaching and written medication list",
-  "fr": "Enseignement standard au congé et liste écrite des médicaments"
+  "en": "Medication reconciliation and a written medication list",
+  "fr": "Bilan comparatif des médicaments et liste écrite des médicaments"
  },
  "act_low_2": {
-  "en": "Usual follow-up with family doctor",
-  "fr": "Suivi habituel avec le médecin de famille"
+  "en": "Diabetes education: warning signs and who to call",
+  "fr": "Enseignement sur le diabète : signes d’alerte et personne à appeler"
  },
  "act_mod_1": {
   "en": "Medication reconciliation before discharge",
   "fr": "Bilan comparatif des médicaments avant le congé"
  },
  "act_mod_2": {
-  "en": "Follow-up appointment booked within 1–2 weeks",
-  "fr": "Rendez-vous de suivi fixé dans 1 à 2 semaines"
+  "en": "Follow-up visit within 1–2 weeks if diabetes medications changed, otherwise within 1 month",
+  "fr": "Visite de suivi dans 1 à 2 semaines si les médicaments contre le diabète ont changé, sinon dans un délai d’un mois"
  },
  "act_mod_3": {
-  "en": "Check the patient knows who to call and warning signs",
-  "fr": "Vérifier que le patient sait qui appeler et connaît les signes d’alerte"
+  "en": "Discharge summary sent to the family doctor",
+  "fr": "Résumé de congé transmis au médecin de famille"
  },
  "act_high_1": {
-  "en": "Follow-up phone call within 72 hours",
-  "fr": "Appel de suivi dans les 72 heures"
+  "en": "Follow-up visit within 1–2 weeks, booked before discharge",
+  "fr": "Visite de suivi dans 1 à 2 semaines, fixée avant le congé"
  },
  "act_high_2": {
-  "en": "Clinic visit within 7 days, booked before discharge",
-  "fr": "Visite en clinique dans les 7 jours, fixée avant le congé"
+  "en": "Early phone contact to review glucose readings and medication changes",
+  "fr": "Appel rapide pour revoir les glycémies et les changements de médicaments"
  },
  "act_high_3": {
-  "en": "Pharmacist medication review (insulin and other changes)",
-  "fr": "Révision des médicaments par un pharmacien (insuline et autres changements)"
+  "en": "Pharmacist medication reconciliation (insulin and other changes)",
+  "fr": "Bilan comparatif des médicaments par un pharmacien (insuline et autres changements)"
  },
  "act_high_4": {
-  "en": "Involve caregiver; check home support",
-  "fr": "Impliquer l’aidant; vérifier le soutien à domicile"
+  "en": "Involve the caregiver; check home support and supplies",
+  "fr": "Impliquer l’aidant; vérifier le soutien et le matériel à domicile"
  },
  "excluded_dispo": {
   "en": "Patients who died or went to hospice were excluded from training because they cannot be readmitted. No score is given.",
@@ -534,5 +534,17 @@
  "band_scale": {
   "en": "Low: under {lo}. Moderate: {lo} to {hi}. High: {hi} or more.",
   "fr": "Faible : moins de {lo}. Modéré : de {lo} à {hi}. Élevé : {hi} ou plus."
+ },
+ "act_low_3": {
+  "en": "Follow-up visit within 1 month (family doctor or diabetes team)",
+  "fr": "Visite de suivi dans un délai d’un mois (médecin de famille ou équipe de diabète)"
+ },
+ "act_mod_4": {
+  "en": "Diabetes education: warning signs and who to call",
+  "fr": "Enseignement sur le diabète : signes d’alerte et personne à appeler"
+ },
+ "act_high_5": {
+  "en": "Discharge summary sent to the family doctor",
+  "fr": "Résumé de congé transmis au médecin de famille"
  }
 }
