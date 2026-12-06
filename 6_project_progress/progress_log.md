@@ -2,6 +2,16 @@
 
 Newest first. One entry per significant piece of work, added when it is finished. The current summary, to-dos and key dates are in [`PROJECT_STATUS.md`](PROJECT_STATUS.md).
 
+## 2026-12-06 (final report combined)
+
+- **One final report.** The final-model update (AUROC 0.685, shuffled-label test, model-tuning sentence, Table I row)
+  was re-applied as tracked changes (author "Claude") on top of Larissa's review, in
+  `8_final_deliverables/archive/Final_report_LCcomments.docx`. Accepting every change and removing the comments gives
+  `8_final_deliverables/Final_report_FINAL.docx` (8 pages, abstract 250 words). A few repeated sentences were cut, as
+  tracked deletions, to stay within 8 pages. Superseded drafts moved to `8_final_deliverables/archive/`.
+- **Final model re-run** (`scripts/31_final_model.py`, after `scripts/01_preprocess.py` on a fresh download): every
+  output table matched the committed one exactly.
+
 ## 2026-12-06 (Larissa)
 
 - **Final report reviewed** (`8_final_deliverables/Final_report_LCcomments.docx`, with tracked changes and comments, plus `_accepted.docx` with every change accepted). The review covers wording, citations (seven missing references added as [23] to [29]), the CRediT statement, and a check of each number against the results files. Siham's version is kept unchanged in `8_final_deliverables/archive/`.

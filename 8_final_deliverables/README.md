@@ -1,28 +1,23 @@
 # 8. Final deliverables (due Fri 11 Dec 2026, 45% of the course grade)
 
 > **Folder layout (updated 6 Dec 2026):** the current manuscript is
-> **two versions of the report, both started from `Final report Siham Comments.docx` on 6 Dec; the team must
-> combine them before submission:**
-> - [`Final_report_LCcomments.docx`](Final_report_LCcomments.docx): Larissa's review as tracked changes and comments;
->   [`Final_report_LCcomments_accepted.docx`](Final_report_LCcomments_accepted.docx) is the same report with every
->   change accepted.
-> - [`Final report - final model numbers (clean).docx`](Final%20report%20-%20final%20model%20numbers%20(clean).docx):
->   Siham's reviewed report (her comments kept) with the 6 Dec final-model changes accepted: the adopted final model
->   (AUROC 0.685), the shuffled-label test, and a Discussion sentence on the model-tuning experiments
->   (`scripts/27_models_and_tuning.py`). The marked-up version is
->   [`archive/Final report - final model numbers (tracked changes).docx`](archive/Final%20report%20-%20final%20model%20numbers%20(tracked%20changes).docx);
->   a picture of every change is in [`manuscript_changes/`](manuscript_changes/). Number sources:
->   [`FINAL_MODEL_NUMBERS_TO_UPDATE.md`](FINAL_MODEL_NUMBERS_TO_UPDATE.md) and
->   [`../5_results/final_model/`](../5_results/final_model/).
+> **[`Final_report_FINAL.docx`](Final_report_FINAL.docx)**, the clean copy to submit (8 pages, abstract 250 words, no
+> comments or tracked changes). It is [`archive/Final_report_LCcomments.docx`](archive/Final_report_LCcomments.docx)
+> with every tracked change accepted. That file holds all the review history as tracked changes and comments:
+> Larissa's review (author "larichiu") and the final-model update (author "Claude": the adopted final model with
+> AUROC 0.685, the shuffled-label test, the model-tuning sentence, a Table I row, and a few cuts of repeated text to
+> stay within 8 pages). Number sources: [`FINAL_MODEL_NUMBERS_TO_UPDATE.md`](FINAL_MODEL_NUMBERS_TO_UPDATE.md),
+> [`../5_results/main_models/`](../5_results/main_models/) and [`../5_results/final_model/`](../5_results/final_model/)
+> (re-run on 6 Dec 2026; every number reproduced).
 >
-> Earlier versions were moved, unchanged, to [`archive/`](archive/README.md): the per-section Word files,
-> `Final report.docx`, `Final report Siham Comments.docx`, and the first full draft `Manuscript_Draft.docx` /
+> Earlier versions are in [`archive/`](archive/README.md), next to `Final report Siham Comments.docx`: the per-section
+> Word files, `Final report.docx`, the superseded final-model drafts, and the first full draft `Manuscript_Draft.docx` /
 > `manuscript_draft.md` with its outline. New analyses added on 6 Dec are summarised in
 > [`../5_results/extended/README.md`](../5_results/extended/README.md).
 
 | Item | File | Status |
 |---|---|---|
-| Manuscript (6-8 pages, IEEE) | [`manuscript_draft.md`](archive/manuscript_draft.md) source; [`Manuscript_Draft.docx`](archive/Manuscript_Draft.docx) IEEE two-column build with the 3 figures embedded, 6 pages | **not yet final**: reference-reading confirmed done for all (2026-11-17, `4_benchmarking/team_literature_log.md`); still needs CRediT lines confirmed by Larissa and Magalie (currently proposed, not theirs) and GenAI statement signed off |
+| Manuscript (6-8 pages, IEEE) | [`Final_report_FINAL.docx`](Final_report_FINAL.docx) (8 pages); review history in [`archive/Final_report_LCcomments.docx`](archive/Final_report_LCcomments.docx) | **ready for team sign-off**; earlier note on the first draft: reference-reading confirmed done for all (2026-11-17, `4_benchmarking/team_literature_log.md`); still needs CRediT lines confirmed by Larissa and Magalie (currently proposed, not theirs) and GenAI statement signed off |
 | — outline it was built from | [`manuscript_outline.md`](archive/manuscript_outline.md) | mapping to repo material, kept for reference |
 | 7-minute recorded presentation | [`presentation/`](presentation/) — script, slide deck notes | script numbers refreshed 2026-11-16; 10-slide deck built (link in `presentation/slide_deck_notes.md`) with the 3 result figures embedded and matching speaker notes; **still needed**: speaker-slot assignment (who presents which slide), the actual recording |
 | Repository (public release optional, +3%) | this repository | model card done; licence **proposed, not yet formally confirmed by the team**; statements drafted, pending member sign-off |

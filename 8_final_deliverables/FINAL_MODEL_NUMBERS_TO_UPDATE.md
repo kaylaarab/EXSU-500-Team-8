@@ -1,7 +1,8 @@
 # Manuscript numbers to update after adopting the final model (6 Dec 2026)
 
 The final model changed (see `5_results/final_model/README.md`). **Applied 6 Dec 2026** and accepted:
-current manuscript `Final report - final model numbers (clean).docx`; marked-up version in `archive/`. This list is kept as
+current manuscript `Final_report_FINAL.docx`; tracked changes in `archive/Final_report_LCcomments.docx`. All numbers were
+reproduced exactly by re-running `scripts/31_final_model.py` on 6 Dec 2026. This list is kept as
 the source of each number.
 
 | Where | Old | New |

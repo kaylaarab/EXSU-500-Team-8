@@ -3,7 +3,7 @@
 Each image is a crop of the marked-up version
 (`../archive/Final report - final model numbers (tracked changes).docx`), rendered to PDF: inserted text is
 underlined and coloured, deleted text struck through. All changes are accepted in the current manuscript
-`../Final report - final model numbers (clean).docx`. Page numbers refer to the 9-page marked-up rendering.
+`../archive/Final report - final model numbers (clean).docx` (a first draft of the update, superseded by `../Final_report_FINAL.docx`). Page numbers refer to the 9-page marked-up rendering.
 Yellow highlights are from the team's earlier review, not new.
 
 `00_all_changes_overview.png` shows all of them on one sheet.
