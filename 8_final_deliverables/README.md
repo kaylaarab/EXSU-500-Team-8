@@ -3,7 +3,8 @@
 > **Folder layout (updated 6 Dec 2026):** the current manuscript is
 > [`Final report - final model numbers (tracked changes).docx`](Final%20report%20-%20final%20model%20numbers%20(tracked%20changes).docx):
 > Siham's reviewed report with her comments kept, plus tracked changes (author "Claude") that add the adopted final
-> model (AUROC 0.685) and the shuffled-label test to the Abstract, Methods, Results, Table I, Discussion and Conclusion.
+> model (AUROC 0.685) and the shuffled-label test to the Abstract, Methods, Results, Table I, Discussion and Conclusion, and a Discussion sentence on the model-tuning
+> experiments (script 27: no significant AUROC gain).
 > Accept or reject each change in Word (Review > Track Changes); rejecting all of them gives back Siham's version exactly.
 > Number sources: [`FINAL_MODEL_NUMBERS_TO_UPDATE.md`](FINAL_MODEL_NUMBERS_TO_UPDATE.md) and
 > [`../5_results/final_model/`](../5_results/final_model/). Earlier versions were moved, unchanged, to
