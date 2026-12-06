@@ -295,7 +295,7 @@ st.markdown(f"""<style>
 .stApp h3 {{ font-size: 1.3rem; }}
 /* masthead */
 .masthead h1 {{ font-size: clamp(1.9rem, 4.4vw, 2.9rem); line-height: 1.08; margin: 0 0 .3rem; padding: 0; font-weight: 700; letter-spacing: -.02em; }}
-.masthead {{ margin-bottom: 1rem; }}
+[data-testid="stHorizontalBlock"]:has(.masthead) {{ margin-bottom: 1rem; }}
 .masthead .sub {{ font-size: 1.08rem; color: var(--muted); max-width: 60ch; }}
 /* language toggle as pills */
 [data-testid="stRadioGroup"] {{ gap: .35rem; flex-wrap: wrap; }}
@@ -656,7 +656,12 @@ def asset(name):
 
 
 def nice(df):
-    return df.rename(columns=lambda c: T("tcol_" + c))
+    """Table headers in the reader's language; in French, decimal commas and a narrow space for thousands."""
+    df = df.rename(columns=lambda c: T("tcol_" + c))
+    if LANG != "fr":
+        return df
+    fr_num = lambda x: "" if pd.isna(x) else f"{x:,}".replace(",", "\u202f").replace(".", ",")
+    return df.style.format(fr_num, subset=list(df.select_dtypes("number").columns))
 
 
 def step_extra(i):
