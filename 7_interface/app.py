@@ -24,8 +24,13 @@ st.set_page_config(page_title="Readmission check / Vérification de réadmission
 HIDDEN = ("gender", "race", "payer_code")          # never asked, never shown as a reason
 
 
+DATA_FILES = ("model/config.json", "model/catboost.cbm", "model/interface_assets.json", "i18n/strings.json")
+
+
 @st.cache_resource
-def load():
+def load(stamp):
+    # stamp = the data files' modification times. It is part of the cache key: when the repository is updated on
+    # the server, the files get new times and are read again, instead of the cache keeping the old text and model.
     cfg = json.loads((HERE / "model/config.json").read_text())
     model = CatBoostClassifier()
     model.load_model(str(HERE / "model/catboost.cbm"))
@@ -34,7 +39,7 @@ def load():
     return cfg, model, v2, strings
 
 
-cfg, model, V2, S = load()
+cfg, model, V2, S = load(tuple((HERE / f).stat().st_mtime_ns for f in DATA_FILES))
 M = cfg["metrics"]
 HID = pd.DataFrame(V2["hidden_attributes"])
 CAP = pd.DataFrame(V2["capacity"])
