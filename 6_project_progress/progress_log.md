@@ -2,6 +2,17 @@
 
 Newest first. One entry per significant piece of work, added when it is finished. The current summary, to-dos and key dates are in [`PROJECT_STATUS.md`](PROJECT_STATUS.md).
 
+## 2026-12-06 (final check against the specification)
+
+- **Report polished** (`8_final_deliverables/Final_report_FINAL.docx`, still 8 pages, abstract 248 words): citation
+  spacing, IEEE subheading style, left-aligned references, Fig. 2 caption, shuffled-label range corrected to 0.51-0.52,
+  AI model names (ChatGPT GPT-6; Claude Sonnet 5, 5.5, Opus 5.5). Author order kept. List in `COMMENT_RESPONSES.md`.
+- **Repository checked against Section 5.4:** README now has the HCUP CCS download step and a full run order
+  (scripts 00-31); `MODEL_CARD.md` covers the best (final) model as well as the interface model; `requirements.txt`
+  adds optuna and fairlearn; `6_project_progress/statements.md` now holds the final CRediT and GenAI statements (draft
+  archived); interface runs on Python 3.11 and 3.12 (12 tests pass on both); interface comparison table and stale
+  status pages updated; duplicate root `GAP_ANALYSIS_AND_UI_PLAN.md` moved to `6_project_progress/archive/`.
+
 ## 2026-12-06 (review comments answered)
 
 - **All 13 review comments answered** in `8_final_deliverables/COMMENT_RESPONSES.md` (Siham's 2, Larissa's 11). Two

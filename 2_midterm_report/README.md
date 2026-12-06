@@ -1,13 +1,19 @@
 # 2. Midterm report (due Mon 9 Nov 2026, 20% of the course grade)
 
-> **Folder layout (updated 6 Dec 2026):** the submitted midterm is kept here
-> (`EXSU500 Team8 Midterm paper (final version).docx/.pdf` and `midterm paper (final version).docx/.pdf`;
-> the team should confirm which pair was the one uploaded to myCourses). Every earlier draft was moved,
-> unchanged, to [`archive/`](archive/); the table below is the original record of those drafts.
+> **Folder layout (updated 6 Dec 2026):** two finished versions of the midterm paper are kept here. We cannot tell
+> from the files alone which one was uploaded to myCourses, so both are kept and the team should confirm:
+>
+> | Files | Last saved by | Saved (Montreal time) | Pages |
+> |---|---|---|---|
+> | [`EXSU500 Team8 Midterm paper (final version).pdf`](EXSU500%20Team8%20Midterm%20paper%20(final%20version).pdf) and [`.docx`](EXSU500%20Team8%20Midterm%20paper%20(final%20version).docx) | Siham Khaldoun | 9 Nov 2026, about 21:56 (the later of the two) | 3 |
+> | [`midterm paper (final version).pdf`](midterm%20paper%20(final%20version).pdf) and [`.docx`](midterm%20paper%20(final%20version).docx) | Kayla Arab | 9 Nov 2026, about 20:12 | 3 |
+>
+> Every earlier draft was moved, unchanged, to [`archive/`](archive/README.md). The table below is the original
+> record of those drafts, written before the midterm was finished; the "current" labels in it no longer apply.
 
 | File | What it is |
 |---|---|
-| [`Midterm_Report_Claude_Draft.docx`](archive/Midterm_Report_Claude_Draft.docx) | **Current lead draft.** Complete, built to spec: IEEE two-column, all six required sections, 17 references. Trimmed to exactly what the midterm rubric scores — no results section (that content is saved for the final manuscript in `material_for_final_report.md`). Every item needing human sign-off (unread references, unassigned roles, draft statements) is highlighted yellow inside the file itself. |
+| [`Midterm_Report_Claude_Draft.docx`](archive/Midterm_Report_Claude_Draft.docx) | Draft built with Claude Code (now archived; superseded by the finished midterm papers above). Built to spec: IEEE two-column, all six required sections, 17 references. Trimmed to exactly what the midterm rubric scores — no results section (that content is saved for the final manuscript in `material_for_final_report.md`). Every item needing human sign-off (unread references, unassigned roles, draft statements) is highlighted yellow inside the file itself. |
 | [`material_for_final_report.md`](material_for_final_report.md) | Results table, findings, and sensitivity-by-sex analysis removed from the midterm draft — not required until the final manuscript, kept here so nothing is lost |
 | [`midterm_report.docx`](archive/midterm_report.docx) | Kayla's earlier working draft in the IEEE Word template |
 | [`Midterm report (2).docx`](archive/Midterm%20report%20%282%29.docx) | Magalie's uploaded draft of the introduction and clinical significance (25 Oct) |
@@ -15,7 +21,7 @@
 | [`midterm report (3).docx`](archive/midterm%20report%20%283%29.docx), [`Midterm report (4).docx`](archive/Midterm%20report%20%284%29.docx) | Magalie's and Kayla's later versions of the introduction and clinical significance (27-28 Oct) |
 | [`midterm_draft_for_editing.md`](archive/midterm_draft_for_editing.md) | Source draft text `Midterm_Report_Claude_Draft.docx` was built from, with the reference-read-status table |
 
-Content across these files has not yet been merged/reconciled by the team — `Midterm_Report_Claude_Draft.docx` is the one built to final spec and ready for review.
+These drafts are superseded by the finished midterm papers listed at the top of this page.
 
 ## Requirements (specification section 6)
 3 pages, IEEE two-column, references included; PDF **and** editable source (.docx, or .tex + .bib + figures); at least 15 references, mostly primary research from the last five years, **every one read by a team member** (instructors ask about specific citations); CRediT and Generative-AI statements (outside the page limit).

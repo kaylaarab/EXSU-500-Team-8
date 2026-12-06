@@ -17,3 +17,5 @@ scipy==1.18.1
 lightgbm==4.7.0      # script 25; the version used for its committed results was not recorded
 pyarrow==26.0.1      # 9_mimic_experimental (parquet)
 pytest==9.2.0        # 8_final_deliverables/test_pipeline_integrity.py, 7_interface/test_app.py
+optuna==5.1.0        # script 27; the version used for its committed results was not recorded
+fairlearn==0.15.0    # script 28; the version used for its committed results was not recorded

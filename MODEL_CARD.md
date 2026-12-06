@@ -3,9 +3,29 @@
 **Status:** research prototype for EXSU 500 (Fall 2026, Team 8). **Not a medical device. Not for clinical use.**
 **Last updated:** 2026-12-06 · Code: this repository · Licence: MIT (code); dataset CC BY 4.0, not included.
 
-**Note:** this card describes the model actually deployed in `7_interface/` (CatBoost, AUROC 0.677). A stacked meta-learner and a wider-tuned CatBoost were also tried in later refinement experiments; on the correctly cleaned cohort neither improvement is statistically significant over this deployed model (paired bootstrap CIs cross zero) — see `5_results/model_variations_log.md` stage 8 for the full comparison and the correction history.
+**Two models.** The **best model** is the final model of the report (AUROC 0.685), summarised in the next section.
+The rest of this card describes the **interface model** deployed in `7_interface/` (CatBoost, AUROC 0.677): it uses
+only inputs a discharge form can collect, which the final model's diagnosis codes and previous stays are not.
+Intended use, data, limitations and excluded populations are the same for both. A stacked meta-learner and a
+wider-tuned CatBoost were also tried; neither improvement was statistically significant (paired bootstrap CIs cross
+zero), see `5_results/model_variations_log.md` stage 8.
 
-## Model
+## Best model: final model (`scripts/31_final_model.py`, `5_results/final_model/`)
+- **Model:** CatBoost with class weighting and Platt calibration fitted on validation, as below, plus the feature
+  blocks that improved **validation** AUROC (script 26): the patient's previous stays, Elixhauser comorbidity flags,
+  AHRQ CCS diagnosis categories, diagnosis groups in any of the three positions, 3-digit ICD-9 codes, counts of
+  diabetes drugs given, raised or lowered, and numeric age; 107 input columns in all, all known at discharge.
+  Saved as `5_results/final_model/catboost_final.cbm`.
+- **Test set (scored once, 14,913 stays, patient-level 95% CI):** AUROC 0.685 (0.670-0.701); AUPRC 0.239
+  (0.214-0.266); paired gain over the interface model's features +0.008 AUROC (0.003-0.014). At the validation-chosen
+  threshold (11.2%): sensitivity 0.626, specificity 0.640, PPV 0.179, NPV 0.932. Brier 0.093, ECE 0.007. Risk bands
+  readmitted at 5.4%, 11.5% and 22.5%.
+- **Leakage check:** with shuffled training labels test AUROC was 0.51 (0.51-0.52 over five seeds).
+- **Subgroups:** sensitivity 0.663 for women vs 0.583 for men (gap 0.080, smaller than the interface model's 0.103 but
+  still present); AUROC 0.72 under 50 down to 0.64 at 80+.
+- **Needs** the HCUP CCS file (see `README.md`, "How to obtain the data").
+
+## Interface model (deployed in `7_interface/`)
 - **Task:** binary classification: will a diabetic inpatient be readmitted to hospital within 30 days of discharge, using information known at discharge.
 - **Model:** CatBoost gradient boosting (depth 4, learning rate 0.1, early stopping on validation), with class weighting for the 11% positive rate, followed by Platt calibration fitted on the validation set so the output is a probability. Built by `scripts/17_build_demo_model.py`; saved in `7_interface/model/`.
 - **Feature-set choice:** keeping `payer_code` and `medical_specialty` was first decided on the test set (log E27, +0.008 AUROC). Re-checked on the validation set only (`scripts/23_validation_feature_check.py`): +0.006 AUROC (paired patient-level bootstrap 95% CI +0.0025 to +0.0095), so the feature set and the deployed model are unchanged.
@@ -55,4 +75,4 @@ Children and adolescents (very few in the data), patients who died or went to ho
 De-identified public data; no attempt at re-identification. Race is included because it is in the dataset and is used for auditing, not as a recommendation for use. Any deployment would need local validation, clinician oversight, a subgroup audit, and an assessment of whether acting on flags would help or harm.
 
 ## How to reproduce
-See `README.md` and `3_dataset/dataset_analysis_report.md` section 10: download the data, `pip install -r requirements.txt`, run scripts 01 to 27 (script 17 builds this model; 18 and 20 evaluate it).
+See `README.md` and `3_dataset/dataset_analysis_report.md` section 10: download the data, `pip install -r requirements.txt`, run the scripts in the order given in `README.md` ("Run order"): script 17 builds the interface model (18 and 20 evaluate it) and script 31 the final model.
