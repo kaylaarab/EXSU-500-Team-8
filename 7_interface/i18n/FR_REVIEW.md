@@ -106,7 +106,7 @@ app's teal, at the project owner's request; see `plans/007-emoji-as-icons.md`).
 Second French read of all 136 strings: two consistency fixes. `f_changed` now says *antidiabétique*, like `f_on_dm`;
 `f_ndx` says *documentés*, like the *Non documenté* option labels. No other issues found.
 
-## Added 6 Dec 2026: table headers (not yet reviewed)
+## Added 6 Dec 2026: table headers (approved by Larissa, 6 Dec 2026)
 
 Column headers for the "How this works" tables and one worklist error, added by the interface fixes in
 `plans/008-untranslated-tables.md`. Drafted by Claude, using the glossary above (*ASC* for AUROC); a French speaker on the team should check them.
@@ -141,7 +141,7 @@ Column headers for the "How this works" tables and one worklist error, added by 
 | `tcol_test_n` | Test patients | Patients de test |
 | `err_missing_cols` | missing columns: {cols} | colonnes manquantes : {cols} |
 
-## Added 6 Dec 2026: table values and figures (not yet reviewed)
+## Added 6 Dec 2026: table values and figures (approved by Larissa, 6 Dec 2026)
 
 Text inside the "How this works" tables, shown in French from `tval:*` keys in `strings.json`. Drafted by Claude,
 reusing the app's own terms (*Urgence*, *Orientation par un médecin*, *Transfert d’un hôpital*, *ensemble test*,

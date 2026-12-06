@@ -17,14 +17,14 @@ Design-system (CSS block) plans first. Locate code by the quoted text, because l
 | 005 | [Meter label overlap; tabular figures](005-wristband-details.md) | low | TOUCHES-DS | done, live 6 Dec 2026 | c203fbc (PR #24) |
 | 006 | [Limits sentence styled as small print](006-limits-line-hierarchy.md) | medium | REQUIRES-APPROVAL: owner chose route A (body text), 6 Dec 2026 | done, live 6 Dec 2026 | c203fbc (PR #24) |
 | 007 | [Emoji as interface icons](007-emoji-as-icons.md) | medium | REQUIRES-APPROVAL: owner chose route B (Material Symbols), 6 Dec 2026 | done, live 6 Dec 2026 | c203fbc (PR #24) |
-| 008 | [Untranslated machine table headers](008-untranslated-tables.md) | medium | none (FR review after) | done, live 6 Dec 2026; FR headers await review | c203fbc, 28301b2 (PR #24) |
+| 008 | [Untranslated machine table headers](008-untranslated-tables.md) | medium | none (FR review after) | done, live 6 Dec 2026; FR approved 6 Dec 2026 | c203fbc, 28301b2 (PR #24) |
 
 ## After the plans
 - 28301b2: in French, table numbers use decimal commas and a narrow space for thousands; the header spacing sits on the header row so the language buttons stay level with the title.
 - PR #25 (8119ab3): the cached loader now reloads `strings.json` and the model files when they change, so the live app shows new text after a fork sync without a reboot.
 
 ## Open questions (no plan yet)
-- Done 6 Dec 2026: table values in French mode come from `tval:*` keys in `strings.json`, and both figures have French copies drawn by `scripts/32_interface_figures_fr.py`. The French wording is listed in `i18n/FR_REVIEW.md` for review.
+- Done 6 Dec 2026: table values in French mode come from `tval:*` keys in `strings.json`, and both figures have French copies drawn by `scripts/32_interface_figures_fr.py`. The French wording, listed in `i18n/FR_REVIEW.md`, was approved on 6 Dec 2026.
 - The wristband "clasp" circle is decoration. It was kept because the code comment presents it as a deliberate visual concept; the owner can drop it if it is not wanted.
 
 ## Checked and found fine

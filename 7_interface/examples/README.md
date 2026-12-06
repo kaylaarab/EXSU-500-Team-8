@@ -1,6 +1,6 @@
 # Screenshots of the interface (v3)
 
-Taken on 6 Dec 2026 from a local run (`streamlit run 7_interface/app.py`) in a headless browser. All patients are made up;
+Retaken on 6 Dec 2026 from the live app (<https://exsu-500-team-8-readmission.streamlit.app/>, `main` after PR #27) in a headless browser. All patients are made up;
 no real patient data is used anywhere in the app.
 
 | File | Screen |
