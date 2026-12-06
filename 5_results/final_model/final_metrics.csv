@@ -1,0 +1,15 @@
+metric,value,ci_lo,ci_hi
+auroc,0.6852,0.6701,0.7006
+auprc,0.2386,0.2142,0.2655
+brier,0.0932,0.0894,0.0973
+ece,0.0068,0.0056,0.0134
+sensitivity,0.6255,0.5982,0.6501
+specificity,0.6404,0.6311,0.6503
+ppv,0.1787,0.1666,0.1906
+npv,0.9318,0.927,0.937
+accuracy,0.6388,0.6303,0.6479
+share_flagged,0.3891,0.3792,0.3992
+"threshold (Youden, validation)",0.112,,
+prevalence (test),0.1112,,
+always 'no' accuracy,0.8888,,
+trees (early stopping),299.0,,

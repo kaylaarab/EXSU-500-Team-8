@@ -1,0 +1,4 @@
+band,cutoff_lo,cutoff_hi,n,share,observed_rate
+low,0.0,0.0805,6014,0.4033,0.0535
+moderate,0.0805,0.1606,6041,0.4051,0.1147
+high,0.1606,1.0,2858,0.1916,0.225

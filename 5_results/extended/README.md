@@ -1,5 +1,7 @@
 # Extended analyses (scripts 23–30)
 
+**The adopted final model (AUROC 0.685, shuffled-label test passed) is in `5_results/final_model/` (script 31).**
+
 All analyses use the same patient-level split as the main results (train 69,519 / validation 14,911 / test 14,913 stays),
 choose settings on validation only, and report test-set numbers with patient-level bootstrap 95% CIs.
 Run from the repo root, e.g. `python scripts/27_models_and_tuning.py` (data download: see the main README).
