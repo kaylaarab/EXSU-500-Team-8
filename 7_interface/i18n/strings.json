@@ -9,7 +9,7 @@
  },
  "banner": {
   "en": "**Course prototype for research and education. Not a medical device. Not for clinical use.** Trained on 1999–2008 US hospital records; not validated on any current patient population. Do not enter real patient information.",
-  "fr": "**Prototype de cours à des fins de recherche et d’enseignement. Ce n’est pas un dispositif médical. Ne pas utiliser pour des décisions cliniques.** Entraîné sur des dossiers d’hôpitaux américains de 1999 à 2008; non validé sur une population actuelle. N’entrez aucune information réelle sur un patient."
+  "fr": "**Prototype réalisé dans le cadre d’un cours, à des fins de recherche et d’enseignement. Ce n’est pas un dispositif médical. Ne pas utiliser pour des décisions cliniques.** Il a été entraîné sur des dossiers d’hôpitaux américains de 1999 à 2008 et n’a été validé sur aucune population de patients actuelle. N’entrez aucune information réelle sur un patient."
  },
  "lang_label": {
   "en": "Language",
@@ -29,19 +29,19 @@
  },
  "tab_how": {
   "en": "How this works",
-  "fr": "Comment ça fonctionne"
+  "fr": "Fonctionnement de l’outil"
  },
  "check_intro": {
   "en": "For the discharge-planning team: a quick estimate to help decide who may need extra follow-up. Enter what you know at discharge.",
-  "fr": "Pour l’équipe de planification du congé : une estimation rapide pour aider à décider qui pourrait avoir besoin d’un suivi supplémentaire. Entrez ce que vous savez au moment du congé."
+  "fr": "Pour l’équipe de planification du congé : une estimation rapide pour aider à décider qui pourrait avoir besoin d’un suivi supplémentaire. Entrez ce que vous savez au moment du congé."
  },
  "example_low": {
   "en": "Example: lower risk",
-  "fr": "Exemple : risque plus faible"
+  "fr": "Exemple : risque plus faible"
  },
  "example_high": {
   "en": "Example: higher risk",
-  "fr": "Exemple : risque plus élevé"
+  "fr": "Exemple : risque plus élevé"
  },
  "examples_caption": {
   "en": "Examples fill the form with made-up values.",
@@ -77,7 +77,7 @@
  },
  "f_d1": {
   "en": "Main reason for this stay",
-  "fr": "Raison principale du séjour"
+  "fr": "Motif principal d’hospitalisation"
  },
  "f_age": {
   "en": "Age group",
@@ -101,15 +101,15 @@
  },
  "f_nmed": {
   "en": "Different medications given",
-  "fr": "Médicaments différents administrés"
+  "fr": "Nombre de médicaments différents administrés"
  },
  "f_nlab": {
   "en": "Lab tests done",
-  "fr": "Analyses de laboratoire effectuées"
+  "fr": "Nombre d’analyses de laboratoire effectuées"
  },
  "f_nproc": {
   "en": "Other procedures",
-  "fr": "Autres interventions"
+  "fr": "Nombre d’autres interventions"
  },
  "f_a1c": {
   "en": "HbA1c result",
@@ -129,7 +129,7 @@
  },
  "f_on_dm": {
   "en": "On any diabetes medication?",
-  "fr": "Prend un médicament contre le diabète?"
+  "fr": "Le patient prend-il un antidiabétique?"
  },
  "f_d2": {
   "en": "Second diagnosis",
@@ -145,7 +145,7 @@
  },
  "hidden_note": {
   "en": "Sex, race and insurance are not asked. The estimate is averaged over how these were distributed among the patients the model learned from, so they do not change the result for an individual.",
-  "fr": "Le sexe, l’origine et l’assurance ne sont pas demandés. L’estimation est une moyenne selon leur répartition chez les patients ayant servi à l’apprentissage du modèle; ils ne modifient donc pas le résultat pour une personne."
+  "fr": "Le sexe, l’origine ethnique et l’assurance ne sont pas demandés. L’estimation est une moyenne selon leur répartition chez les patients ayant servi à l’apprentissage du modèle; ils ne modifient donc pas le résultat pour une personne."
  },
  "estimate": {
   "en": "Estimate risk",
@@ -181,11 +181,11 @@
  },
  "band_observed": {
   "en": "About **{n} of 100** patients in this group were readmitted within 30 days (unseen test patients). Average for all patients: {avg} of 100.",
-  "fr": "Environ **{n} patients sur 100** de ce groupe ont été réadmis dans les 30 jours (patients test non vus). Moyenne pour tous les patients : {avg} sur 100."
+  "fr": "Environ **{n} patients sur 100** de ce groupe ont été réadmis dans les 30 jours (patients test non vus). Moyenne pour tous les patients : {avg} sur 100."
  },
  "limits_line": {
   "en": "This tool ranks patients only moderately well (AUROC 0.68). At the current threshold it misses about 4 in 10 readmissions, and about 1 in 6 flagged patients is actually readmitted. Use it to prioritise, not to decide.",
-  "fr": "Cet outil classe les patients de façon seulement modérée (ASC 0,68). Au seuil actuel, il manque environ 4 réadmissions sur 10, et environ 1 patient signalé sur 6 est réellement réadmis. À utiliser pour prioriser, pas pour décider."
+  "fr": "Cet outil classe les patients de façon seulement modérée (ASC 0,68). Au seuil actuel, il ne repère pas environ 4 réadmissions sur 10, et environ 1 patient signalé sur 6 est réellement réadmis. À utiliser pour prioriser, pas pour décider."
  },
  "top_reasons": {
   "en": "Main reasons for this estimate",
@@ -213,7 +213,7 @@
  },
  "next_steps_note": {
   "en": "Draft for the clinical lead to approve. Based on the ADA Standards of Care in Diabetes 2026, section 16 (transition from hospital: follow-up within 1 month, or 1–2 weeks if medications changed) and the AHRQ minimum discharge plan (medication reconciliation, structured discharge communication, education).",
-  "fr": "Version provisoire à faire approuver par le responsable clinique. Fondée sur les ADA Standards of Care in Diabetes 2026, section 16 (transition après l’hospitalisation : suivi dans un délai d’un mois, ou de 1 à 2 semaines si les médicaments ont changé) et sur le plan de congé minimal de l’AHRQ (bilan comparatif des médicaments, communication structurée au congé, enseignement)."
+  "fr": "Version provisoire à faire approuver par le responsable clinique. Fondée sur les ADA Standards of Care in Diabetes 2026, section 16 (transition après l’hospitalisation : suivi dans un délai d’un mois, ou de 1 à 2 semaines si les médicaments ont changé) et sur le plan de congé minimal de l’AHRQ (bilan comparatif des médicaments, communication structurée au congé, enseignement)."
  },
  "act_low_1": {
   "en": "Medication reconciliation and a written medication list",
@@ -221,7 +221,7 @@
  },
  "act_low_2": {
   "en": "Diabetes education: warning signs and who to call",
-  "fr": "Enseignement sur le diabète : signes d’alerte et personne à appeler"
+  "fr": "Enseignement sur le diabète : signes d’alerte et personne à appeler"
  },
  "act_mod_1": {
   "en": "Medication reconciliation before discharge",
@@ -241,7 +241,7 @@
  },
  "act_high_2": {
   "en": "Early phone contact to review glucose readings and medication changes",
-  "fr": "Appel rapide pour revoir les glycémies et les changements de médicaments"
+  "fr": "Appel téléphonique peu après le congé pour revoir les glycémies et les changements de médicaments"
  },
  "act_high_3": {
   "en": "Pharmacist medication reconciliation (insulin and other changes)",
@@ -249,7 +249,7 @@
  },
  "act_high_4": {
   "en": "Involve the caregiver; check home support and supplies",
-  "fr": "Impliquer l’aidant; vérifier le soutien et le matériel à domicile"
+  "fr": "Faire participer la personne proche aidante; vérifier le soutien et le matériel à domicile"
  },
  "excluded_dispo": {
   "en": "Patients who died or went to hospice were excluded from training because they cannot be readmitted. No score is given.",
@@ -309,15 +309,15 @@
  },
  "print_hint": {
   "en": "To print or share: use your browser’s Print or Share button.",
-  "fr": "Pour imprimer ou partager : utilisez le bouton Imprimer ou Partager de votre navigateur."
+  "fr": "Pour imprimer ou partager : utilisez le bouton Imprimer ou Partager de votre navigateur."
  },
  "pt_reason_number_inpatient": {
   "en": "You were in hospital several times in the past year",
-  "fr": "Vous avez été hospitalisé(e) plusieurs fois au cours de la dernière année"
+  "fr": "Vous avez eu plusieurs hospitalisations au cours de la dernière année"
  },
  "pt_reason_number_emergency": {
   "en": "You visited the emergency department in the past year",
-  "fr": "Vous êtes allé(e) à l’urgence au cours de la dernière année"
+  "fr": "Vous avez consulté à l’urgence au cours de la dernière année"
  },
  "pt_reason_total_prior_visits": {
   "en": "You had many health care visits in the past year",
@@ -353,7 +353,7 @@
  },
  "worklist_intro": {
   "en": "For a care coordinator: rank a list of discharges and choose how many the team can follow up.",
-  "fr": "Pour un coordonnateur de soins : classez une liste de congés et choisissez combien de patients l’équipe peut suivre."
+  "fr": "Pour un coordonnateur de soins : classez une liste de congés et choisissez combien de patients l’équipe peut suivre."
  },
  "worklist_privacy": {
   "en": "Demo only. Never upload identifiable patient information. Nothing you upload is stored.",
@@ -373,11 +373,11 @@
  },
  "capacity": {
   "en": "Our team can follow up the top … % of discharges",
-  "fr": "Notre équipe peut suivre les … % de congés les plus à risque"
+  "fr": "Notre équipe peut suivre les … % des congés les plus à risque"
  },
  "capacity_result": {
   "en": "At this capacity (test-set estimate): about **{sens}%** of readmissions are among the flagged patients, and about **1 in {nne}** flagged patients is readmitted.",
-  "fr": "À cette capacité (estimation sur l’ensemble test) : environ **{sens} %** des réadmissions se trouvent parmi les patients signalés, et environ **1 patient signalé sur {nne}** est réadmis."
+  "fr": "À cette capacité (estimation sur l’ensemble test) : environ **{sens} %** des réadmissions se trouvent parmi les patients signalés, et environ **1 patient signalé sur {nne}** est réadmis."
  },
  "col_rank": {
   "en": "Rank",
@@ -385,7 +385,7 @@
  },
  "col_id": {
   "en": "Patient ID",
-  "fr": "ID patient"
+  "fr": "Identifiant du patient"
  },
  "col_risk": {
   "en": "Risk",
@@ -421,7 +421,7 @@
  },
  "worklist_bad_rows": {
   "en": "{n} row(s) could not be scored and are listed with the problem.",
-  "fr": "{n} ligne(s) n’ont pas pu être évaluées; le problème est indiqué."
+  "fr": "Lignes non évaluées : {n}. Le problème est indiqué pour chacune."
  },
  "worklist_bad_file": {
   "en": "This file could not be read. Please use the template.",
@@ -445,7 +445,7 @@
  },
  "of": {
   "en": "of",
-  "fr": "de"
+  "fr": "sur"
  },
  "how_1_t": {
   "en": "The question and the data",
@@ -453,15 +453,15 @@
  },
  "how_1_b": {
   "en": "Can information known at discharge identify diabetic patients likely to be readmitted within 30 days? Data: UCI *Diabetes 130-US Hospitals* (1999–2008, 101,766 stays, CC BY 4.0). We kept 99,343 stays from 69,990 patients after excluding deaths and hospice discharges; 11.4% were readmitted within 30 days.",
-  "fr": "Les informations connues au congé permettent-elles de repérer les patients diabétiques susceptibles d’être réadmis dans les 30 jours? Données : UCI *Diabetes 130-US Hospitals* (1999–2008, 101 766 séjours, CC BY 4.0). Nous avons conservé 99 343 séjours de 69 990 patients après exclusion des décès et des congés en soins palliatifs; 11,4 % ont été réadmis dans les 30 jours."
+  "fr": "Les informations connues au congé permettent-elles de repérer les patients diabétiques susceptibles d’être réadmis dans les 30 jours? Données : UCI *Diabetes 130-US Hospitals* (1999–2008, 101 766 séjours, CC BY 4.0). Nous avons conservé 99 343 séjours de 69 990 patients après exclusion des décès et des congés en soins palliatifs; 11,4 % ont été réadmis dans les 30 jours."
  },
  "how_2_t": {
   "en": "Fair testing: split by patient",
-  "fr": "Une évaluation juste : séparation par patient"
+  "fr": "Une évaluation rigoureuse : séparation par patient"
  },
  "how_2_b": {
   "en": "Many patients have several stays. All stays of a patient go into only one of the training (70%), tuning (15%) or final test (15%) sets, so the model is always tested on people it has never seen. Settings were chosen on the tuning set; the test set was used once.",
-  "fr": "Beaucoup de patients ont plusieurs séjours. Tous les séjours d’un patient sont placés dans un seul des ensembles : apprentissage (70 %), ajustement (15 %) ou test final (15 %). Le modèle est donc toujours testé sur des personnes qu’il n’a jamais vues. Les réglages ont été choisis sur l’ensemble d’ajustement; l’ensemble test a été utilisé une seule fois."
+  "fr": "Beaucoup de patients ont plusieurs séjours. Tous les séjours d’un patient sont placés dans un seul des ensembles : apprentissage (70 %), ajustement (15 %) ou test final (15 %). Le modèle est donc toujours testé sur des personnes qu’il n’a jamais vues. Les réglages ont été choisis sur l’ensemble d’ajustement; l’ensemble test a été utilisé une seule fois."
  },
  "how_3_t": {
   "en": "Models compared",
@@ -469,15 +469,15 @@
  },
  "how_3_b": {
   "en": "From a simple baseline to deep learning. All land between 0.66 and 0.68 AUROC; boosted trees (CatBoost, XGBoost) are best. Repeated patient-grouped cross-validation (15 folds) gives CatBoost 0.675 ± 0.006. The project's final model adds comorbidity, diagnosis-category and prior-stay features (AUROC 0.685); this app uses the simpler 8-input version (0.677) because a bedside form cannot collect diagnosis codes and previous stays reliably. With the training labels shuffled, both fall to chance (0.51), a check that no feature leaks the answer.",
-  "fr": "D’un modèle de base simple à l’apprentissage profond. Tous se situent entre 0,66 et 0,68 d’ASC; les arbres boostés (CatBoost, XGBoost) sont les meilleurs. La validation croisée répétée groupée par patient (15 plis) donne 0,675 ± 0,006 pour CatBoost. Le modèle final du projet ajoute des variables de comorbidité, de catégories de diagnostic et de séjours antérieurs (ASC 0,685); cette application utilise la version simplifiée à 8 variables (0,677), car un formulaire au chevet ne peut pas recueillir de façon fiable les codes de diagnostic et les séjours antérieurs. Lorsque les étiquettes d’apprentissage sont mélangées au hasard, les deux modèles tombent au niveau du hasard (0,51), ce qui confirme qu’aucune variable ne divulgue la réponse."
+  "fr": "D’un modèle de base simple à l’apprentissage profond. Tous se situent entre 0,66 et 0,68 d’ASC; les arbres boostés (CatBoost, XGBoost) sont les meilleurs. La validation croisée répétée groupée par patient (15 plis) donne 0,675 ± 0,006 pour CatBoost. Le modèle final du projet ajoute des variables de comorbidité, de catégories de diagnostic et de séjours antérieurs (ASC 0,685); cette application utilise la version simplifiée à 8 variables (0,677), car un formulaire au chevet ne peut pas recueillir de façon fiable les codes de diagnostic et les séjours antérieurs. Lorsque les étiquettes d’apprentissage sont mélangées au hasard, les deux modèles tombent au niveau du hasard (0,51), ce qui confirme qu’aucune variable ne laisse fuir la réponse (fuite de données)."
  },
  "how_4_t": {
   "en": "Does 20% mean 20%? Calibration",
-  "fr": "20 % veut-il dire 20 %? Calibration"
+  "fr": "20 % veut-il dire 20 %? Calibration"
  },
  "how_4_b": {
   "en": "The raw model score is rescaled on the tuning set so that the percentage matches how often patients were really readmitted (Brier 0.094, calibration error 0.007). The right panel shows when acting on the score does more good than flagging everyone or no one.",
-  "fr": "Le score brut est recalibré sur l’ensemble d’ajustement afin que le pourcentage corresponde à la fréquence réelle de réadmission (Brier 0,094, erreur de calibration 0,007). Le panneau de droite montre quand agir selon le score est plus utile que signaler tout le monde ou personne."
+  "fr": "Le score brut est recalibré sur l’ensemble d’ajustement afin que le pourcentage corresponde à la fréquence réelle de réadmission (score de Brier 0,094, erreur de calibration 0,007). Le panneau de droite montre quand agir selon le score est plus utile que signaler tout le monde ou personne."
  },
  "how_5_t": {
   "en": "How many patients would the team follow up?",
@@ -485,7 +485,7 @@
  },
  "how_5_b": {
   "en": "Per 1,000 discharges: how many are flagged at each threshold, and how many of those are truly readmitted.",
-  "fr": "Pour 1 000 congés : combien sont signalés à chaque seuil, et combien d’entre eux sont réellement réadmis."
+  "fr": "Pour 1 000 congés : combien sont signalés à chaque seuil, et combien d’entre eux sont réellement réadmis."
  },
  "how_6_t": {
   "en": "Does it work equally well for everyone?",
@@ -493,11 +493,11 @@
  },
  "how_6_b": {
   "en": "At the current threshold the model catches about 62% of women’s readmissions but 52% of men’s, and ranks patients aged 70+ less well. Sex-specific thresholds would shrink the gap but use sex in the decision, which needs ethical review. This is why sex, race and insurance are hidden in the clinician view.",
-  "fr": "Au seuil actuel, le modèle repère environ 62 % des réadmissions chez les femmes, mais 52 % chez les hommes, et classe moins bien les patients de 70 ans et plus. Des seuils propres à chaque sexe réduiraient l’écart, mais utiliseraient le sexe dans la décision, ce qui exige un examen éthique. C’est pourquoi le sexe, l’origine et l’assurance sont masqués dans la vue clinicien."
+  "fr": "Au seuil actuel, le modèle repère environ 62 % des réadmissions chez les femmes, mais 52 % chez les hommes, et classe moins bien les patients de 70 ans et plus. Des seuils propres à chaque sexe réduiraient l’écart, mais utiliseraient le sexe dans la décision, ce qui exige un examen éthique. C’est pourquoi le sexe, l’origine ethnique et l’assurance sont masqués dans la vue destinée aux cliniciens."
  },
  "how_7_t": {
   "en": "How 0.68 becomes 0.97: a warning about published results",
-  "fr": "Comment 0,68 devient 0,97 : une mise en garde"
+  "fr": "Comment 0,68 devient 0,97 : une mise en garde sur les résultats publiés"
  },
  "how_7_b": {
   "en": "One published model reports 0.97 AUROC on this dataset. We reproduced 0.96 with an ordinary model simply by creating synthetic patients before splitting the data; the same model scores 0.64 on real held-out patients.",
@@ -509,7 +509,7 @@
  },
  "how_8_b": {
   "en": "- Old (1999–2008), US-only data with no lab values, social factors or follow-up plans\n- Moderate accuracy: ranks patients, does not decide for one patient\n- Performance drops on later patients and on admission sources it did not train on (0.02–0.05 AUROC)\n- Before any clinical use: validation on current local data, clinician and patient testing, ethics review of the sex gap, and regulatory review",
-  "fr": "- Données anciennes (1999–2008), uniquement américaines, sans valeurs de laboratoire, facteurs sociaux ni plans de suivi\n- Précision modérée : classe les patients, ne décide pas pour une personne\n- La performance baisse chez les patients plus récents et pour des provenances d’admission non vues (0,02 à 0,05 d’ASC)\n- Avant tout usage clinique : validation sur des données locales actuelles, essais avec cliniciens et patients, examen éthique de l’écart selon le sexe et examen réglementaire"
+  "fr": "- Données anciennes (1999–2008), uniquement américaines, sans valeurs de laboratoire, facteurs sociaux ni plans de suivi\n- Précision modérée : classe les patients, ne décide pas pour une personne\n- La performance baisse chez les patients plus récents et pour des provenances d’admission non vues (0,02 à 0,05 d’ASC)\n- Avant tout usage clinique : validation sur des données locales actuelles, essais avec cliniciens et patients, examen éthique de l’écart selon le sexe et examen réglementaire"
  },
  "how_links": {
   "en": "Full code, results and the manuscript are in the project repository.",
@@ -533,7 +533,7 @@
  },
  "band_scale": {
   "en": "Low: under {lo}. Moderate: {lo} to {hi}. High: {hi} or more.",
-  "fr": "Faible : moins de {lo}. Modéré : de {lo} à {hi}. Élevé : {hi} ou plus."
+  "fr": "Faible : moins de {lo}. Modéré : de {lo} à {hi}. Élevé : {hi} ou plus."
  },
  "act_low_3": {
   "en": "Follow-up visit within 1 month (family doctor or diabetes team)",
@@ -541,7 +541,7 @@
  },
  "act_mod_4": {
   "en": "Diabetes education: warning signs and who to call",
-  "fr": "Enseignement sur le diabète : signes d’alerte et personne à appeler"
+  "fr": "Enseignement sur le diabète : signes d’alerte et personne à appeler"
  },
  "act_high_5": {
   "en": "Discharge summary sent to the family doctor",
