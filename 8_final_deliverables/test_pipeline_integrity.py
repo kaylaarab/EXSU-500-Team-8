@@ -24,6 +24,14 @@ MODEL_DIR = REPO / "7_interface" / "model"
 
 @pytest.fixture(scope="module")
 def splits():
+    # The dataset is git-ignored (course rule). Without it, skip the data checks
+    # instead of erroring; the model checks below still run.
+    missing = [n for n in ("train.csv", "val.csv", "test.csv") if not (DATA / n).exists()]
+    if missing:
+        pytest.skip(
+            f"data/{', data/'.join(missing)} not found: download the data and run "
+            "scripts/01_preprocess.py (see README.md, 'How to obtain the data')"
+        )
     train = pd.read_csv(DATA / "train.csv")
     val = pd.read_csv(DATA / "val.csv")
     test = pd.read_csv(DATA / "test.csv")

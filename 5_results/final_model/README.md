@@ -21,7 +21,7 @@ Every one of them is known at the moment of discharge:
 
 | Metric | Original model | **Final model** |
 |---|---|---|
-| AUROC | 0.677 (0.660–0.692) | **0.685 (0.670–0.701)** |
+| AUROC | 0.677 (0.661–0.693)* | **0.685 (0.670–0.701)** |
 | AUPRC | 0.228 | **0.239 (0.214–0.266)** |
 | Paired gain, AUROC | — | **+0.008 (+0.003 to +0.014)** |
 | Paired gain, AUPRC | — | +0.010 (+0.000 to +0.021) |
@@ -34,6 +34,9 @@ Every one of them is known at the moment of discharge:
 | NPV | 0.926 | 0.932 (0.927–0.937) |
 | Accuracy (always "no" = 0.889) | 0.655 | 0.639 (0.630–0.648) |
 | Risk bands, observed readmission (low / moderate / high) | 5.6% / 11.5% / 21.8% | 5.4% / 11.5% / 22.5% |
+
+\* Interval as in Table I of the report (`5_results/main_models/model_comparison_patient_ci.csv`, 1,000 patient
+resamples); this script's own bootstrap of the same model gave 0.660–0.692, a difference of resampling only.
 
 The earlier figure of 0.687 (script 26) and the 0.685 here differ only by run-to-run randomness in CatBoost
 (different thread count); the paired comparison above refits both models in the same run.
@@ -72,5 +75,5 @@ leaked encounter-count feature in script 30 gives 0.79–0.80.
 ## Why the interface keeps its own model
 
 The final model needs the ICD-9 diagnosis codes and the patient's previous stays, which a quick bedside form cannot
-collect reliably. The interface keeps the simpler 8-input model (AUROC 0.677) and says so in "How this works".
+collect reliably. The interface keeps the simpler interface model (AUROC 0.677; 8 inputs on the form, 49 features in all, the rest set to typical values unless changed under *More details*) and says so in "How this works".
 A hospital deployment fed from the health record could use the final model directly.

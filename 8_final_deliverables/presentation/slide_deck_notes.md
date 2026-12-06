@@ -30,6 +30,6 @@ Each slide has speaker notes with the script below; time ranges are in the notes
 
 ## Still needed before recording
 - [ ] Assign who presents which slide(s) ([A]/[B]/[C]/[D] in `presentation_script_draft.md`).
-- [ ] Rehearse to the 7-minute limit, including the live demo on slide 9 (about 30 s).
+- [ ] Rehearse to the 7-minute limit, including the live demo on slide 9 (80 s, 5:15-6:35; timings rebalanced on 6 Dec 2026, evening, in the script and in the deck's speaker notes).
 - [ ] Open the live app a minute before recording so it is awake.
 - [ ] Record and upload per the course submission instructions.

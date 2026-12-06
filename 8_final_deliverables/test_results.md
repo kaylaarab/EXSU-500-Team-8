@@ -11,10 +11,13 @@ for this pass. Raw `pytest` output is in `interface_test_output.txt` and
 python -m pytest 7_interface/test_app.py -v
 ```
 
-**8/8 passed.** Covers: app loads without exception, the "not a medical
-device" disclaimer is shown, the default and both example patients score
-without error, a died/hospice patient is correctly excluded from scoring,
-and the race selectbox default matches `config.json`.
+**15/15 passed (6 Dec 2026, Python 3.13).** Covers: every
+interface string has English and French; the app loads and shows the "not a medical device" notice; the default
+patient and both examples score, each in its expected risk band; sex, race and insurance are neither asked nor
+shown as reasons; a died/hospice patient is refused, not scored; the French switch, French drop-downs, tables,
+figures and subgroup table; the patient view; the worklist demo ranks and flags patients and reports bad CSV rows;
+and the "How this works" stepper. (The first version of this suite, on 10 Nov, had 8 tests; its log is in
+`archive/interface_test_output_2026-11-10.txt`.)
 
 ## 2. Pipeline/model integrity tests (`test_pipeline_integrity.py`)
 
@@ -22,7 +25,10 @@ and the race selectbox default matches `config.json`.
 python -m pytest 8_final_deliverables/test_pipeline_integrity.py -v
 ```
 
-**9/9 passed (as of 2026-11-10).** Covers:
+**9/9 passed on 2026-11-10 with the data** (`pipeline_test_output_2026-11-10_with_data.txt`). On 6 Dec 2026, on a
+fresh clone without the git-ignored dataset, the 3 model checks passed and the 6 data checks were **skipped** with a
+message saying how to get the data (`pipeline_test_output.txt`); before that change they stopped with a
+missing-file error. Covers:
 - Splits are non-empty; no patient appears in more than one of train/val/test
   (the project's core no-leakage guarantee).
 - Split sizes match `MODEL_CARD.md` (69,519 / 14,911 / 14,913).
@@ -63,4 +69,4 @@ This suite's fix (rerunning `scripts/01_preprocess.py`) was necessary but not su
 ## Files in this folder
 - `test_pipeline_integrity.py` — the pipeline/model integrity suite.
 - `test_results.md` — this file.
-- `interface_test_output.txt`, `pipeline_test_output.txt` — raw pytest logs.
+- `interface_test_output.txt`, `pipeline_test_output.txt` — raw pytest logs of 6 Dec 2026; `pipeline_test_output_2026-11-10_with_data.txt` — the last run with the dataset present; the 10 Nov interface log is in `archive/`.

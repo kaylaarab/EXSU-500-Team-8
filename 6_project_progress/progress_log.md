@@ -2,6 +2,23 @@
 
 Newest first. One entry per significant piece of work, added when it is finished. The current summary, to-dos and key dates are in [`PROJECT_STATUS.md`](PROJECT_STATUS.md).
 
+## 2026-12-06 (final pre-submission check)
+
+- **Full check against the specification** (Sections 5, 7, 8): report copies identical and 8 pages, every number
+  traced to the result files, CRediT consistent with the commit history, links and tests checked. Fixes:
+- **Report** (`Final_report_FINAL.docx` and `.pdf`, both folders): heading now "CRediT contribution statement",
+  CRediT lines in author order, "the interface" added to the AI statement (same in `statements.md`). Still 8 pages;
+  previous copies in `8_final_deliverables/archive/`.
+- **Presentation:** timings rebalanced so the slide 9 live demo has 80 s (script and deck speaker notes); old script in
+  `presentation/archive/`.
+- **Tests:** interface 15 passed; the pipeline suite now skips its 6 data checks cleanly when the git-ignored dataset
+  is absent (3 model checks pass). Counts and logs updated.
+- **Consistency:** model card learning-curve and ceiling sentences, interface input count, CatBoost CI quoted as in
+  Table I, shuffle range, the interface's "How this works" step 3 (EN/FR), model names kept only in the AI statement,
+  author order in README and LICENSE.
+- **`9_mimic_experimental/` removed:** the MIMIC-IV experiment was planned but never run (no results); it stays in the
+  git history.
+
 ## 2026-12-06 (interface fixes live; presentation and status updated)
 
 - **Interface fixes merged and live** (PRs #24 to #28): readable small text, the limits sentence as body text,
@@ -64,7 +81,7 @@ Newest first. One entry per significant piece of work, added when it is finished
 
 ## 2026-12-06 (team decisions recorded)
 
-- **Decisions confirmed by Larissa:** MIT licence; GenAI statement keeps "ChatGPT (OpenAI, GPT-6)"; the midterm that
+- **Decisions confirmed by Larissa:** MIT licence; GenAI statement keeps the ChatGPT model name as written in `statements.md`; the midterm that
   was submitted is Siham's `EXSU500 Team8 Midterm paper (final version)` (uploaded 9 Nov). Kayla's
   `midterm paper (final version)` pair moved to `2_midterm_report/archive/` (unchanged).
 - **Interface checked at three screen sizes** (desktop 1440 px, tablet 820 px, phone 390 px): no sideways scrolling,
@@ -74,7 +91,7 @@ Newest first. One entry per significant piece of work, added when it is finished
 
 - **Report polished** (`8_final_deliverables/Final_report_FINAL.docx`, still 8 pages, abstract 248 words): citation
   spacing, IEEE subheading style, left-aligned references, Fig. 2 caption, shuffled-label range corrected to 0.51-0.52,
-  AI model names (ChatGPT GPT-6; Claude Sonnet 5, 5.5, Opus 5.5). Author order kept. List in `COMMENT_RESPONSES.md`.
+  AI model names (as in the Use of Generative AI statement, `statements.md`). Author order kept. List in `COMMENT_RESPONSES.md`.
 - **Repository checked against Section 5.4:** README now has the HCUP CCS download step and a full run order
   (scripts 00-31); `MODEL_CARD.md` covers the best (final) model as well as the interface model; `requirements.txt`
   adds optuna and fairlearn; `6_project_progress/statements.md` now holds the final CRediT and GenAI statements (draft

@@ -73,7 +73,7 @@ team has signed off. Until then the current app remains the working demo.
   If the team wants a more polished mobile feel later, the same model can sit behind a small API with a React
   front end.
 - **Bilingual (FR/EN):**
-  - every label, explanation and action comes from one translation file (`i18n/en.json`, `i18n/fr.json`);
+  - every label, explanation and action comes from one translation file (built as one file, `i18n/strings.json`, holding English and French);
   - a toggle at the top, with French available everywhere, consistent with Québec's language requirements for
     public-facing health information;
   - a francophone clinician should review the medical wording, especially the patient-facing text.

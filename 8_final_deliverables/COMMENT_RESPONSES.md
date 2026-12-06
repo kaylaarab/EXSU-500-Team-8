@@ -5,7 +5,7 @@ every comment removed. This file records what each comment asked and how it was 
 report with all tracked changes and Larissa's comments still visible is
 [`Final_report_FINAL (tracked changes and comments).docx`](Final_report_FINAL%20(tracked%20changes%20and%20comments).docx).
 
-**All 13 comments are settled.** Author order kept as is, and "GPT-6" added to the GenAI statement (6 Dec, Larissa).
+**All 13 comments are settled.** Author order kept as is, and the ChatGPT model name added to the GenAI statement (6 Dec, Larissa).
 
 ## Siham's comments (in `archive/Final report Siham Comments.docx`)
 
@@ -24,7 +24,7 @@ report with all tracked changes and Larissa's comments still visible is
 | 5 | Removed the +0.004 from an unsaved scratch run; CI sources listed | Note on an edit already made. **No action.** |
 | 6 | SHAP ranks now come from CatBoost (script 24) | Note. **No action.** The XGBoost SHAP figure in `5_results/main_models` is still not used. |
 | 7 | EmbPred30 article checked (80/20 row split, best AUROC 0.6079) | Note. **No action.** |
-| 8 | Which ChatGPT model was used? | **Done:** "ChatGPT (OpenAI, GPT-6)" (named by Larissa on 6 Dec). The Claude models (Sonnet 5, Sonnet 5.5, Opus 5.5) were added from the commit history. |
+| 8 | Which ChatGPT model was used? | **Done:** the ChatGPT model is named in the Use of Generative AI statement (named by Larissa on 6 Dec); the Claude models were added there from the commit history. See `6_project_progress/statements.md`. |
 | 9 | Reference list rebuilt from DOI records (IEEE CSL) | Note. **No action.** Library in `references/`. |
 | 10 | Length: 8 pages is the maximum; check the PDF page count | **Checked.** `Final_report_FINAL.docx` is **8 pages** in LibreOffice ([PDF](Final_report_FINAL.pdf)), with a few lines to spare on page 8 (repeated text was cut to make room for the final model). Word can lay pages out slightly differently: export to PDF from Word and confirm 8 pages before submitting. |
 | 11 | Table I updated to the 6 Dec re-run | Note. **No action.** The final-model row was added below it. |

@@ -56,13 +56,16 @@ Same patient-level split and CatBoost settings; only one thing changed per row.
 
 | Version | Test AUROC (95% CI) | Valid? |
 |---|---|---|
-| Our pipeline | 0.677 (0.660–0.689) | yes |
+| Our pipeline | 0.677 (0.661–0.693)* | yes |
 | + past-only history features (legitimate) | 0.680 (0.664–0.694); 0.687 with all new features (script 26) | yes |
 | + number of encounters the patient has in the whole dataset | **0.788 (0.778–0.799)** | no: counts stays after discharge |
 | + number of later encounters | **0.801 (0.791–0.811)** | no: counts stays after discharge |
 | + encounter count and target "<30 d vs never" (>30 d dropped) | 0.907 (0.898–0.916) | no: leakage and an easier question |
 | Easier targets alone (script 13) | 0.70 (any readmission), 0.73 (<30 d vs never) | different question |
 | SMOTE before splitting (script 11) | 0.96 | no: synthetic copies of test patients in training |
+
+\* Interval as in Table I of the report (`5_results/main_models/model_comparison_patient_ci.csv`); script 30's own bootstrap
+of the same model (`what_reaches_0_8.csv`) gave 0.660–0.689, a difference of resampling only.
 
 A patient who appears again in the dataset was, by definition, readmitted at some point, so any per-patient count or
 "total visits" computed over the full file tells the model the answer. At discharge this number is not knowable.

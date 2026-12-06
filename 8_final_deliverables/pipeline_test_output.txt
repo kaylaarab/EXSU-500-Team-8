@@ -1,18 +1,28 @@
-============================= test session starts =============================
-platform win32 -- Python 3.11.9, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\PC\AppData\Local\Programs\Python\Python311\python.exe
-cachedir: .pytest_cache
-rootdir: C:\Users\PC\OneDrive - McGill University\Desktop\EXSU500 AI IN MEDICINE FUNDAMENTALS\Team Project\Diabetics Dataset
-plugins: anyio-4.12.1
+# Run 2026-12-06, Python 3.13, WITHOUT the dataset (data/ is git-ignored): the 6 data checks skip, the 3 model checks run.
+# Last run with the data: pipeline_test_output_2026-11-10_with_data.txt (9 passed).
+# Command: python -m pytest 8_final_deliverables/test_pipeline_integrity.py -v -rs
+
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- <venv>/bin/python
+rootdir: /home/user/EXSU-500-Team-8
+plugins: anyio-4.16.0
 collecting ... collected 9 items
 
-8_final_deliverables/test_pipeline_integrity.py::test_splits_exist_and_are_nonempty PASSED [ 11%]
-8_final_deliverables/test_pipeline_integrity.py::test_no_patient_overlap_between_splits PASSED [ 22%]
-8_final_deliverables/test_pipeline_integrity.py::test_split_sizes_match_model_card PASSED [ 33%]
-8_final_deliverables/test_pipeline_integrity.py::test_death_hospice_excluded PASSED [ 44%]
-8_final_deliverables/test_pipeline_integrity.py::test_target_is_binary PASSED [ 55%]
+8_final_deliverables/test_pipeline_integrity.py::test_splits_exist_and_are_nonempty SKIPPED [ 11%]
+8_final_deliverables/test_pipeline_integrity.py::test_no_patient_overlap_between_splits SKIPPED [ 22%]
+8_final_deliverables/test_pipeline_integrity.py::test_split_sizes_match_model_card SKIPPED [ 33%]
+8_final_deliverables/test_pipeline_integrity.py::test_death_hospice_excluded SKIPPED [ 44%]
+8_final_deliverables/test_pipeline_integrity.py::test_target_is_binary SKIPPED [ 55%]
 8_final_deliverables/test_pipeline_integrity.py::test_model_loads PASSED [ 66%]
 8_final_deliverables/test_pipeline_integrity.py::test_model_predicts_in_valid_range PASSED [ 77%]
 8_final_deliverables/test_pipeline_integrity.py::test_model_output_responds_to_known_risk_factors PASSED [ 88%]
-8_final_deliverables/test_pipeline_integrity.py::test_local_data_schema_matches_deployed_model PASSED [100%]
+8_final_deliverables/test_pipeline_integrity.py::test_local_data_schema_matches_deployed_model SKIPPED [100%]
 
-============================== 9 passed in 1.93s ==============================
+=========================== short test summary info ============================
+SKIPPED [1] 8_final_deliverables/test_pipeline_integrity.py:41: data/train.csv, data/val.csv, data/test.csv not found: download the data and run scripts/01_preprocess.py (see README.md, 'How to obtain the data')
+SKIPPED [1] 8_final_deliverables/test_pipeline_integrity.py:46: data/train.csv, data/val.csv, data/test.csv not found: download the data and run scripts/01_preprocess.py (see README.md, 'How to obtain the data')
+SKIPPED [1] 8_final_deliverables/test_pipeline_integrity.py:58: data/train.csv, data/val.csv, data/test.csv not found: download the data and run scripts/01_preprocess.py (see README.md, 'How to obtain the data')
+SKIPPED [1] 8_final_deliverables/test_pipeline_integrity.py:67: data/train.csv, data/val.csv, data/test.csv not found: download the data and run scripts/01_preprocess.py (see README.md, 'How to obtain the data')
+SKIPPED [1] 8_final_deliverables/test_pipeline_integrity.py:78: data/train.csv, data/val.csv, data/test.csv not found: download the data and run scripts/01_preprocess.py (see README.md, 'How to obtain the data')
+SKIPPED [1] 8_final_deliverables/test_pipeline_integrity.py:132: data/train.csv, data/val.csv, data/test.csv not found: download the data and run scripts/01_preprocess.py (see README.md, 'How to obtain the data')
+========================= 3 passed, 6 skipped in 0.48s =========================

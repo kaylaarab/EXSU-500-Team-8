@@ -92,7 +92,7 @@ team can follow up (here the top 20%, which catches about 38% of readmissions) a
 - **Typeface:** Atkinson Hyperlegible, designed for low-vision readers, stored in [`fonts/`](fonts/) (SIL Open
   Font License), so the app does not call a font service.
 - **Hosting:** Streamlit Community Cloud, free, deployed from GitHub (next section).
-- **Tests:** 13 automated tests (below). **Earlier versions** are kept unchanged in [`archive/`](archive/README.md).
+- **Tests:** 15 automated tests (below). **Earlier versions** are kept unchanged in [`archive/`](archive/README.md).
 
 ## Where the public app runs
 
@@ -162,9 +162,9 @@ Stop the codespace when you are done so it does not use your free hours.
 python -m pytest 7_interface/test_app.py -v
 ```
 
-13 headless tests (Streamlit's test harness): every string has English and French, both examples score, the
+15 headless tests (Streamlit's test harness): every string has English and French, both examples score, the
 excluded "died or hospice" case is refused, the French switch works, the worklist demo and CSV upload rank
-patients, French drop-downs show French choices, and so on. Last run 6 Dec 2026: 13 passed.
+patients, French drop-downs, tables and figures show French, and so on. Last run 6 Dec 2026: 15 passed.
 
 ## Files
 

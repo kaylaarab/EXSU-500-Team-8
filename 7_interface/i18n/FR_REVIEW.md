@@ -186,3 +186,11 @@ pondéré par classe*, *Risque prédit*, *Taux de réadmission observé*, *Courb
 *signaler tout le monde*, *ne signaler personne*, *Seuil de risque pour agir*, *Bénéfice net*, *Courbe d’impact
 clinique (ensemble test, bandes bootstrap par patient à 95 %)*, *Nombre classé à risque élevé*, *Nombre à risque
 élevé et réadmis*, *seuil retenu*, *Seuil de risque*, *Nombre pour 1 000 congés*.
+
+## Change of 6 Dec 2026 (final check)
+
+`how_3_b` (How this works, step 3) now says the models land between 0.67 and 0.68 and are statistically tied, with
+only logistic regression reliably lower, to match Table I of the report. New French wording, to be checked by the
+francophone reviewer with the rest: *Tous se situent entre 0,67 et 0,68 d’ASC : CatBoost, XGBoost, le réseau de
+neurones et l’ensemble sont statistiquement à égalité, et seule la régression logistique est plus basse de façon
+fiable.*
