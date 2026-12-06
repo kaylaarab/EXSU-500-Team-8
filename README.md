@@ -5,6 +5,17 @@
 
 Team members: Siham Khaldoun, Larissa Chiu, Magalie Achim, Kayla Arab
 
+## Interactive demo
+
+**[Open the interface (English / French) →](7_interface/)**: discharge readmission check, patient view,
+worklist and a walk-through of how the model was built. Screenshots in
+[`7_interface/examples/`](7_interface/examples/README.md); how to run it in
+[`7_interface/README.md`](7_interface/README.md).
+
+**Live app:** *not online yet; the public link will be added here once it is deployed on Streamlit Community Cloud.*
+
+Course prototype for research and education. Not a medical device. Not for clinical use.
+
 ## Problem statement
 
 Diabetic patients are at elevated risk of early hospital readmission, which is
@@ -137,7 +148,7 @@ requirements.txt          pinned packages
 4_benchmarking/           what other work on this dataset reports, and how we compare
                           (benchmarking_report.md, EmbPred30 review, sources table, downloaded papers)
 5_results/                all tables and figures; start with model_variations_log.md (every model variation we ran)
-7_interface/              demo web app (Streamlit): risk calculator + results, examples, run steps (local or GitHub Codespaces); private, not deployed, not for clinical use
+7_interface/              demo web app (Streamlit, English/French): risk check, patient view, worklist, how it works; run steps and public-deployment steps; not for clinical use
 8_final_deliverables/     final report (with review) and 7-minute presentation script
 9_mimic_experimental/     optional MIMIC-IV external validation (protocol, scripts, aggregate results; no data)
 6_project_progress/       PROJECT_STATUS.md (current status + to-dos), progress_log.md, statements.md, CONTRIBUTING.md

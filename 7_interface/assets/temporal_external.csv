@@ -1,0 +1,6 @@
+analysis,test_n,test_prevalence,auroc,auroc_lo,auroc_hi,in_distribution_auroc_same_source,train_n
+pseudo-temporal (latest 15% of patients as test),12261,0.0874,0.6438,0.6262,0.6615,,
+"random patient split, same sizes (comparison)",14879,0.1164,0.6887,0.6761,0.7023,,
+pseudo-external: admission source 'emergency room' held out,55850,0.1198,0.6455,0.6376,0.6536,0.6661,34917.0
+pseudo-external: admission source 'physician referral' held out,29168,0.107,0.6588,0.6489,0.6699,0.6943,59225.0
+pseudo-external: admission source 'transfer from another hospital' held out,3118,0.0991,0.6971,0.6652,0.7312,0.6873,94939.0
