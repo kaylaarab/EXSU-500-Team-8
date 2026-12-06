@@ -121,3 +121,26 @@ Checklist before publishing: the notice is visible on both tabs; the default pat
 - Unlisted diabetes drugs are assumed "No" (over 99% of training rows), and untouched fields use the training median or mode.
 - Race is an input because it is in the dataset. Performance by race, age and sex has not yet been audited, so do not read the output as fair across groups.
 - The calibrated percentage is only as good as a model with AUROC about 0.68.
+
+## New interface (v2, draft for team sign-off, 6 Dec 2026)
+
+`app_v2.py` is a redesign for the **transitions-of-care (discharge-planning) team**, following `REDESIGN_PROPOSAL.md`.
+It uses the same model, calibration and risk bands as `app.py`. `app.py` is unchanged and stays the working demo until the team signs off.
+
+```bash
+streamlit run 7_interface/app_v2.py
+python -m pytest 7_interface/test_app_v2.py 7_interface/test_app.py -v
+```
+
+| Tab | For | What it does |
+|---|---|---|
+| Quick risk check | discharge nurse / physician | 8 key inputs (the rest under "More details"), % risk, risk group with observed rate, top 3 reasons in plain words, suggested next steps marked as draft for the clinical lead to approve |
+| Patient & family | read together with a clinician | 100-person icon array, plain sentences, "what helps" list; no chart, never says "you will be readmitted" |
+| Worklist | care coordinator | CSV upload (template provided) or made-up demo patients, ranked list, capacity slider (top X%) with sensitivity / PPV from the test set, download |
+| How this works | graders, curious users | 8-step walk-through with Back / Next, reusing the result tables and figures |
+
+- **English / French** toggle at the top; all text is in `i18n/strings.json`. The French text still needs review by a francophone clinician.
+- **Sex, race and payer are not asked.** The estimate is averaged over the training-set mix of these three fields (`model/v2_assets.json`, built by `scripts/29_interface_v2_assets.py`), and they are never shown as reasons.
+- **Responsive:** works in desktop, iPad and iPhone browsers. Screenshots: `examples/v2_*.png`.
+- **Demo data only:** `examples/worklist_demo_made_up.csv` is invented. Never upload identifiable patient information.
+- New copies of the extended results in `assets/` (`threshold_table.csv`, `clinical_impact_curve.png`, `grouped_cv_summary.csv`, `temporal_external.csv`).

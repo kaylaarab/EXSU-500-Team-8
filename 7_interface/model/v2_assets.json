@@ -1,0 +1,543 @@
+{
+ "hidden_attributes": [
+  {
+   "gender": "Female",
+   "race": "Caucasian",
+   "payer_code": "Unknown",
+   "weight": 0.14700917431192662
+  },
+  {
+   "gender": "Male",
+   "race": "Caucasian",
+   "payer_code": "Unknown",
+   "weight": 0.14116697247706422
+  },
+  {
+   "gender": "Female",
+   "race": "Caucasian",
+   "payer_code": "MC",
+   "weight": 0.14031559633027524
+  },
+  {
+   "gender": "Male",
+   "race": "Caucasian",
+   "payer_code": "MC",
+   "weight": 0.11903119266055046
+  },
+  {
+   "gender": "Female",
+   "race": "AfricanAmerican",
+   "payer_code": "Unknown",
+   "weight": 0.05752660550458716
+  },
+  {
+   "gender": "Male",
+   "race": "AfricanAmerican",
+   "payer_code": "Unknown",
+   "weight": 0.03580183486238532
+  },
+  {
+   "gender": "Female",
+   "race": "AfricanAmerican",
+   "payer_code": "MC",
+   "weight": 0.029886238532110095
+  },
+  {
+   "gender": "Female",
+   "race": "Caucasian",
+   "payer_code": "HM",
+   "weight": 0.025555963302752296
+  },
+  {
+   "gender": "Male",
+   "race": "Caucasian",
+   "payer_code": "HM",
+   "weight": 0.024440366972477066
+  },
+  {
+   "gender": "Female",
+   "race": "Caucasian",
+   "payer_code": "SP",
+   "weight": 0.019713761467889907
+  },
+  {
+   "gender": "Male",
+   "race": "Caucasian",
+   "payer_code": "SP",
+   "weight": 0.01968440366972477
+  },
+  {
+   "gender": "Male",
+   "race": "Caucasian",
+   "payer_code": "BC",
+   "weight": 0.01931743119266055
+  },
+  {
+   "gender": "Male",
+   "race": "AfricanAmerican",
+   "payer_code": "MC",
+   "weight": 0.016836697247706423
+  },
+  {
+   "gender": "Female",
+   "race": "Caucasian",
+   "payer_code": "BC",
+   "weight": 0.016220183486238535
+  },
+  {
+   "gender": "Female",
+   "race": "Caucasian",
+   "payer_code": "MD",
+   "weight": 0.012888073394495414
+  },
+  {
+   "gender": "Male",
+   "race": "Caucasian",
+   "payer_code": "CP",
+   "weight": 0.010480733944954128
+  },
+  {
+   "gender": "Female",
+   "race": "Caucasian",
+   "payer_code": "CP",
+   "weight": 0.009952293577981651
+  },
+  {
+   "gender": "Male",
+   "race": "Caucasian",
+   "payer_code": "UN",
+   "weight": 0.008968807339449542
+  },
+  {
+   "gender": "Female",
+   "race": "Caucasian",
+   "payer_code": "UN",
+   "weight": 0.00861651376146789
+  },
+  {
+   "gender": "Female",
+   "race": "AfricanAmerican",
+   "payer_code": "MD",
+   "weight": 0.007911926605504587
+  },
+  {
+   "gender": "Male",
+   "race": "Caucasian",
+   "payer_code": "MD",
+   "weight": 0.0077211009174311925
+  },
+  {
+   "gender": "Female",
+   "race": "Caucasian",
+   "payer_code": "CM",
+   "weight": 0.007368807339449542
+  },
+  {
+   "gender": "Male",
+   "race": "Caucasian",
+   "payer_code": "CM",
+   "weight": 0.006121100917431193
+  },
+  {
+   "gender": "Female",
+   "race": "AfricanAmerican",
+   "payer_code": "HM",
+   "weight": 0.0054018348623853215
+  },
+  {
+   "gender": "Female",
+   "race": "Hispanic",
+   "payer_code": "Unknown",
+   "weight": 0.0053431192660550455
+  },
+  {
+   "gender": "Female",
+   "race": "Unknown",
+   "payer_code": "MC",
+   "weight": 0.004682568807339449
+  },
+  {
+   "gender": "Male",
+   "race": "Hispanic",
+   "payer_code": "Unknown",
+   "weight": 0.004565137614678898
+  },
+  {
+   "gender": "Female",
+   "race": "AfricanAmerican",
+   "payer_code": "BC",
+   "weight": 0.004550458715596331
+  },
+  {
+   "gender": "Male",
+   "race": "AfricanAmerican",
+   "payer_code": "BC",
+   "weight": 0.004330275229357798
+  },
+  {
+   "gender": "Male",
+   "race": "Caucasian",
+   "payer_code": "OG",
+   "weight": 0.004036697247706422
+  },
+  {
+   "gender": "Male",
+   "race": "AfricanAmerican",
+   "payer_code": "HM",
+   "weight": 0.004007339449541285
+  },
+  {
+   "gender": "Male",
+   "race": "Unknown",
+   "payer_code": "MC",
+   "weight": 0.00394862385321101
+  },
+  {
+   "gender": "Male",
+   "race": "Other",
+   "payer_code": "Unknown",
+   "weight": 0.0034642201834862384
+  },
+  {
+   "gender": "Female",
+   "race": "Other",
+   "payer_code": "Unknown",
+   "weight": 0.003376146788990826
+  },
+  {
+   "gender": "Female",
+   "race": "AfricanAmerican",
+   "payer_code": "CM",
+   "weight": 0.0031853211009174316
+  },
+  {
+   "gender": "Male",
+   "race": "Unknown",
+   "payer_code": "Unknown",
+   "weight": 0.002994495412844037
+  },
+  {
+   "gender": "Female",
+   "race": "AfricanAmerican",
+   "payer_code": "SP",
+   "weight": 0.0027155963302752293
+  },
+  {
+   "gender": "Female",
+   "race": "Unknown",
+   "payer_code": "Unknown",
+   "weight": 0.002612844036697248
+  },
+  {
+   "gender": "Male",
+   "race": "AfricanAmerican",
+   "payer_code": "MD",
+   "weight": 0.0025247706422018346
+  },
+  {
+   "gender": "Male",
+   "race": "Caucasian",
+   "payer_code": "PO",
+   "weight": 0.0024073394495412845
+  },
+  {
+   "gender": "Male",
+   "race": "AfricanAmerican",
+   "payer_code": "SP",
+   "weight": 0.0023779816513761465
+  },
+  {
+   "gender": "Female",
+   "race": "AfricanAmerican",
+   "payer_code": "UN",
+   "weight": 0.002289908256880734
+  },
+  {
+   "gender": "Female",
+   "race": "Caucasian",
+   "payer_code": "OG",
+   "weight": 0.0019963302752293577
+  },
+  {
+   "gender": "Female",
+   "race": "Caucasian",
+   "payer_code": "PO",
+   "weight": 0.0018495412844036698
+  },
+  {
+   "gender": "Male",
+   "race": "AfricanAmerican",
+   "payer_code": "CP",
+   "weight": 0.0018201834862385323
+  },
+  {
+   "gender": "Male",
+   "race": "AfricanAmerican",
+   "payer_code": "CM",
+   "weight": 0.0018201834862385323
+  },
+  {
+   "gender": "Female",
+   "race": "Caucasian",
+   "payer_code": "DM",
+   "weight": 0.0018055045871559635
+  },
+  {
+   "gender": "Female",
+   "race": "Hispanic",
+   "payer_code": "MC",
+   "weight": 0.0017614678899082567
+  },
+  {
+   "gender": "Male",
+   "race": "AfricanAmerican",
+   "payer_code": "OG",
+   "weight": 0.0017027522935779817
+  },
+  {
+   "gender": "Male",
+   "race": "Hispanic",
+   "payer_code": "MC",
+   "weight": 0.001688073394495413
+  },
+  {
+   "gender": "Female",
+   "race": "AfricanAmerican",
+   "payer_code": "CP",
+   "weight": 0.001688073394495413
+  },
+  {
+   "gender": "Male",
+   "race": "AfricanAmerican",
+   "payer_code": "UN",
+   "weight": 0.0016440366972477064
+  },
+  {
+   "gender": "Female",
+   "race": "AfricanAmerican",
+   "payer_code": "DM",
+   "weight": 0.0015706422018348623
+  },
+  {
+   "gender": "Male",
+   "race": "Unknown",
+   "payer_code": "SP",
+   "weight": 0.0014238532110091744
+  },
+  {
+   "gender": "Male",
+   "race": "Asian",
+   "payer_code": "Unknown",
+   "weight": 0.0014238532110091744
+  },
+  {
+   "gender": "Female",
+   "race": "Hispanic",
+   "payer_code": "MD",
+   "weight": 0.001291743119266055
+  },
+  {
+   "gender": "Male",
+   "race": "Other",
+   "payer_code": "MC",
+   "weight": 0.0012623853211009173
+  },
+  {
+   "gender": "Female",
+   "race": "Other",
+   "payer_code": "MC",
+   "weight": 0.0012477064220183486
+  },
+  {
+   "gender": "Female",
+   "race": "Asian",
+   "payer_code": "Unknown",
+   "weight": 0.0011743119266055047
+  },
+  {
+   "gender": "Male",
+   "race": "Caucasian",
+   "payer_code": "DM",
+   "weight": 0.0011596330275229357
+  },
+  {
+   "gender": "Female",
+   "race": "Unknown",
+   "payer_code": "SP",
+   "weight": 0.0011155963302752294
+  },
+  {
+   "gender": "Female",
+   "race": "Other",
+   "payer_code": "MD",
+   "weight": 0.0009394495412844038
+  },
+  {
+   "gender": "Male",
+   "race": "Unknown",
+   "payer_code": "UN",
+   "weight": 0.0009247706422018349
+  },
+  {
+   "gender": "Female",
+   "race": "AfricanAmerican",
+   "payer_code": "OG",
+   "weight": 0.0008954128440366972
+  },
+  {
+   "gender": "Female",
+   "race": "AfricanAmerican",
+   "payer_code": "PO",
+   "weight": 0.0008220183486238532
+  },
+  {
+   "gender": "Female",
+   "race": "Unknown",
+   "payer_code": "UN",
+   "weight": 0.0008073394495412844
+  },
+  {
+   "gender": "Male",
+   "race": "Unknown",
+   "payer_code": "HM",
+   "weight": 0.0007779816513761469
+  },
+  {
+   "gender": "Female",
+   "race": "Unknown",
+   "payer_code": "HM",
+   "weight": 0.0007486238532110092
+  },
+  {
+   "gender": "Male",
+   "race": "Caucasian",
+   "payer_code": "WC",
+   "weight": 0.0007192660550458715
+  },
+  {
+   "gender": "Male",
+   "race": "Unknown",
+   "payer_code": "BC",
+   "weight": 0.0006605504587155963
+  },
+  {
+   "gender": "Female",
+   "race": "Caucasian",
+   "payer_code": "CH",
+   "weight": 0.0006458715596330275
+  },
+  {
+   "gender": "Male",
+   "race": "Hispanic",
+   "payer_code": "SP",
+   "weight": 0.0006458715596330275
+  },
+  {
+   "gender": "Female",
+   "race": "Unknown",
+   "payer_code": "MD",
+   "weight": 0.0006165137614678899
+  }
+ ],
+ "hidden_coverage": 0.9799479279046016,
+ "capacity": [
+  {
+   "share_pct": 5,
+   "threshold": 0.2667354758116132,
+   "test_share_flagged": 0.04955408033259572,
+   "sensitivity": 0.146562123039807,
+   "ppv": 0.32882273342354534,
+   "npv": 0.900169324114576
+  },
+  {
+   "share_pct": 10,
+   "threshold": 0.2124753016166347,
+   "test_share_flagged": 0.10098571715952524,
+   "sensitivity": 0.24125452352231605,
+   "ppv": 0.2656042496679947,
+   "npv": 0.9061684194823599
+  },
+  {
+   "share_pct": 15,
+   "threshold": 0.18261837949983467,
+   "test_share_flagged": 0.1479246295178703,
+   "sensitivity": 0.30820265379975875,
+   "ppv": 0.23164097914777879,
+   "npv": 0.9097347918470134
+  },
+  {
+   "share_pct": 20,
+   "threshold": 0.16072093929417983,
+   "test_share_flagged": 0.19385770803996513,
+   "sensitivity": 0.38057901085645357,
+   "ppv": 0.2182635766170875,
+   "npv": 0.9145732823157544
+  },
+  {
+   "share_pct": 25,
+   "threshold": 0.14279748557101646,
+   "test_share_flagged": 0.2472339569503118,
+   "sensitivity": 0.45657418576598313,
+   "ppv": 0.20531597504746407,
+   "npv": 0.9197398895421344
+  },
+  {
+   "share_pct": 30,
+   "threshold": 0.12903536984074296,
+   "test_share_flagged": 0.30027492791524174,
+   "sensitivity": 0.5150784077201448,
+   "ppv": 0.19071013845466725,
+   "npv": 0.9229516051748922
+  },
+  {
+   "share_pct": 35,
+   "threshold": 0.11858667728565506,
+   "test_share_flagged": 0.3501642861932542,
+   "sensitivity": 0.5627261761158022,
+   "ppv": 0.17866717732669476,
+   "npv": 0.9251883190589206
+  },
+  {
+   "share_pct": 40,
+   "threshold": 0.10981652081225993,
+   "test_share_flagged": 0.3997854221149333,
+   "sensitivity": 0.6230398069963812,
+   "ppv": 0.1732640053673264,
+   "npv": 0.9301753993967155
+  },
+  {
+   "share_pct": 45,
+   "threshold": 0.10258860683441423,
+   "test_share_flagged": 0.4455843894588614,
+   "sensitivity": 0.6682750301568154,
+   "ppv": 0.16674191121143717,
+   "npv": 0.9334784712143203
+  },
+  {
+   "share_pct": 50,
+   "threshold": 0.09508651265207775,
+   "test_share_flagged": 0.4984241936565413,
+   "sensitivity": 0.7171290711700844,
+   "ppv": 0.15996233014933406,
+   "npv": 0.9372994652406417
+  }
+ ],
+ "bands": {
+  "low": {
+   "observed_rate": 0.056073211314475874,
+   "n": 6010,
+   "share": 0.4030040903909341
+  },
+  "moderate": {
+   "observed_rate": 0.11477045908183632,
+   "n": 6012,
+   "share": 0.4031382015691008
+  },
+  "high": {
+   "observed_rate": 0.2182635766170875,
+   "n": 2891,
+   "share": 0.19385770803996513
+  }
+ },
+ "note": "Built by scripts/29_interface_v2_assets.py from the deployed model; numbers are test-set estimates."
+}

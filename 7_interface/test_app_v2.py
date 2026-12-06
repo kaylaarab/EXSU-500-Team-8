@@ -1,0 +1,144 @@
+"""
+Regression tests for the redesigned interface (app_v2.py), using Streamlit's headless test harness.
+
+Run from the repo root:
+    python -m pytest 7_interface/test_app_v2.py -v
+"""
+import json
+from pathlib import Path
+
+import pandas as pd
+import pytest
+from streamlit.testing.v1 import AppTest
+
+HERE = Path(__file__).parent
+APP = HERE / "app_v2.py"
+S = json.loads((HERE / "i18n/strings.json").read_text(encoding="utf-8"))
+
+
+def _fresh():
+    at = AppTest.from_file(str(APP), default_timeout=90)
+    at.run()
+    assert not at.exception, f"App raised on initial load: {at.exception}"
+    return at
+
+
+def _click(at, label):
+    next(b for b in at.button if b.label == label).click()
+    at.run()
+    assert not at.exception, at.exception
+
+
+def _md(at):
+    return " ".join(m.value for m in at.markdown if isinstance(m.value, str))
+
+
+def _estimate(at, lang="en"):
+    _click(at, S["estimate"][lang])
+
+
+def test_every_string_has_both_languages():
+    for k, v in S.items():
+        if k.startswith("_"):
+            continue
+        assert v.get("en") and v.get("fr"), f"missing translation for {k}"
+
+
+def test_loads_and_shows_disclaimer():
+    at = _fresh()
+    assert "not a medical device" in " ".join(w.value for w in at.warning).lower()
+
+
+def test_default_patient_scores():
+    at = _fresh()
+    _estimate(at)
+    assert S["risk_label"]["en"] in _md(at)
+    assert S["top_reasons"]["en"] in _md(at)
+
+
+@pytest.mark.parametrize("preset,band", [("example_low", "LOW"), ("example_high", "HIGH")])
+def test_examples_land_in_expected_band(preset, band):
+    at = _fresh()
+    _click(at, S[preset]["en"])
+    _estimate(at)
+    assert f"Risk group: {band}" in _md(at)
+
+
+def test_hidden_attributes_not_asked_or_shown():
+    at = _fresh()
+    _click(at, S["example_high"]["en"])
+    _estimate(at)
+    labels = " ".join(w.label for w in at.selectbox).lower()
+    for word in ("sex", "race", "payer", "insurance", "gender"):
+        assert word not in labels
+    text = _md(at).lower()
+    for word in ("payer", "race:", "sex:", "gender"):
+        assert word not in text
+
+
+def test_died_or_hospice_not_scored():
+    at = _fresh()
+    at.selectbox(key="k_disch").set_value("excluded")
+    next(b for b in at.button if b.label == S["estimate"]["en"]).click()
+    at.run()
+    assert not at.exception
+    assert "excluded from training" in " ".join(i.value for i in at.info)
+    assert S["risk_label"]["en"] not in _md(at)
+
+
+def test_french_toggle():
+    at = _fresh()
+    at.radio(key="lang").set_value("fr").run()
+    assert not at.exception
+    _estimate(at, "fr")
+    assert S["risk_label"]["fr"] in _md(at)
+    assert "dispositif médical" in " ".join(w.value for w in at.warning)
+
+
+def test_patient_view_after_check():
+    at = _fresh()
+    _click(at, S["example_high"]["en"])
+    _estimate(at)
+    text = _md(at)
+    assert S["patient_headline"]["en"] in " ".join(h.value for h in at.subheader)
+    assert "<svg" in text and "100 people" in text
+
+
+def test_worklist_demo_ranks_and_flags():
+    at = _fresh()
+    _click(at, S["worklist_demo"]["en"])
+    df = at.dataframe[0].value
+    assert len(df) == 30
+    assert df["Risk"].is_monotonic_decreasing
+    n_flag = (df["Follow up?"] == "Yes").sum()
+    assert 0 < n_flag < 30
+
+
+def test_worklist_validation_reports_bad_rows():
+    import importlib.util, sys, types
+    # exercise parse_worklist directly without the UI
+    at = _fresh()
+    bad = pd.DataFrame({"patient_id": ["A", "B", "C"], "number_inpatient": [1, 99, 0], "number_emergency": [0, 0, 0],
+                        "discharge_disposition_id": [1, 1, 11], "time_in_hospital": [3, 3, 3], "number_diagnoses": [5, 5, 5],
+                        "diag_1_group": ["Circulatory", "Circulatory", "Circulatory"], "age": ["70-80", "70-80", "70-80"],
+                        "insulin": ["No", "No", "No"]})
+    src = APP.read_text()
+    ns = {}
+    # pull the pure helpers out of the module text (they do not touch the UI)
+    start = src.index("TEMPLATE_COLS =")
+    end = src.index("def demo_worklist")
+    exec(compile("import numpy as np, pandas as pd\n", "x", "exec"), ns)
+    cfg = json.loads((HERE / "model/config.json").read_text())
+    ns.update(cfg=cfg, DISCH_OPTS={f"discharge_disposition_{int(v.rsplit('_', 1)[1])}": None for v in cfg["choices"]["discharge_disposition_id"]},
+              complete_row=lambda inp: inp)
+    exec(src[start:end], ns)
+    good, problems = ns["parse_worklist"](bad)
+    assert [g[0] for g in good] == ["A"]
+    assert {p["patient_id"] for p in problems} == {"B", "C"}
+
+
+def test_how_this_works_stepper():
+    at = _fresh()
+    assert S["how_1_t"]["en"] in " ".join(s.value for s in at.subheader)
+    _click(at, S["next"]["en"])
+    assert S["how_2_t"]["en"] in " ".join(s.value for s in at.subheader)
