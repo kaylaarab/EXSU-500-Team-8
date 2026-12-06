@@ -273,13 +273,15 @@ def font_css():
     return "\n".join(out)
 
 
-INK, TEAL, PAPER, RULE = "#1a2a2e", "#0f6b66", "#f2f5f4", "#d3dcda"
+INK, TEAL, PAPER, RULE, MUTED = "#1a2a2e", "#0f6b66", "#f2f5f4", "#d3dcda", "#47585b"
 BAND_COLOR = {"low": "#3a7b52", "moderate": "#a8700f", "high": "#b0372b"}
 BAND_TINT = {"low": "#e3efe7", "moderate": "#f5ead6", "high": "#f6e0dc"}
 
 st.markdown(f"""<style>
 {font_css()}
-:root {{ --ink:{INK}; --teal:{TEAL}; --paper:{PAPER}; --rule:{RULE}; }}
+:root {{ --ink:{INK}; --teal:{TEAL}; --paper:{PAPER}; --rule:{RULE}; --muted:{MUTED}; }}
+[data-testid="stCaptionContainer"] {{ opacity: 1; }}
+[data-testid="stCaptionContainer"], [data-testid="stCaptionContainer"] p {{ color: var(--muted); }}
 .stApp {{ background: var(--paper); color: var(--ink); }}
 [data-testid="stHeader"] {{ background: transparent; }}
 .block-container {{ max-width: 1180px; padding-top: 2.2rem; }}
@@ -293,8 +295,8 @@ st.markdown(f"""<style>
 .stApp h3 {{ font-size: 1.3rem; }}
 /* masthead */
 .masthead h1 {{ font-size: clamp(1.9rem, 4.4vw, 2.9rem); line-height: 1.08; margin: 0 0 .3rem; padding: 0; font-weight: 700; letter-spacing: -.02em; }}
-.masthead .sub {{ font-size: 1.08rem; color: #47585b; max-width: 60ch; }}
-.rule {{ border-top: 1px solid var(--rule); margin: .6rem 0 1rem; }}
+.masthead {{ margin-bottom: 1rem; }}
+.masthead .sub {{ font-size: 1.08rem; color: var(--muted); max-width: 60ch; }}
 /* language toggle as pills */
 [data-testid="stRadioGroup"] {{ gap: .35rem; flex-wrap: wrap; }}
 .st-key-lang [data-testid="stRadioGroup"] {{ justify-content: flex-end; }}
@@ -304,8 +306,8 @@ st.markdown(f"""<style>
 [data-testid="stRadioOption"][data-selected="true"] p {{ color: #fff; }}
 [data-testid="stRadioOption"] > div > div:first-child {{ display: none; }}
 /* disclaimer: calm printed notice, not a yellow box */
-[data-testid="stAlertContainer"] {{ background: #fff; border: 1px solid var(--rule); border-left: 5px solid var(--ink); border-radius: 6px; }}
-[data-testid="stAlertContainer"] p, [data-testid="stAlertContainer"] [data-testid="stAlertDynamicIcon"] {{ color: var(--ink); }}
+[data-testid="stAlertContainer"]:not(:has([data-testid="stAlertContentError"])) {{ background: #fff; border: 1px solid var(--rule); border-radius: 6px; }}
+[data-testid="stAlertContainer"]:not(:has([data-testid="stAlertContentError"])) p, [data-testid="stAlertContainer"]:not(:has([data-testid="stAlertContentError"])) [data-testid="stAlertDynamicIcon"] {{ color: var(--ink); }}
 /* accents: replace the default red primary colour */
 .react-aria-SelectionIndicator {{ background: var(--teal) !important; }}
 [data-testid="stCheckbox"] label > span:first-child, [data-testid="stCheckbox"] [data-checked="true"] {{ border-color: var(--teal) !important; }}
@@ -315,11 +317,11 @@ st.markdown(f"""<style>
 [data-testid="stSlider"] div[data-baseweb="slider"] > div > div > div:first-child {{ background: var(--teal) !important; }}
 /* tabs as a section nav */
 .stTabs [role="tablist"] {{ gap: 1.6rem; border-bottom: 1px solid var(--rule); }}
-.stTabs [role="tab"] p {{ font-size: 1.08rem; font-weight: 700; color: #47585b; }}
+.stTabs [role="tab"] p {{ font-size: 1.08rem; font-weight: 700; color: var(--muted); }}
 .stTabs [aria-selected="true"] p {{ color: var(--teal); }}
 .stTabs [data-baseweb="tab-highlight"] {{ background: var(--teal); height: 3px; }}
 /* form as a card */
-[data-testid="stForm"] {{ background: #fff; border: 1px solid var(--rule); border-radius: 10px; padding: 1.2rem 1.3rem; box-shadow: 0 1px 0 var(--rule); }}
+[data-testid="stForm"] {{ background: #fff; border: 1px solid var(--rule); border-radius: 10px; padding: 1.2rem 1.3rem; }}
 .stButton button, .stDownloadButton button, .stFormSubmitButton button {{ min-height: 3rem; font-size: 1.02rem; border-radius: 8px; }}
 .stFormSubmitButton button[kind="primaryFormSubmit"], .stButton button[kind="primary"] {{ background: var(--teal); border-color: var(--teal); }}
 .stButton button[kind="secondary"], .stDownloadButton button {{ border: 1.5px solid var(--ink); background: transparent; color: var(--ink); }}
@@ -330,15 +332,15 @@ div[data-baseweb="select"] > div, .stNumberInput input {{ min-height: 2.8rem; }}
   padding: .55rem 1.6rem .55rem .55rem; }}
 .band .clasp {{ flex: none; width: 2.6rem; height: 2.6rem; border-radius: 50%; background: #fff; border: 2px solid var(--band);
   box-shadow: inset 0 0 0 6px var(--tint); }}
-.band .num {{ font-size: clamp(2.4rem, 6vw, 3.4rem); font-weight:700; line-height:1; color: var(--ink); font-variant-numeric: tabular-nums; }}
+.band .num {{ font-size: clamp(2.4rem, 6vw, 3.4rem); font-weight:700; line-height:1; color: var(--ink); }}
 .band .tag {{ color: var(--band); font-weight:700; font-size: 1.15rem; line-height:1.2; }}
-.band .lbl {{ color:#47585b; font-size:.92rem; }}
-.meter {{ position:relative; height: 10px; border-radius: 999px; margin: 1.3rem .4rem 1.7rem; overflow: visible;
+.band .lbl {{ color:var(--muted); font-size:.92rem; }}
+.meter {{ position:relative; height: 10px; border-radius: 999px; margin: 1.3rem .4rem 2.2rem; overflow: visible;
   background: linear-gradient(90deg, {BAND_TINT['low']} 0 var(--lo), {BAND_TINT['moderate']} var(--lo) var(--hi), {BAND_TINT['high']} var(--hi) 100%); }}
 .meter .pin {{ position:absolute; top:-6px; width: 6px; height: 26px; border-radius: 3px; background: var(--ink); transform: translateX(-3px); }}
 .meter .avg {{ position:absolute; top: 16px; font-size:.75rem; color:#5d6a6c; transform: translateX(-50%); white-space:nowrap; }}
 .meter .avg::before {{ content:""; position:absolute; left:50%; top:-18px; height: 16px; border-left: 2px dotted #5d6a6c; }}
-.scale {{ font-size:.82rem; color:#5d6a6c; margin: -.4rem .4rem .8rem; }}
+.scale {{ font-size:.82rem; color:#5d6a6c; margin: 0 .4rem .8rem; }}
 .reason {{ display:flex; gap:.7rem; align-items:baseline; padding:.55rem 0; border-bottom: 1px dashed var(--rule); }}
 .reason .arrow {{ font-weight:700; width: 1.4rem; text-align:center; border-radius: 4px; }}
 .reason .up {{ color: {BAND_COLOR['high']}; background: {BAND_TINT['high']}; }}
@@ -348,9 +350,9 @@ div[data-baseweb="select"] > div, .stNumberInput input {{ min-height: 2.8rem; }}
 .section-title {{ font-size:1.2rem; font-weight:700; margin: 1.4rem 0 .3rem; }}
 /* patient view */
 .icons svg {{ max-width: 100%; height: auto; }}
-.helps {{ border-top: 1px solid var(--rule); max-width: 46rem; }}
-.help {{ display:flex; gap: .9rem; align-items:flex-start; padding: .8rem 0; border-bottom: 1px solid var(--rule); font-size: 1.12rem; line-height:1.45; }}
-.help .ico {{ font-size: 1.6rem; line-height: 1; width: 2rem; flex: none; }}
+.st-key-helps {{ max-width: 46rem; }}
+.st-key-helps p {{ display: flex; gap: .7rem; align-items: flex-start; font-size: 1.12rem; line-height: 1.45; }}
+.st-key-helps p > span[role="img"] {{ flex: none; font-size: 1.35rem; line-height: 1.1; color: var(--teal); }}
 .big-sentence {{ font-size: 1.4rem; line-height:1.4; max-width: 34ch; }}
 /* stepper */
 .dots {{ display:flex; gap:.4rem; margin:.2rem 0 1rem; }}
@@ -366,6 +368,10 @@ div[data-baseweb="select"] > div, .stNumberInput input {{ min-height: 2.8rem; }}
   .band {{ padding-right: 1rem; gap: .7rem; }}
   .band .clasp {{ width: 2rem; height: 2rem; }}
 }}
+@media (pointer: coarse) {{
+  [data-testid="stRadioOption"] {{ min-height: 2.75rem; display: flex; align-items: center; }}
+  [data-testid="stCheckbox"] label {{ min-height: 2.75rem; align-items: center; }}
+}}
 </style>""", unsafe_allow_html=True)
 
 top_l, top_r = st.columns([5, 2], vertical_alignment="bottom")
@@ -375,7 +381,6 @@ with top_r:
 with top_l:
     st.markdown(f"""<div class="masthead">
 <h1>{T('app_title')}</h1><div class="sub">{T('subtitle')}</div></div>""", unsafe_allow_html=True)
-st.markdown('<div class="rule"></div>', unsafe_allow_html=True)
 st.warning(T("banner"), icon=":material/info:")
 
 tab_check, tab_patient, tab_list, tab_how = st.tabs([T("tab_check"), T("tab_patient"), T("tab_worklist"), T("tab_how")])
@@ -426,7 +431,7 @@ with tab_check:
                 d3 = st.selectbox(T("f_d3"), dg, format_func=lambda v: L(DIAG[v]), key="k_d3")
                 specialty = st.selectbox(T("f_specialty"), cfg["choices"]["medical_specialty"],
                                          format_func=lambda v: L(SPECIALTY.get(v, (v, v))), key="k_specialty")
-            st.caption("🔒 " + T("hidden_note"))
+            st.caption(":material/lock: " + T("hidden_note"))
             go = st.form_submit_button(T("estimate"), type="primary", width="stretch")
 
     if go:
@@ -468,7 +473,7 @@ with tab_check:
 <div class="avg" style="left:{pos(M['prevalence'])}">{T('meter_avg')} {pct(M['prevalence'], 0)}{pc_unit}</div></div>
 <div class="scale">{T('band_scale', lo=pct(lo, 0) + pc_unit, hi=pct(hi, 0) + pc_unit)}</div>""", unsafe_allow_html=True)
             st.markdown(T("band_observed", n=round(obs * 100), avg=round(M["prevalence"] * 100)))
-            st.caption(T("limits_line"))
+            st.markdown(T("limits_line"))
 
             st.markdown(f'<div class="section-title">{T("top_reasons")}</div>', unsafe_allow_html=True)
             rs = "".join(f"""<div class="reason"><span class="arrow {'up' if e > 0 else 'down'}">{'↑' if e > 0 else '↓'}</span>
@@ -488,7 +493,7 @@ with tab_check:
                     "high": ["act_high_1", "act_high_2", "act_high_3", "act_high_4", "act_high_5"]}[band]
             for a in acts:
                 st.checkbox(T(a), key=f"act_{a}")
-            st.caption("📝 " + T("next_steps_note"))
+            st.caption(":material/edit_note: " + T("next_steps_note"))
 
 
 # ================================================================ 2. patient & family
@@ -524,9 +529,9 @@ with tab_patient:
                 for k in keys:
                     st.markdown(f"- {T('pt_reason_' + k)}")
         st.markdown(f'<div class="section-title">{T("patient_helps")}</div>', unsafe_allow_html=True)
-        cards = "".join(f'<div class="help"><span class="ico">{h.split(" ", 1)[0]}</span>{h.split(" ", 1)[1].replace(" — ", " — ")}</div>'
-                        for h in (T(f"help_{i}") for i in range(1, 6)))
-        st.markdown(f'<div class="helps">{cards}</div>', unsafe_allow_html=True)
+        with st.container(key="helps"):
+            for i, ico in zip(range(1, 6), ["event", "medication", "bloodtype", "call", "family_restroom"]):
+                st.markdown(f":material/{ico}: {T(f'help_{i}')}")
         st.caption(T("print_hint"))
 
 
@@ -544,7 +549,7 @@ def parse_worklist(df):
     df = df.rename(columns=lambda c: str(c).strip())
     missing = [c for c in TEMPLATE_COLS if c not in df.columns]
     if missing:
-        raise ValueError(f"missing columns: {', '.join(missing)}")
+        raise ValueError(T("err_missing_cols", cols=", ".join(missing)))
     rng = cfg["ranges"]
     for _, r in df.iterrows():
         pid = str(r["patient_id"])
@@ -595,7 +600,7 @@ def demo_worklist():
 
 with tab_list:
     st.caption(T("worklist_intro"))
-    st.warning("🔒 " + T("worklist_privacy"))
+    st.warning(T("worklist_privacy"), icon=":material/lock:")
     tmpl = demo_worklist().head(3).to_csv(index=False)
     c1, c2 = st.columns(2)
     c1.download_button(T("worklist_template"), tmpl, "worklist_template.csv", "text/csv", width="stretch")
@@ -650,26 +655,30 @@ def asset(name):
     return f if f.exists() else None
 
 
+def nice(df):
+    return df.rename(columns=lambda c: T("tcol_" + c))
+
+
 def step_extra(i):
     if i == 2 and asset("model_comparison.csv"):
-        st.dataframe(pd.read_csv(asset("model_comparison.csv")).round(3), hide_index=True, width="stretch")
+        st.dataframe(nice(pd.read_csv(asset("model_comparison.csv")).round(3)), hide_index=True, width="stretch")
         if asset("grouped_cv_summary.csv"):
             g = pd.read_csv(asset("grouped_cv_summary.csv"))
-            st.dataframe(g[g.scheme.str.startswith("grouped")][["model", "folds", "auroc_mean", "auroc_sd", "auprc_mean"]].round(4), hide_index=True, width="stretch")
+            st.dataframe(nice(g[g.scheme.str.startswith("grouped")][["model", "folds", "auroc_mean", "auroc_sd", "auprc_mean"]].round(4)), hide_index=True, width="stretch")
     elif i == 3 and asset("calibration_and_decision_curve.png"):
         st.image(str(asset("calibration_and_decision_curve.png")))
     elif i == 4:
         if asset("threshold_table.csv"):
             t = pd.read_csv(asset("threshold_table.csv"))
-            st.dataframe(t[["threshold", "flagged_per_1000", "caught_per_1000", "missed_per_1000", "sensitivity", "ppv", "npv"]].round(3),
+            st.dataframe(nice(t[["threshold", "flagged_per_1000", "caught_per_1000", "missed_per_1000", "sensitivity", "ppv", "npv"]].round(3)),
                          hide_index=True, width="stretch")
         if asset("clinical_impact_curve.png"):
             st.image(str(asset("clinical_impact_curve.png")))
     elif i == 5 and asset("subgroup_performance.csv"):
         sg = pd.read_csv(asset("subgroup_performance.csv")).fillna({"note": ""})
-        st.dataframe(sg[["attribute", "group", "n", "positives", "auroc", "auroc_lo", "auroc_hi", "sens", "note"]].round(3), hide_index=True, width="stretch")
+        st.dataframe(nice(sg[["attribute", "group", "n", "positives", "auroc", "auroc_lo", "auroc_hi", "sens", "note"]].round(3)), hide_index=True, width="stretch")
     elif i == 7 and asset("temporal_external.csv"):
-        st.dataframe(pd.read_csv(asset("temporal_external.csv"))[["analysis", "test_n", "auroc", "auroc_lo", "auroc_hi"]].round(3),
+        st.dataframe(nice(pd.read_csv(asset("temporal_external.csv"))[["analysis", "test_n", "auroc", "auroc_lo", "auroc_hi"]].round(3)),
                      hide_index=True, width="stretch")
 
 

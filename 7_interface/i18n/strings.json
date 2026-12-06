@@ -288,24 +288,24 @@
   "fr": "Ce qui aide"
  },
  "help_1": {
-  "en": "📅 Go to your follow-up appointment — write down the date",
-  "fr": "📅 Allez à votre rendez-vous de suivi — notez la date"
+  "en": "Go to your follow-up appointment — write down the date",
+  "fr": "Allez à votre rendez-vous de suivi — notez la date"
  },
  "help_2": {
-  "en": "💊 Keep an up-to-date list of all your medicines and bring it to every visit",
-  "fr": "💊 Gardez une liste à jour de tous vos médicaments et apportez-la à chaque visite"
+  "en": "Keep an up-to-date list of all your medicines and bring it to every visit",
+  "fr": "Gardez une liste à jour de tous vos médicaments et apportez-la à chaque visite"
  },
  "help_3": {
-  "en": "🩸 Check your blood sugar as you were shown and write down the results",
-  "fr": "🩸 Mesurez votre glycémie comme on vous l’a montré et notez les résultats"
+  "en": "Check your blood sugar as you were shown and write down the results",
+  "fr": "Mesurez votre glycémie comme on vous l’a montré et notez les résultats"
  },
  "help_4": {
-  "en": "📞 Call your care team if you have a fever, very high or very low blood sugar, trouble breathing, or feel much worse",
-  "fr": "📞 Appelez votre équipe soignante en cas de fièvre, de glycémie très élevée ou très basse, de difficulté à respirer ou si vous vous sentez beaucoup plus mal"
+  "en": "Call your care team if you have a fever, very high or very low blood sugar, trouble breathing, or feel much worse",
+  "fr": "Appelez votre équipe soignante en cas de fièvre, de glycémie très élevée ou très basse, de difficulté à respirer ou si vous vous sentez beaucoup plus mal"
  },
  "help_5": {
-  "en": "👪 Tell us who helps you at home, so they can be included",
-  "fr": "👪 Dites-nous qui vous aide à la maison, pour que cette personne soit incluse"
+  "en": "Tell us who helps you at home, so they can be included",
+  "fr": "Dites-nous qui vous aide à la maison, pour que cette personne soit incluse"
  },
  "print_hint": {
   "en": "To print or share: use your browser’s Print or Share button.",
@@ -546,5 +546,113 @@
  "act_high_5": {
   "en": "Discharge summary sent to the family doctor",
   "fr": "Résumé de congé transmis au médecin de famille"
+ },
+ "tcol_model": {
+  "en": "Model",
+  "fr": "Modèle"
+ },
+ "tcol_auroc": {
+  "en": "AUROC",
+  "fr": "ASC"
+ },
+ "tcol_auprc": {
+  "en": "AUPRC",
+  "fr": "ASC PR"
+ },
+ "tcol_accuracy": {
+  "en": "Accuracy",
+  "fr": "Exactitude"
+ },
+ "tcol_sensitivity": {
+  "en": "Sensitivity",
+  "fr": "Sensibilité"
+ },
+ "tcol_specificity": {
+  "en": "Specificity",
+  "fr": "Spécificité"
+ },
+ "tcol_folds": {
+  "en": "Folds",
+  "fr": "Plis"
+ },
+ "tcol_auroc_mean": {
+  "en": "Mean AUROC",
+  "fr": "ASC moyenne"
+ },
+ "tcol_auroc_sd": {
+  "en": "AUROC SD",
+  "fr": "Écart type de l’ASC"
+ },
+ "tcol_auprc_mean": {
+  "en": "Mean AUPRC",
+  "fr": "ASC PR moyenne"
+ },
+ "tcol_threshold": {
+  "en": "Threshold",
+  "fr": "Seuil"
+ },
+ "tcol_flagged_per_1000": {
+  "en": "Flagged per 1,000",
+  "fr": "Signalés pour 1 000"
+ },
+ "tcol_caught_per_1000": {
+  "en": "Readmissions caught per 1,000",
+  "fr": "Réadmissions repérées pour 1 000"
+ },
+ "tcol_missed_per_1000": {
+  "en": "Readmissions missed per 1,000",
+  "fr": "Réadmissions manquées pour 1 000"
+ },
+ "tcol_ppv": {
+  "en": "PPV",
+  "fr": "VPP"
+ },
+ "tcol_npv": {
+  "en": "NPV",
+  "fr": "VPN"
+ },
+ "tcol_attribute": {
+  "en": "Attribute",
+  "fr": "Attribut"
+ },
+ "tcol_group": {
+  "en": "Group",
+  "fr": "Groupe"
+ },
+ "tcol_n": {
+  "en": "Patients",
+  "fr": "Patients"
+ },
+ "tcol_positives": {
+  "en": "Readmitted",
+  "fr": "Réadmis"
+ },
+ "tcol_auroc_lo": {
+  "en": "AUROC 95% CI, low",
+  "fr": "ASC, IC à 95 %, borne inférieure"
+ },
+ "tcol_auroc_hi": {
+  "en": "AUROC 95% CI, high",
+  "fr": "ASC, IC à 95 %, borne supérieure"
+ },
+ "tcol_sens": {
+  "en": "Sensitivity",
+  "fr": "Sensibilité"
+ },
+ "tcol_note": {
+  "en": "Note",
+  "fr": "Remarque"
+ },
+ "tcol_analysis": {
+  "en": "Analysis",
+  "fr": "Analyse"
+ },
+ "tcol_test_n": {
+  "en": "Test patients",
+  "fr": "Patients de test"
+ },
+ "err_missing_cols": {
+  "en": "missing columns: {cols}",
+  "fr": "colonnes manquantes : {cols}"
  }
 }

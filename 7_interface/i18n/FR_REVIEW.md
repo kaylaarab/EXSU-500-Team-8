@@ -100,7 +100,43 @@ patient copy). It is mostly clean. Three changes, made in both languages:
 
 Kept on purpose: the "X, not Y" sentences (`limits_line`, `shap_caption`, `how_8_b`, `patient_not_prediction`) are
 clinical caveats, not style; the question titles in *How this works* suit a lay walk-through; the emoji in the
-"what helps" list are deliberate visual cues for patients.
+"what helps" list were deliberate visual cues for patients (replaced on 6 Dec 2026 by Material Symbols icons in the
+app's teal, at the project owner's request; see `plans/007-emoji-as-icons.md`).
 
 Second French read of all 136 strings: two consistency fixes. `f_changed` now says *antidiabétique*, like `f_on_dm`;
 `f_ndx` says *documentés*, like the *Non documenté* option labels. No other issues found.
+
+## Added 6 Dec 2026: table headers (not yet reviewed)
+
+Column headers for the "How this works" tables and one worklist error, added by the interface fixes in
+`plans/008-untranslated-tables.md`. Drafted by Claude, using the glossary above (*ASC* for AUROC); a French speaker on the team should check them.
+
+| Key | English | French |
+|---|---|---|
+| `tcol_model` | Model | Modèle |
+| `tcol_auroc` | AUROC | ASC |
+| `tcol_auprc` | AUPRC | ASC PR |
+| `tcol_accuracy` | Accuracy | Exactitude |
+| `tcol_sensitivity` | Sensitivity | Sensibilité |
+| `tcol_specificity` | Specificity | Spécificité |
+| `tcol_folds` | Folds | Plis |
+| `tcol_auroc_mean` | Mean AUROC | ASC moyenne |
+| `tcol_auroc_sd` | AUROC SD | Écart type de l’ASC |
+| `tcol_auprc_mean` | Mean AUPRC | ASC PR moyenne |
+| `tcol_threshold` | Threshold | Seuil |
+| `tcol_flagged_per_1000` | Flagged per 1,000 | Signalés pour 1 000 |
+| `tcol_caught_per_1000` | Readmissions caught per 1,000 | Réadmissions repérées pour 1 000 |
+| `tcol_missed_per_1000` | Readmissions missed per 1,000 | Réadmissions manquées pour 1 000 |
+| `tcol_ppv` | PPV | VPP |
+| `tcol_npv` | NPV | VPN |
+| `tcol_attribute` | Attribute | Attribut |
+| `tcol_group` | Group | Groupe |
+| `tcol_n` | Patients | Patients |
+| `tcol_positives` | Readmitted | Réadmis |
+| `tcol_auroc_lo` | AUROC 95% CI, low | ASC, IC à 95 %, borne inférieure |
+| `tcol_auroc_hi` | AUROC 95% CI, high | ASC, IC à 95 %, borne supérieure |
+| `tcol_sens` | Sensitivity | Sensibilité |
+| `tcol_note` | Note | Remarque |
+| `tcol_analysis` | Analysis | Analyse |
+| `tcol_test_n` | Test patients | Patients de test |
+| `err_missing_cols` | missing columns: {cols} | colonnes manquantes : {cols} |
