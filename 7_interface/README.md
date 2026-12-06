@@ -141,6 +141,10 @@ python -m pytest 7_interface/test_app_v2.py 7_interface/test_app.py -v
 
 - **English / French** toggle at the top; all text is in `i18n/strings.json`. The French text still needs review by a francophone clinician.
 - **Sex, race and payer are not asked.** The estimate is averaged over the training-set mix of these three fields (`model/v2_assets.json`, built by `scripts/29_interface_v2_assets.py`), and they are never shown as reasons.
-- **Responsive:** works in desktop, iPad and iPhone browsers. Screenshots: `examples/v2_*.png`.
+- **Responsive:** works in desktop, iPad and iPhone browsers. Screenshots: `examples/v2_*.png` (first-draft screenshots in `examples/archive/`).
+- **Visual design:** the result is shown as a patient wristband in the risk-group colour; everything else is kept quiet
+  (cool ward white, chart ink, signage teal). One typeface, Atkinson Hyperlegible, chosen because it was designed for
+  low-vision readers. The font is self-hosted in `fonts/` (SIL Open Font License, licence file included), so the
+  deployed app does not call a font service. Styling is CSS inside `app_v2.py` only, so `app.py` looks exactly as before.
 - **Demo data only:** `examples/worklist_demo_made_up.csv` is invented. Never upload identifiable patient information.
 - New copies of the extended results in `assets/` (`threshold_table.csv`, `clinical_impact_curve.png`, `grouped_cv_summary.csv`, `temporal_external.csv`).

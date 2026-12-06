@@ -178,7 +178,6 @@ def band_of(p):
     return "low" if p < c["low"] else ("moderate" if p < c["high"] else "high")
 
 
-BAND_COLOR = {"low": "#1a7f37", "moderate": "#b35900", "high": "#c62828"}
 
 # ---------------------------------------------------------------- state
 INIT = dict(k_nin=0, k_ned=0, k_disch="discharge_disposition_1", k_tih=4, k_ndx=8, k_d1="Circulatory", k_age="[70-80)",
@@ -210,22 +209,128 @@ def load_preset(name):
 
 
 # ---------------------------------------------------------------- layout: phone / tablet friendly
-st.markdown("""<style>
-.stButton button, .stDownloadButton button, .stFormSubmitButton button {min-height: 3rem; font-size: 1.05rem;}
-div[data-baseweb="select"] > div {min-height: 2.8rem;}
-.risk-card {border-radius: 14px; padding: 1rem 1.2rem; border: 2px solid; margin-bottom: .6rem;}
-.risk-card .big {font-size: 2.6rem; font-weight: 700; line-height: 1.1;}
-.icons svg {max-width: 100%; height: auto;}
-@media (max-width: 640px) { .risk-card .big {font-size: 2.1rem;} h1 {font-size: 1.6rem !important;} }
+# Visual direction: the ward. Cool ward white, chart ink and signage teal; one typeface for everything,
+# Atkinson Hyperlegible (designed for low-vision readers). The one bold element is the result, shown as a
+# patient wristband in the risk-group colour. The font is self-hosted from 7_interface/fonts (SIL Open Font
+# License), so the deployed app never calls a font CDN.
+@st.cache_resource
+def font_css():
+    import base64
+    out = []
+    for fam, file, weight in (("Atkinson Hyperlegible", "AtkinsonHyperlegible-400.woff2", "400"),
+                              ("Atkinson Hyperlegible", "AtkinsonHyperlegible-700.woff2", "700")):
+        f = HERE / "fonts" / file
+        if f.exists():
+            b64 = base64.b64encode(f.read_bytes()).decode()
+            out.append(f"@font-face{{font-family:'{fam}';font-weight:{weight};font-display:swap;"
+                       f"src:url(data:font/woff2;base64,{b64}) format('woff2');}}")
+    return "\n".join(out)
+
+
+INK, TEAL, PAPER, RULE = "#1a2a2e", "#0f6b66", "#f2f5f4", "#d3dcda"
+BAND_COLOR = {"low": "#3a7b52", "moderate": "#a8700f", "high": "#b0372b"}
+BAND_TINT = {"low": "#e3efe7", "moderate": "#f5ead6", "high": "#f6e0dc"}
+
+st.markdown(f"""<style>
+{font_css()}
+:root {{ --ink:{INK}; --teal:{TEAL}; --paper:{PAPER}; --rule:{RULE}; }}
+.stApp {{ background: var(--paper); color: var(--ink); }}
+[data-testid="stHeader"] {{ background: transparent; }}
+.block-container {{ max-width: 1180px; padding-top: 2.2rem; }}
+.stTabs [data-testid="stMarkdownContainer"] p, .stTabs [data-testid="stMarkdownContainer"] li {{ max-width: 76ch; }}
+[data-testid="stFileUploaderDropzone"] {{ background: #fff; border: 1.5px dashed var(--rule); }}
+.stApp p, .stApp li, .stApp label, .stApp input, .stApp button, .stApp textarea, .stApp td, .stApp th,
+.stApp [data-baseweb="select"] div, .stApp [data-testid="stMarkdownContainer"] {{
+  font-family: 'Atkinson Hyperlegible', system-ui, sans-serif; }}
+.stApp h1, .stApp h2, .stApp h3 {{ font-family: 'Atkinson Hyperlegible', system-ui, sans-serif; letter-spacing: -.01em; color: var(--ink); }}
+.stApp h1, .stApp h2, .stApp h3 {{ font-weight: 700; letter-spacing: -.015em; }}
+.stApp h3 {{ font-size: 1.3rem; }}
+/* masthead */
+.masthead h1 {{ font-size: clamp(1.9rem, 4.4vw, 2.9rem); line-height: 1.08; margin: 0 0 .3rem; padding: 0; font-weight: 700; letter-spacing: -.02em; }}
+.masthead .sub {{ font-size: 1.08rem; color: #47585b; max-width: 60ch; }}
+.rule {{ border-top: 1px solid var(--rule); margin: .6rem 0 1rem; }}
+/* language toggle as pills */
+[data-testid="stRadioGroup"] {{ gap: .35rem; flex-wrap: wrap; }}
+.st-key-lang [data-testid="stRadioGroup"] {{ justify-content: flex-end; }}
+.st-key-wl_share [data-testid="stRadioOption"] {{ min-width: 3.6rem; justify-content: center; }}
+[data-testid="stRadioOption"] {{ border: 1.5px solid var(--ink); border-radius: 999px; padding: .3rem .9rem; margin: 0; background: #fff; cursor: pointer; }}
+[data-testid="stRadioOption"][data-selected="true"] {{ background: var(--ink); }}
+[data-testid="stRadioOption"][data-selected="true"] p {{ color: #fff; }}
+[data-testid="stRadioOption"] > div > div:first-child {{ display: none; }}
+/* disclaimer: calm printed notice, not a yellow box */
+[data-testid="stAlertContainer"] {{ background: #fff; border: 1px solid var(--rule); border-left: 5px solid var(--ink); border-radius: 6px; }}
+[data-testid="stAlertContainer"] p, [data-testid="stAlertContainer"] [data-testid="stAlertDynamicIcon"] {{ color: var(--ink); }}
+/* accents: replace the default red primary colour */
+.react-aria-SelectionIndicator {{ background: var(--teal) !important; }}
+[data-testid="stCheckbox"] label > span:first-child, [data-testid="stCheckbox"] [data-checked="true"] {{ border-color: var(--teal) !important; }}
+[data-testid="stCheckbox"] input:checked + span, [data-testid="stCheckbox"] label:has(input:checked) > span:first-child {{ background-color: var(--teal) !important; }}
+[data-testid="stSlider"] [role="slider"] {{ background: var(--teal) !important; box-shadow: none; }}
+[data-testid="stSlider"] [data-testid="stSliderThumbValue"] {{ color: var(--teal) !important; }}
+[data-testid="stSlider"] div[data-baseweb="slider"] > div > div > div:first-child {{ background: var(--teal) !important; }}
+/* tabs as a section nav */
+.stTabs [role="tablist"] {{ gap: 1.6rem; border-bottom: 1px solid var(--rule); }}
+.stTabs [role="tab"] p {{ font-size: 1.08rem; font-weight: 700; color: #47585b; }}
+.stTabs [aria-selected="true"] p {{ color: var(--teal); }}
+.stTabs [data-baseweb="tab-highlight"] {{ background: var(--teal); height: 3px; }}
+/* form as a card */
+[data-testid="stForm"] {{ background: #fff; border: 1px solid var(--rule); border-radius: 10px; padding: 1.2rem 1.3rem; box-shadow: 0 1px 0 var(--rule); }}
+.stButton button, .stDownloadButton button, .stFormSubmitButton button {{ min-height: 3rem; font-size: 1.02rem; border-radius: 8px; }}
+.stFormSubmitButton button[kind="primaryFormSubmit"], .stButton button[kind="primary"] {{ background: var(--teal); border-color: var(--teal); }}
+.stButton button[kind="secondary"], .stDownloadButton button {{ border: 1.5px solid var(--ink); background: transparent; color: var(--ink); }}
+div[data-baseweb="select"] > div, .stNumberInput input {{ min-height: 2.8rem; }}
+[data-testid="stExpander"] details {{ border-radius: 8px; border-color: var(--rule); background: #fbfaf7; }}
+/* result: the wristband */
+.band {{ display:flex; align-items:center; gap: 1rem; background: var(--tint); border: 2px solid var(--band); border-radius: 999px;
+  padding: .55rem 1.6rem .55rem .55rem; }}
+.band .clasp {{ flex: none; width: 2.6rem; height: 2.6rem; border-radius: 50%; background: #fff; border: 2px solid var(--band);
+  box-shadow: inset 0 0 0 6px var(--tint); }}
+.band .num {{ font-size: clamp(2.4rem, 6vw, 3.4rem); font-weight:700; line-height:1; color: var(--ink); font-variant-numeric: tabular-nums; }}
+.band .tag {{ color: var(--band); font-weight:700; font-size: 1.15rem; line-height:1.2; }}
+.band .lbl {{ color:#47585b; font-size:.92rem; }}
+.meter {{ position:relative; height: 10px; border-radius: 999px; margin: 1.3rem .4rem 1.7rem; overflow: visible;
+  background: linear-gradient(90deg, {BAND_TINT['low']} 0 var(--lo), {BAND_TINT['moderate']} var(--lo) var(--hi), {BAND_TINT['high']} var(--hi) 100%); }}
+.meter .pin {{ position:absolute; top:-6px; width: 6px; height: 26px; border-radius: 3px; background: var(--ink); transform: translateX(-3px); }}
+.meter .avg {{ position:absolute; top: 16px; font-size:.75rem; color:#5d6a6c; transform: translateX(-50%); white-space:nowrap; }}
+.meter .avg::before {{ content:""; position:absolute; left:50%; top:-18px; height: 16px; border-left: 2px dotted #5d6a6c; }}
+.scale {{ font-size:.82rem; color:#5d6a6c; margin: -.4rem .4rem .8rem; }}
+.reason {{ display:flex; gap:.7rem; align-items:baseline; padding:.55rem 0; border-bottom: 1px dashed var(--rule); }}
+.reason .arrow {{ font-weight:700; width: 1.4rem; text-align:center; border-radius: 4px; }}
+.reason .up {{ color: {BAND_COLOR['high']}; background: {BAND_TINT['high']}; }}
+.reason .down {{ color: {BAND_COLOR['low']}; background: {BAND_TINT['low']}; }}
+.reason .eff {{ margin-left:auto; color:#5d6a6c; font-size:.88rem; white-space:nowrap; }}
+.stamp {{ display:block; color: var(--teal); font-size:.88rem; font-weight:400; margin-top:.1rem; }}
+.section-title {{ font-size:1.2rem; font-weight:700; margin: 1.4rem 0 .3rem; }}
+/* patient view */
+.icons svg {{ max-width: 100%; height: auto; }}
+.helps {{ border-top: 1px solid var(--rule); max-width: 46rem; }}
+.help {{ display:flex; gap: .9rem; align-items:flex-start; padding: .8rem 0; border-bottom: 1px solid var(--rule); font-size: 1.12rem; line-height:1.45; }}
+.help .ico {{ font-size: 1.6rem; line-height: 1; width: 2rem; flex: none; }}
+.big-sentence {{ font-size: 1.4rem; line-height:1.4; max-width: 34ch; }}
+/* stepper */
+.dots {{ display:flex; gap:.4rem; margin:.2rem 0 1rem; }}
+.dots span {{ flex:1; height:5px; border-radius:3px; background: var(--rule); }}
+.dots span.on {{ background: var(--teal); }}
+@media (max-width: 640px) {{
+  .block-container {{ padding-left: 1rem; padding-right: 1rem; padding-top: 1.2rem; }}
+  .stTabs [role="tablist"] {{ gap: .9rem; }}
+  .stTabs [role="tab"] p {{ font-size: 1rem; }}
+  .big-sentence {{ font-size: 1.2rem; }}
+  .reason {{ flex-wrap: wrap; }}
+  .reason .eff {{ margin-left: 2.1rem; flex-basis: 100%; }}
+  .band {{ padding-right: 1rem; gap: .7rem; }}
+  .band .clasp {{ width: 2rem; height: 2rem; }}
+}}
 </style>""", unsafe_allow_html=True)
 
-top_l, top_r = st.columns([4, 1])
+top_l, top_r = st.columns([5, 2], vertical_alignment="bottom")
 with top_r:
     st.radio(T("lang_label"), ["en", "fr"], format_func=lambda v: {"en": "English", "fr": "Français"}[v],
              horizontal=True, key="lang", label_visibility="collapsed")
 with top_l:
-    st.title(T("app_title"))
-st.warning(T("banner"))
+    st.markdown(f"""<div class="masthead">
+<h1>{T('app_title')}</h1><div class="sub">{T('subtitle')}</div></div>""", unsafe_allow_html=True)
+st.markdown('<div class="rule"></div>', unsafe_allow_html=True)
+st.warning(T("banner"), icon=":material/info:")
 
 tab_check, tab_patient, tab_list, tab_how = st.tabs([T("tab_check"), T("tab_patient"), T("tab_worklist"), T("tab_how")])
 
@@ -304,26 +409,34 @@ with tab_check:
             p, row, shap = last["p"], last["row"], pd.Series(last["shap"])
             band = band_of(p)
             obs = V2["bands"][band]["observed_rate"]
-            st.subheader(T("result"))
-            st.markdown(f"""<div class="risk-card" style="border-color:{BAND_COLOR[band]}">
-<div style="color:{BAND_COLOR[band]};font-weight:700;letter-spacing:.05em">{T('band_line')}{colon()} {T('band_' + band)}</div>
-<div class="big">{pct(p, 1)}{"%" if LANG == "en" else " %"}</div>
-<div>{T('risk_label')} · {(p - M['prevalence']) * 100:+.1f} {T('vs_average')} ({pct(M['prevalence'], 1)}{"%" if LANG == "en" else " %"})</div></div>""", unsafe_allow_html=True)
+            pc_unit = "%" if LANG == "en" else "\u00a0%"
+            lo, hi = cfg["band_cutoffs"]["low"], cfg["band_cutoffs"]["high"]
+            scale_max = 0.40
+            pos = lambda x: f"{min(x, scale_max) / scale_max * 100:.1f}%"
+            st.markdown(f"""<div class="band" style="--band:{BAND_COLOR[band]};--tint:{BAND_TINT[band]}" role="img"
+ aria-label="{T('band_line')}: {T('band_' + band)}, {pct(p, 1)}{pc_unit}"><span class="clasp"></span>
+<span class="num">{pct(p, 1)}{pc_unit}</span><span><span class="tag">{T('band_' + band)}</span><br>
+<span class="lbl">{T('risk_label')}</span></span></div>
+<div class="meter" style="--lo:{pos(lo)};--hi:{pos(hi)}"><div class="pin" style="left:{pos(p)}"></div>
+<div class="avg" style="left:{pos(M['prevalence'])}">{T('meter_avg')} {pct(M['prevalence'], 0)}{pc_unit}</div></div>
+<div class="scale">{T('band_scale', lo=pct(lo, 0) + pc_unit, hi=pct(hi, 0) + pc_unit)}</div>""", unsafe_allow_html=True)
             st.markdown(T("band_observed", n=round(obs * 100), avg=round(M["prevalence"] * 100)))
             st.caption(T("limits_line"))
 
-            st.markdown(f"**{T('top_reasons')}**")
-            for f, v, e in reasons(shap, row):
-                st.markdown(f"{'🔺' if e > 0 else '🔽'} {L(FEAT.get(f, (f, f)))}{colon()} **{show_value(f, v)}** — {T('raises') if e > 0 else T('lowers')}")
+            st.markdown(f'<div class="section-title">{T("top_reasons")}</div>', unsafe_allow_html=True)
+            rs = "".join(f"""<div class="reason"><span class="arrow {'up' if e > 0 else 'down'}">{'↑' if e > 0 else '↓'}</span>
+<span>{L(FEAT.get(f, (f, f)))}{colon()} <b>{show_value(f, v)}</b></span><span class="eff">{T('raises') if e > 0 else T('lowers')}</span></div>"""
+                         for f, v, e in reasons(shap, row))
+            st.markdown(rs, unsafe_allow_html=True)
             with st.expander(T("full_explanation")):
                 top = shap.sort_values(key=np.abs, ascending=False).head(8)
                 df = pd.DataFrame({"label": [f"{L(FEAT.get(f, (f, f)))}: {show_value(f, row[f])}" for f in top.index], "effect": top.values})
                 st.altair_chart(alt.Chart(df).mark_bar().encode(
                     x=alt.X("effect:Q", title="SHAP (log-odds)"), y=alt.Y("label:N", sort=None, title=None, axis=alt.Axis(labelLimit=320)),
-                    color=alt.condition(alt.datum.effect > 0, alt.value("#d62728"), alt.value("#1f77b4"))), width="stretch")
+                    color=alt.condition(alt.datum.effect > 0, alt.value(BAND_COLOR["high"]), alt.value(TEAL))), width="stretch")
                 st.caption(T("shap_caption"))
 
-            st.markdown(f"**{T('next_steps')}**")
+            st.markdown(f'<div class="section-title">{T("next_steps")}</div>', unsafe_allow_html=True)
             acts = {"low": ["act_low_1", "act_low_2"], "moderate": ["act_mod_1", "act_mod_2", "act_mod_3"],
                     "high": ["act_high_1", "act_high_2", "act_high_3", "act_high_4"]}[band]
             for a in acts:
@@ -335,7 +448,7 @@ with tab_check:
 def icon_array(n_colored, color):
     person = ('<g transform="translate({x},{y})"><circle cx="9" cy="5" r="4.2" fill="{c}"/>'
               '<path d="M2 22 Q2 11 9 11 Q16 11 16 22 Z" fill="{c}"/></g>')
-    cells = [person.format(x=(i % 10) * 22, y=(i // 10) * 26, c=color if i < n_colored else "#d0d4da") for i in range(100)]
+    cells = [person.format(x=(i % 10) * 22, y=(i // 10) * 26, c=color if i < n_colored else "#c7d2d0") for i in range(100)]
     return f'<div class="icons"><svg viewBox="0 0 220 260" width="330" role="img" aria-label="{n_colored}/100">{"".join(cells)}</svg></div>'
 
 
@@ -353,17 +466,20 @@ with tab_patient:
         with c1:
             st.markdown(icon_array(n, BAND_COLOR[band]), unsafe_allow_html=True)
         with c2:
-            st.markdown(T("patient_icons", n=n, m=100 - n))
+            import re
+            sentence = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", T("patient_icons", n=n, m=100 - n))
+            st.markdown(f'<div class="big-sentence">{sentence}</div>', unsafe_allow_html=True)
             st.info(T("patient_not_prediction"))
             why = [f for f, _, _ in reasons(shap, row, n=6, positive_only=True)]
             keys = list(dict.fromkeys(f if f in PT_REASON else "other" for f in why))[:3]
             if keys:
-                st.markdown(f"**{T('patient_why')}**")
+                st.markdown(f'<div class="section-title">{T("patient_why")}</div>', unsafe_allow_html=True)
                 for k in keys:
                     st.markdown(f"- {T('pt_reason_' + k)}")
-        st.subheader(T("patient_helps"))
-        for i in range(1, 6):
-            st.markdown(T(f"help_{i}"))
+        st.markdown(f'<div class="section-title">{T("patient_helps")}</div>', unsafe_allow_html=True)
+        cards = "".join(f'<div class="help"><span class="ico">{h.split(" ", 1)[0]}</span>{h.split(" ", 1)[1].replace(" — ", " — ")}</div>'
+                        for h in (T(f"help_{i}") for i in range(1, 6)))
+        st.markdown(f'<div class="helps">{cards}</div>', unsafe_allow_html=True)
         st.caption(T("print_hint"))
 
 
@@ -454,7 +570,9 @@ with tab_list:
         except ValueError as e:
             st.error(f"{T('worklist_bad_file')} ({e})")
             good, bad = [], []
-        share = st.select_slider(T("capacity"), options=CAP["share_pct"].tolist(), value=20, format_func=lambda v: f"{v}%", key="wl_share")
+        st.session_state.setdefault("wl_share", 20)
+        share = st.radio(T("capacity"), CAP["share_pct"].tolist(), format_func=lambda v: f"{v}{'%' if LANG == 'en' else '\u00a0%'}",
+                         horizontal=True, key="wl_share")
         crow = CAP.set_index("share_pct").loc[share]
         st.markdown(T("capacity_result", sens=round(crow["sensitivity"] * 100), nne=f"{1 / crow['ppv']:.1f}".replace(".", "," if LANG == "fr" else ".")))
         if good:
@@ -469,8 +587,9 @@ with tab_list:
             out.insert(0, T("col_rank"), range(1, len(out) + 1))
             out[T("col_risk")] = (out.pop("p") * 100).round(1)
             out = out[[T("col_rank"), T("col_id"), T("col_risk"), T("col_band"), T("col_reason"), T("col_flag")]]
-            st.dataframe(out, hide_index=True, width="stretch",
-                         column_config={T("col_risk"): st.column_config.ProgressColumn(T("col_risk"), format="%.1f%%", min_value=0, max_value=50)})
+            band_css = {T("band_" + b): f"color:{BAND_COLOR[b]};background-color:{BAND_TINT[b]};font-weight:700" for b in BAND_COLOR}
+            styled = out.style.map(lambda v: band_css.get(v, ""), subset=[T("col_band")]).format({T("col_risk"): "{:.1f}%"})
+            st.dataframe(styled, hide_index=True, width="stretch")
             st.download_button(T("download_list"), out.to_csv(index=False), "ranked_worklist.csv", "text/csv")
         if bad:
             st.warning(T("worklist_bad_rows", n=len(bad)))
@@ -513,7 +632,9 @@ def step_move(d):
 with tab_how:
     st.caption(T("how_intro"))
     i = st.session_state["how_step"]
-    st.progress((i + 1) / 8, text=f"{T('step')} {i + 1} {T('of')} 8")
+    st.markdown('<div class="dots">' + "".join(f'<span class="{"on" if k <= i else ""}"></span>' for k in range(8)) + "</div>"
+                f'<div style="color:{TEAL};font-weight:700;font-size:.95rem">'
+                f'{T("step")} {i + 1} {T("of")} 8</div>', unsafe_allow_html=True)
     st.subheader(T(f"how_{i + 1}_t"))
     st.markdown(T(f"how_{i + 1}_b"))
     step_extra(i)
@@ -524,3 +645,4 @@ with tab_how:
 
 st.divider()
 st.caption(T("banner"))
+st.caption(T("masthead"))

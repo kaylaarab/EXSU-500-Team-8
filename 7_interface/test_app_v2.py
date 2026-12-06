@@ -56,12 +56,12 @@ def test_default_patient_scores():
     assert S["top_reasons"]["en"] in _md(at)
 
 
-@pytest.mark.parametrize("preset,band", [("example_low", "LOW"), ("example_high", "HIGH")])
+@pytest.mark.parametrize("preset,band", [("example_low", "Low risk"), ("example_high", "High risk")])
 def test_examples_land_in_expected_band(preset, band):
     at = _fresh()
     _click(at, S[preset]["en"])
     _estimate(at)
-    assert f"Risk group: {band}" in _md(at)
+    assert f'<span class="tag">{band}</span>' in _md(at)
 
 
 def test_hidden_attributes_not_asked_or_shown():
