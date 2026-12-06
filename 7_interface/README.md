@@ -64,7 +64,7 @@ team can follow up (here the top 20%, which catches about 38% of readmissions) a
 
 <img src="walkthrough/06_desktop_french.png" alt="The same result in French" width="800">
 
-**7. iPad and iPhone.** Same link, scaled automatically.
+**7. iPad and iPhone.** Same link, scaled automatically. Checked on a real iPhone on 6 Dec 2026.
 
 | iPad: start | iPad: result | iPhone: start | iPhone: result |
 |---|---|---|---|
