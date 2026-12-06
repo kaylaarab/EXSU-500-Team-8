@@ -139,6 +139,7 @@ requirements.txt          pinned packages
 5_results/                all tables and figures; start with model_variations_log.md (every model variation we ran)
 7_interface/              demo web app (Streamlit): risk calculator + results, examples, run steps (local or GitHub Codespaces); private, not deployed, not for clinical use
 8_final_deliverables/     final report (with review) and 7-minute presentation script
+9_mimic_experimental/     optional MIMIC-IV external validation (protocol, scripts, aggregate results; no data)
 6_project_progress/       PROJECT_STATUS.md (current status + to-dos), progress_log.md, statements.md, CONTRIBUTING.md
 .devcontainer/           one-click GitHub Codespaces setup for the interface
 scripts/                  all code, numbered in run order
