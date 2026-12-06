@@ -142,3 +142,17 @@ def test_how_this_works_stepper():
     assert S["how_1_t"]["en"] in " ".join(s.value for s in at.subheader)
     _click(at, S["next"]["en"])
     assert S["how_2_t"]["en"] in " ".join(s.value for s in at.subheader)
+
+
+def test_french_dropdowns_are_translated():
+    """In French, the selected choices and the lists must be French: no English labels, no raw dataset codes."""
+    at = _fresh()
+    _click(at, S["example_high"]["en"])
+    at.radio[0].set_value("fr").run()
+    assert not at.exception, at.exception
+    boxes = {s.key: s for s in at.selectbox}
+    assert boxes["k_disch"].format_func(boxes["k_disch"].value) == "Établissement de soins infirmiers"
+    assert boxes["k_insulin"].format_func(boxes["k_insulin"].value) == "Dose augmentée"
+    spec = boxes["k_specialty"]
+    labels = [spec.format_func(o) for o in spec.options]
+    assert "Médecine interne" in labels and "InternalMedicine" not in labels

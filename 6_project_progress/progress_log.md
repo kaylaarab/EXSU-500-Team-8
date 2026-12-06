@@ -2,6 +2,13 @@
 
 Newest first. One entry per significant piece of work, added when it is finished. The current summary, to-dos and key dates are in [`PROJECT_STATUS.md`](PROJECT_STATUS.md).
 
+## 2026-12-06 (interface: French drop-downs)
+
+- **French drop-downs fixed.** After switching to French, choices already selected (for example "Skilled nursing
+  facility") kept their English text in the browser; the language switch now re-sends them, so they redraw in French
+  (and back). The admitting-service list showed raw dataset codes ("InternalMedicine") in both languages; it now has
+  English and French names. New test; 13 pass on Python 3.11 and 3.12. French walk-through screenshot retaken.
+
 ## 2026-12-06 (validation and data roles corrected)
 
 - **CRediT:** Validation removed from Siham (data collection, curation and the original model runs are hers);
