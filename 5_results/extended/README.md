@@ -1,6 +1,6 @@
-# Extended clinical-utility results (script 24)
+# Extended clinical-utility results (script 26)
 
-Made by `scripts/24_clinical_utility.py` for the final model (the calibrated CatBoost in `7_interface/`), scored on the 14,913 test stays. Cut-offs based on capacity were chosen on validation and applied to test once. Confidence intervals come from a patient-level bootstrap.
+Made by `scripts/26_clinical_utility.py` for the final model (the calibrated CatBoost in `7_interface/`), scored on the 14,913 test stays. Cut-offs based on capacity were chosen on validation and applied to test once. Confidence intervals come from a patient-level bootstrap.
 
 | File | What it holds |
 |---|---|
