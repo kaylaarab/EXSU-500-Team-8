@@ -2,13 +2,25 @@
 
 The course requires a **CRediT contribution statement** and a **Use of Generative AI statement** in the repository, the midterm report and the final manuscript. These are drafts built from the commit history and this project record. **Each member must edit their own line before submission**; the statement is read together with the commit history and the peer evaluation.
 
-## CRediT contribution statement (as in the final report)
-Roles from the CRediT taxonomy, agreed for the final manuscript.
+## CRediT contribution statement (draft)
+Roles per the CRediT taxonomy. Fill in or correct; leave a role empty if nobody did it.
 
-- **Kayla Arab:** Conceptualization, Investigation, Writing – original draft, Writing – review & editing.
-- **Magalie Achim:** Conceptualization, Investigation, Writing – original draft, Writing – review & editing.
-- **Siham Khaldoun:** Data curation, Methodology, Software, Validation, Writing – review & editing.
-- **Larissa Chiu:** Conceptualization, Project administration, Resources, Validation, Visualization, Writing – review & editing.
+| Role | Siham Khaldoun | Larissa Chiu | Magalie Achim | Kayla Arab |
+|---|---|---|---|---|
+| Conceptualization | ✔ (topic, task definition) | ✔ (topic, task definition) | TBD | ✔ (repository, topic selection, per early commits) |
+| Data curation | ✔ | ✔ | TBD | |
+| Methodology | ✔ |  | TBD | |
+| Software | ✔ | ✔ | TBD | |
+| Validation | ✔ | ✔ | TBD | |
+| Formal analysis | ✔ |  | TBD | |
+| Investigation (literature) | ✔ | ✔ (manual citation screening) | TBD | ✔ (reference list) |
+| Visualization | ✔ | ✔ (interface design) | TBD | |
+| Writing, original draft | ✔ | ✔ (edits) | TBD | ✔ (midterm draft) |
+| Writing, review and editing | TBD | ✔ | TBD | TBD |
+| Project administration | ✔ | ✔ | TBD | ✔ |
+| Supervision | n/a | n/a | n/a | n/a |
+
+Team roles required by the specification (data lead, modelling lead, interface lead, writing lead): **to be declared**; the repository does not yet say who holds which. Commit history so far shows commits from Siham and Kayla only; Larissa and Magalie should contribute and commit under their own accounts, because commit history is part of the assessment.
 
 ## Use of Generative AI statement (draft)
 Generative AI was used in this project as follows, and all of it was directed and reviewed by team members, who are responsible for everything submitted.
