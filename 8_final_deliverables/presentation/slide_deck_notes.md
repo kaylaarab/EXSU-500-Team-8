@@ -4,8 +4,8 @@
 results and the shuffled-label test. Slide 9 changed the same evening to a live interface demo (old preview in `archive/slides_preview_before_live_demo/`). Speaker-slot assignment and the recording are still open.
 
 **Deck link:** https://claude.ai/artifact/8oiLC7KM88GiUa4XX7xhxA
-("30-Day Readmission Prediction — Team 8 Final Presentation (6 Dec numbers)"). It is private to its owner until
-shared (Share in the deck); it exports to PowerPoint or PDF. The first deck (17 Nov) could not be opened from the
+("30-Day Readmission Prediction — Team 8 Final Presentation (6 Dec numbers)"). Public: anyone with the link can view it
+(since 6 Dec 2026); it exports to PowerPoint or PDF. The first deck (17 Nov) could not be opened from the
 session that rebuilt it, so it was rebuilt rather than edited; its notes are in `archive/`.
 
 Pictures of every slide: [`slides_preview/`](slides_preview/) (`00_all_slides.png` shows all ten). They are

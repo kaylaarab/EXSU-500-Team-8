@@ -18,7 +18,7 @@ discharge? (Dataset: Diabetes 130-US Hospitals, 99,343 usable hospital stays, 11
 | Final model | CatBoost with Platt calibration plus extra discharge-time features: test AUROC **0.685 (95% CI 0.670-0.701)**, see [`5_results/final_model/`](../5_results/final_model/README.md) (`scripts/31_final_model.py`) |
 | Main model comparison (Table I) | [`5_results/main_models/model_comparison_patient_ci.csv`](../5_results/main_models/model_comparison_patient_ci.csv): logistic regression 0.667, XGBoost 0.673, MLP 0.674, CatBoost 0.677, ensemble 0.678 |
 | Interface | v3 (English / French), 15 tests pass; **public** at <https://exsu-500-team-8-readmission.streamlit.app/>, no login, desktop, iPad and iPhone (checked on a real iPhone, 6 Dec). Deployed from larichiu's fork: sync the fork after each merge |
-| Presentation | deck rebuilt with the 6 Dec numbers; slide 9 is the live interface demo; script with timings and demo steps in [`8_final_deliverables/presentation/`](../8_final_deliverables/presentation/); deck link in [`10_myCourses_submission/`](../10_myCourses_submission/README.md) |
+| Presentation | deck rebuilt with the 6 Dec numbers; slide 9 is the live interface demo; script with timings and demo steps in [`8_final_deliverables/presentation/`](../8_final_deliverables/presentation/); deck **public** (anyone with the link can view), link in [`10_myCourses_submission/`](../10_myCourses_submission/README.md) |
 | Repository | public, MIT licence ([`LICENSE`](../LICENSE)); model card, CRediT and Generative-AI statements final ([`statements.md`](statements.md)); course staff (`@AHooshiar`) has access |
 | Commits | everyone commits under their own account: Siham (SIHAM KHALDOUN / Siham Khaldoun), Larissa (larichiu), Kayla (kaylaarab), Magalie (Mag000297); commits Claude made are authored "Claude" or carry a Co-Authored-By line |
 | myCourses upload | checklist, report copies and the text to paste in [`10_myCourses_submission/`](../10_myCourses_submission/README.md) |
@@ -26,8 +26,6 @@ discharge? (Dataset: Diabetes 130-US Hospitals, 99,343 usable hospital stays, 11
 
 ## Still to do (before Fri 11 Dec)
 
-- [ ] **Make the slide deck public** (owner: Larissa). In the deck, Share › anyone with the link can view, so every
-  member can open it to record and present.
 - [ ] **Assign the four speaker slots** ([A] to [D] in `8_final_deliverables/presentation/presentation_script_draft.md`).
 - [ ] **Record the presentation:** at most 7:00, all four members on camera and named in the first 30 seconds, live
   interface demo on slide 9 (open the app a minute early so it is awake). Rehearse once to time it.
