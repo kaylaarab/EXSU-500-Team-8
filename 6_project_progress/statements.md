@@ -16,11 +16,11 @@ Roles per the CRediT taxonomy. Fill in or correct; leave a role empty if nobody 
 | Investigation (literature) | ✔ | ✔ (manual citation screening) | TBD | ✔ (reference list) |
 | Visualization | ✔ | ✔ (interface design) | TBD | |
 | Writing, original draft | ✔ | ✔ (edits) | TBD | ✔ (midterm draft) |
-| Writing, review and editing | TBD | ✔ | TBD | TBD |
+| Writing, review and editing | ✔ | ✔ | ✔ | ✔ |
 | Project administration | ✔ | ✔ | TBD | ✔ |
 | Supervision | n/a | n/a | n/a | n/a |
 
-Team roles required by the specification (data lead, modelling lead, interface lead, writing lead): **to be declared**; the repository does not yet say who holds which. Commit history so far shows commits from Siham and Kayla only, because Larissa and Magalie did offline work, respectively for the other 2 group members, who made the final commits to the repository. 
+Team roles required by the specification (data lead, modelling lead, interface lead, writing lead): **to be declared**; the repository does not yet say who holds which. Commit history so far shows commits from Siham and Kayla only, because Larissa and Magalie did offline work, respectively for the other two group members, who made the final commits to the repository to avoid repeats and overdocumentation
 
 ## Use of Generative AI statement (draft)
 Generative AI was used in this project as follows, and all of it was directed and reviewed by team members, who are responsible for everything submitted.
