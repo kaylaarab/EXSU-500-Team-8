@@ -140,3 +140,49 @@ Column headers for the "How this works" tables and one worklist error, added by 
 | `tcol_analysis` | Analysis | Analyse |
 | `tcol_test_n` | Test patients | Patients de test |
 | `err_missing_cols` | missing columns: {cols} | colonnes manquantes : {cols} |
+
+## Added 6 Dec 2026: table values and figures (not yet reviewed)
+
+Text inside the "How this works" tables, shown in French from `tval:*` keys in `strings.json`. Drafted by Claude,
+reusing the app's own terms (*Urgence*, *Orientation par un médecin*, *Transfert d’un hôpital*, *ensemble test*,
+*ensemble d’ajustement*). Product names (CatBoost, XGBoost, LightGBM) stay as they are. Please check in particular
+*Blanc* for the dataset's "Caucasian" and *Afro-Américain* for "AfricanAmerican".
+
+| English (dataset value) | French |
+|---|---|
+| Baseline (majority-class) | Modèle de base (classe majoritaire) |
+| Logistic Regression | Régression logistique |
+| Logistic regression | Régression logistique |
+| XGBoost (tuned on val) | XGBoost (réglé sur l’ensemble d’ajustement) |
+| CatBoost (engineered features) | CatBoost (variables construites) |
+| Ensemble (CatBoost+XGBoost+LogReg blend) | Ensemble (mélange CatBoost + XGBoost + régression logistique) |
+| MLP (deep learning) | MLP (apprentissage profond) |
+| race | origine ethnique |
+| sex | sexe |
+| age | âge |
+| Caucasian | Blanc |
+| AfricanAmerican | Afro-Américain |
+| Unknown | Inconnu |
+| Other | Autre |
+| Asian | Asiatique |
+| Hispanic | Hispanique |
+| Female | Femme |
+| Male | Homme |
+| under 50 | moins de 50 ans |
+| 50-69 | 50 à 69 ans |
+| 70-79 | 70 à 79 ans |
+| 80+ | 80 ans et plus |
+| too few to conclude (under 30 readmissions) | trop peu pour conclure (moins de 30 réadmissions) |
+| pseudo-temporal (latest 15% of patients as test) | pseudo-temporelle (les 15 % de patients les plus récents en test) |
+| random patient split, same sizes (comparison) | partage aléatoire par patient, mêmes tailles (comparaison) |
+| pseudo-external: admission source 'emergency room' held out | pseudo-externe : provenance « Urgence » mise de côté |
+| pseudo-external: admission source 'physician referral' held out | pseudo-externe : provenance « Orientation par un médecin » mise de côté |
+| pseudo-external: admission source 'transfer from another hospital' held out | pseudo-externe : provenance « Transfert d’un hôpital » mise de côté |
+
+The two figures now have French copies, `7_interface/assets/calibration_and_decision_curve_fr.png` and
+`clinical_impact_curve_fr.png`, drawn by `scripts/32_interface_figures_fr.py` from the same data. Their words:
+*Fiabilité sur 14 913 séjours de l’ensemble test*, *parfaite*, *calibré (utilisé dans l’interface)*, *score brut
+pondéré par classe*, *Risque prédit*, *Taux de réadmission observé*, *Courbe de décision (ensemble test)*, *modèle*,
+*signaler tout le monde*, *ne signaler personne*, *Seuil de risque pour agir*, *Bénéfice net*, *Courbe d’impact
+clinique (ensemble test, bandes bootstrap par patient à 95 %)*, *Nombre classé à risque élevé*, *Nombre à risque
+élevé et réadmis*, *seuil retenu*, *Seuil de risque*, *Nombre pour 1 000 congés*.

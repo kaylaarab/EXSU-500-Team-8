@@ -660,11 +660,19 @@ def asset(name):
     return f if f.exists() else None
 
 
+def figure(name):
+    """The figure in the reader's language: name_fr.png in French (drawn by scripts/32_interface_figures_fr.py)."""
+    return (LANG == "fr" and asset(name.replace(".png", "_fr.png"))) or asset(name)
+
+
 def nice(df):
-    """Table headers in the reader's language; in French, decimal commas and a narrow space for thousands."""
+    """Tables in the reader's language: headers from tcol_* keys; in French, text values from tval:* keys
+    (model names, subgroups, notes) and numbers with decimal commas and a narrow space for thousands."""
     df = df.rename(columns=lambda c: T("tcol_" + c))
     if LANG != "fr":
         return df
+    for c in df.columns.difference(df.select_dtypes("number").columns):
+        df[c] = df[c].map(lambda v: S.get(f"tval:{v}", {}).get("fr", v) if isinstance(v, str) and v else v)
     fr_num = lambda x: "" if pd.isna(x) else f"{x:,}".replace(",", "\u202f").replace(".", ",")
     return df.style.format(fr_num, subset=list(df.select_dtypes("number").columns))
 
@@ -676,14 +684,14 @@ def step_extra(i):
             g = pd.read_csv(asset("grouped_cv_summary.csv"))
             st.dataframe(nice(g[g.scheme.str.startswith("grouped")][["model", "folds", "auroc_mean", "auroc_sd", "auprc_mean"]].round(4)), hide_index=True, width="stretch")
     elif i == 3 and asset("calibration_and_decision_curve.png"):
-        st.image(str(asset("calibration_and_decision_curve.png")))
+        st.image(str(figure("calibration_and_decision_curve.png")))
     elif i == 4:
         if asset("threshold_table.csv"):
             t = pd.read_csv(asset("threshold_table.csv"))
             st.dataframe(nice(t[["threshold", "flagged_per_1000", "caught_per_1000", "missed_per_1000", "sensitivity", "ppv", "npv"]].round(3)),
                          hide_index=True, width="stretch")
         if asset("clinical_impact_curve.png"):
-            st.image(str(asset("clinical_impact_curve.png")))
+            st.image(str(figure("clinical_impact_curve.png")))
     elif i == 5 and asset("subgroup_performance.csv"):
         sg = pd.read_csv(asset("subgroup_performance.csv")).fillna({"note": ""})
         st.dataframe(nice(sg[["attribute", "group", "n", "positives", "auroc", "auroc_lo", "auroc_hi", "sens", "note"]].round(3)), hide_index=True, width="stretch")

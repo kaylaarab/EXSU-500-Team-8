@@ -24,7 +24,7 @@ Design-system (CSS block) plans first. Locate code by the quoted text, because l
 - PR #25 (8119ab3): the cached loader now reloads `strings.json` and the model files when they change, so the live app shows new text after a fork sync without a reboot.
 
 ## Open questions (no plan yet)
-- Cell values in the "How this works" tables (model names, subgroup names such as "Caucasian" and "Female", notes) and the text in the chart images (PNG files from the analysis scripts) stay English in French mode. Decimal points are fixed: French mode shows decimal commas (28301b2).
+- Done 6 Dec 2026: table values in French mode come from `tval:*` keys in `strings.json`, and both figures have French copies drawn by `scripts/32_interface_figures_fr.py`. The French wording is listed in `i18n/FR_REVIEW.md` for review.
 - The wristband "clasp" circle is decoration. It was kept because the code comment presents it as a deliberate visual concept; the owner can drop it if it is not wanted.
 
 ## Checked and found fine

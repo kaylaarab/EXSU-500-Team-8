@@ -156,3 +156,27 @@ def test_french_dropdowns_are_translated():
     spec = boxes["k_specialty"]
     labels = [spec.format_func(o) for o in spec.options]
     assert "Médecine interne" in labels and "InternalMedicine" not in labels
+
+
+def test_french_tables_and_figures_are_translated():
+    """Every text value the "How this works" tables show has a French entry, and both figures have a French copy."""
+    shown = {"model_comparison.csv": ["model"], "grouped_cv_summary.csv": ["model"],
+             "subgroup_performance.csv": ["attribute", "group", "note"], "temporal_external.csv": ["analysis"]}
+    for f, cols in shown.items():
+        df = pd.read_csv(HERE / "assets" / f)
+        for c in cols:
+            missing = {v for v in df[c].dropna() if f"tval:{v}" not in S}
+            assert not missing, f"{f}/{c} has no French for {missing}"
+    for png in ("calibration_and_decision_curve_fr.png", "clinical_impact_curve_fr.png"):
+        assert (HERE / "assets" / png).exists(), png
+
+
+def test_french_subgroup_table():
+    at = _fresh()
+    at.radio[0].set_value("fr").run()
+    for _ in range(5):
+        _click(at, S["next"]["fr"])
+    df = at.dataframe[0].value
+    df = getattr(df, "data", df)                       # a pandas Styler in French
+    assert "Femme" in set(df[S["tcol_group"]["fr"]]) and "Female" not in set(df[S["tcol_group"]["fr"]])
+
