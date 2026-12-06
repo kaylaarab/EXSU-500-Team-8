@@ -26,7 +26,7 @@ report with all tracked changes and Larissa's comments still visible is
 | 7 | EmbPred30 article checked (80/20 row split, best AUROC 0.6079) | Note. **No action.** |
 | 8 | Which ChatGPT model was used? | **Done:** "ChatGPT (OpenAI, GPT-6)" (named by Larissa on 6 Dec). The Claude models (Sonnet 5, Sonnet 5.5, Opus 5.5) were added from the commit history. |
 | 9 | Reference list rebuilt from DOI records (IEEE CSL) | Note. **No action.** Library in `references/`. |
-| 10 | Length: 8 pages is the maximum; check the PDF page count | **Checked.** `Final_report_FINAL.docx` is **8 pages** in LibreOffice ([preview PDF](Final_report_FINAL%20preview.pdf)), with a few lines to spare on page 8 (repeated text was cut to make room for the final model). Word can lay pages out slightly differently: export to PDF from Word and confirm 8 pages before submitting. |
+| 10 | Length: 8 pages is the maximum; check the PDF page count | **Checked.** `Final_report_FINAL.docx` is **8 pages** in LibreOffice ([PDF](Final_report_FINAL.pdf)), with a few lines to spare on page 8 (repeated text was cut to make room for the final model). Word can lay pages out slightly differently: export to PDF from Word and confirm 8 pages before submitting. |
 | 11 | Table I updated to the 6 Dec re-run | Note. **No action.** The final-model row was added below it. |
 | 12 | Data percentages recomputed on the 99,343-stay cohort | Note. **No action.** |
 
