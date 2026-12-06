@@ -3,7 +3,7 @@
 **EXSU 500 — Fundamentals of Artificial Intelligence in Medicine, Fall 2026**
 **Team 8 — Predictive analytics & clinical decision support**
 
-Team members (author order): Kayla Arab, Siham Khaldoun, Magalie Achim, Larissa Chiu
+Team members: Kayla Arab, Siham Khaldoun, Magalie Achim, Larissa Chiu
 
 ## Interactive demo
 
