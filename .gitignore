@@ -34,3 +34,8 @@ train.csv
 val.csv
 test.csv
 data/
+
+# MIMIC-IV: credentialed data, never commit (see 9_mimic_experimental/README.md)
+*.parquet
+9_mimic_experimental/derived/
+mimiciv*/

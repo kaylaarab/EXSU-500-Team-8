@@ -1,23 +1,33 @@
-# Extended analyses (scripts 23–30)
+# Extended analyses (scripts 23–31)
 
-**The adopted final model (AUROC 0.685, shuffled-label test passed) is in `5_results/final_model/` (script 31).**
+**The adopted final model (AUROC 0.685, shuffled-label test passed) is in `5_results/final_model/` (`scripts/31_final_model.py`).**
 
 All analyses use the same patient-level split as the main results (train 69,519 / validation 14,911 / test 14,913 stays),
 choose settings on validation only, and report test-set numbers with patient-level bootstrap 95% CIs.
 Run from the repo root, e.g. `python scripts/27_models_and_tuning.py` (data download: see the main README).
 
+**Script numbers 23, 26, 27 and 28 are each used by two scripts** (two branches were numbered in parallel on 6 Dec 2026).
+Refer to them by file name. When this README or `final_model/README.md` says "script 26", "script 27" or "script 28"
+without a file name, it means `26_feature_ablations.py`, `27_models_and_tuning.py` and `28_fairness_conformal_shift.py`.
+
 | Script | Question | Main result | Files |
 |---|---|---|---|
-| 23 | How many patients would be flagged, and how many of them readmitted? | At the 11.6% threshold: PPV 0.177, NPV 0.926. Flagging the top 20% catches 38% of readmissions (PPV 0.218). Risk bands: 5.6% / 11.5% / 21.8% observed, high vs low RR 3.9 (3.4–4.5) | `threshold_table.csv`, `capacity_thresholds.csv`, `risk_bands.csv`, `clinical_impact_curve.*` |
-| 24 | Are the SHAP explanations stable? Does payer matter? | Top 4 features stable across 30 bootstraps. Dropping payer: −0.002 AUROC (−0.005 to +0.001) | `shap_stability.*`, `no_payer_sensitivity.csv` |
-| 25 | Repeated patient-grouped cross-validation | CatBoost 0.675 ± 0.006, XGBoost 0.674, LightGBM 0.672, LR 0.663; row-level CV optimism only +0.001 | `grouped_cv_*.csv` |
-| 26 | Better features (comorbidity grouping, history, codes) | Combined new features: test AUROC 0.687 vs 0.675, +0.0125 (+0.0065 to +0.0185); AUPRC 0.238 vs 0.223 | `feature_ablations_val.csv`, `feature_combination_test.csv` |
-| 27 | Other models and hyperparameter tuning | No significant AUROC gain (see below) | `models_and_tuning.csv`, `optuna_trials_*.csv` |
-| 28 | Sex gap fix, subgroup calibration, conformal, temporal / external checks | Sex sensitivity gap 0.103 → 0.035 with sex-aware thresholds (ethics caveat). Pseudo-temporal AUROC 0.644 vs 0.689 random | `sex_gap_mitigation.csv`, `subgroup_calibration.csv`, `conformal.csv`, `temporal_external.csv` |
-| 29 | Lookup tables for the redesigned interface | Hidden-attribute mix (73 combinations, 98% of stays), capacity table | `7_interface/model/v2_assets.json` |
-| 30 | What would push AUROC to ~0.80? What does hiding sex / race / payer cost? | One leaked feature (patient's encounter count across the whole dataset, future stays included) gives 0.79–0.80; with the easier target, 0.91. Hiding sex / race / payer costs −0.003 AUROC (−0.005 to −0.001) | `what_reaches_0_8.csv`, `hidden_vs_visible_attributes.csv` |
+| `26_clinical_utility.py` | How many patients would be flagged, and how many of them readmitted? | At the 11.6% threshold: PPV 0.177, NPV 0.926. Flagging the top 20% (cut-off chosen on validation) catches 38% of readmissions (PPV 0.218). Risk bands: 5.6% / 11.5% / 21.8% observed, high vs low RR 3.9 (3.4–4.5) | `threshold_table.csv`, `capacity_thresholds.csv`, `risk_bands.csv`, `clinical_impact_curve.*` |
+| `24_shap_stability_and_no_payer.py` | Are the SHAP explanations stable? Does payer matter? | Top 4 features stable across 30 bootstraps. Dropping payer: −0.002 AUROC (−0.005 to +0.001); dropping it and `medical_specialty`: −0.006 | `shap_stability.*`, `no_payer_sensitivity.csv` |
+| `25_repeated_grouped_cv.py` | Repeated patient-grouped cross-validation (15 folds on train + validation; test not touched) | CatBoost 0.675 ± 0.006, XGBoost 0.674, LightGBM 0.672, LR 0.663; row-level CV optimism only +0.001 | `grouped_cv_folds.csv`, `grouped_cv_summary.csv` |
+| `26_feature_ablations.py` | Better features (comorbidity grouping, history, codes) | Combined new features: test AUROC 0.687 vs 0.675, +0.0125 (+0.0065 to +0.0185); AUPRC 0.238 vs 0.223 | `feature_ablations_val.csv`, `feature_combination_test.csv` |
+| `27_models_and_tuning.py` | Other models and hyperparameter tuning | No significant AUROC gain (see below) | `models_and_tuning.csv`, `optuna_trials_*.csv` |
+| `28_fairness_conformal_shift.py` | Sex gap fix, subgroup calibration, conformal, temporal / external checks | Sex sensitivity gap 0.103 → 0.035 with sex-aware thresholds (ethics caveat). Pseudo-temporal AUROC 0.644 vs 0.689 random | `sex_gap_mitigation.csv`, `subgroup_calibration.csv`, `conformal.csv`, `temporal_external.csv` |
+| `28_interface_assets.py` | Lookup tables for the interface (`7_interface/app.py`) | Hidden-attribute mix (73 combinations, 98% of stays), capacity table | `7_interface/model/interface_assets.json` |
+| `30_what_reaches_0_8.py` | What would push AUROC to ~0.80? What does hiding sex / race / payer cost? | One leaked feature (patient's encounter count across the whole dataset, future stays included) gives 0.79–0.80; with the easier target, 0.91. Hiding sex / race / payer costs −0.003 AUROC (−0.005 to −0.001) | `what_reaches_0_8.csv`, `hidden_vs_visible_attributes.csv` |
+| `31_final_model.py` | The adopted final model and the shuffled-label negative control | See `../final_model/README.md` | `../final_model/` |
 
-## Model and hyperparameter tuning (script 27)
+`23_validation_feature_check.py` and `27_figure2_leakage.py` write to `../ablations/` (validation feature check and Fig. 2).
+
+`25_repeated_grouped_cv.py` used XGBoost's first learning rate (0.03), not the 0.05 chosen on validation; at this size the
+difference is negligible (see `../main_models/README.md`).
+
+## Model and hyperparameter tuning (`27_models_and_tuning.py`)
 
 Workstream: model tuning, completed and checked 6 Dec 2026 (GitHub: larichiu), with AI assistance (Claude Code),
 to be declared in the report's AI-use statement. Each model was tuned on the validation set only and compared with the
@@ -40,7 +50,7 @@ the Discussion point that the information in the data, not the algorithm, limits
 Optional sentence for the Discussion: *"Bayesian hyperparameter search (Optuna), focal loss, undersampling-bagging and
 stacking did not improve test AUROC (all differences ≤ 0.002, 95% CIs including 0; LightGBM was worse by 0.015)."*
 
-## How a 0.80 AUROC arises on this dataset (script 30)
+## How a 0.80 AUROC arises on this dataset (`30_what_reaches_0_8.py`)
 
 Same patient-level split and CatBoost settings; only one thing changed per row.
 

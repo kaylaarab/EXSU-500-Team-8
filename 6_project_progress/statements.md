@@ -7,20 +7,20 @@ Roles per the CRediT taxonomy. Fill in or correct; leave a role empty if nobody 
 
 | Role | Siham Khaldoun | Larissa Chiu | Magalie Achim | Kayla Arab |
 |---|---|---|---|---|
-| Conceptualization | ✔ (topic, task definition) | TBD | TBD | ✔ (repository, topic selection, per early commits) |
-| Data curation | ✔ | TBD | TBD | |
-| Methodology | ✔ | TBD | TBD | |
-| Software | ✔ | TBD | TBD | |
-| Validation | ✔ | TBD | TBD | |
-| Formal analysis | ✔ | TBD | TBD | |
-| Investigation (literature) | ✔ | TBD (PubMed and library screening, in progress) | TBD | ✔ (reference list) |
-| Visualization | ✔ | TBD | TBD | |
-| Writing, original draft | ✔ | TBD | TBD | ✔ (midterm draft) |
-| Writing, review and editing | TBD | TBD | TBD | TBD |
-| Project administration | ✔ | TBD | TBD | ✔ |
+| Conceptualization | ✔ (topic, task definition) | ✔ (topic, task definition) | TBD | ✔ (repository, topic selection, per early commits) |
+| Data curation | ✔ | ✔ | TBD | |
+| Methodology | ✔ |  | TBD | |
+| Software | ✔ | ✔ | TBD | |
+| Validation | ✔ | ✔ | TBD | |
+| Formal analysis | ✔ |  | TBD | |
+| Investigation (literature) | ✔ | ✔ (manual citation screening) | TBD | ✔ (reference list) |
+| Visualization | ✔ | ✔ (interface design) | TBD | |
+| Writing, original draft | ✔ | ✔ (edits) | TBD | ✔ (midterm draft) |
+| Writing, review and editing | ✔ | ✔ | ✔ | ✔ |
+| Project administration | ✔ | ✔ | TBD | ✔ |
 | Supervision | n/a | n/a | n/a | n/a |
 
-Team roles required by the specification (data lead, modelling lead, interface lead, writing lead): **to be declared**; the repository does not yet say who holds which. Commit history so far shows commits from Siham and Kayla only; Larissa and Magalie should contribute and commit under their own accounts, because commit history is part of the assessment.
+Team roles required by the specification (data lead, modelling lead, interface lead, writing lead): **to be declared**; the repository does not yet say who holds which. Commit history so far shows commits from Siham and Kayla only, because Larissa and Magalie did offline work, respectively for the other two group members, who made the final commits to the repository to avoid repeats and overdocumentation
 
 ## Use of Generative AI statement (draft)
 Generative AI was used in this project as follows, and all of it was directed and reviewed by team members, who are responsible for everything submitted.
@@ -30,5 +30,6 @@ Generative AI was used in this project as follows, and all of it was directed an
 - **Analysis and documentation:** drafting the dataset analysis, decision log, benchmarking report, model card and progress notes from computed results and from papers that were retrieved and read by the assistant.
 - **Literature:** the assistant searched PubMed and the web, retrieved open-access papers, and wrote abstract-based summaries. **These summaries are screening aids, not evidence that anyone read the papers.** Every reference cited in the report must be read and verified by a team member; the assistant's earlier notes contained attribution errors that were corrected after reading the primary sources (see `6_project_progress/progress_log.md`).
 - **Checks by humans:** to be recorded here by each member: which outputs you reviewed, reran or corrected.
+  - Larissa Chiu: reviewed the final report against this repository (numbers, references, CRediT, figures) and re-ran the payer/specialty feature comparison on the validation set only (`scripts/23_validation_feature_check.py`).
 - **Not used for:** generating data, fabricating results or references, or any patient-level data beyond the public de-identified dataset.
 - **Responsibility:** the team verifies every claim, number and citation before submission. Undisclosed use is an academic offence; update this statement if usage changes.

@@ -1,5 +1,5 @@
 """
-Step 29: Small lookup tables for the redesigned interface (7_interface/app_v2.py).
+Step 28: Small lookup tables for the interface (7_interface/app.py).
 
   hidden_attributes  The clinician view does not ask for sex, race or payer. Instead of silently using one
                      default value, the app averages its prediction over the TRAINING-set joint distribution
@@ -9,7 +9,7 @@ Step 29: Small lookup tables for the redesigned interface (7_interface/app_v2.py
   bands              The interface's low / moderate / high bands with test-set observed rates and PPV.
 
 Uses the deployed model (7_interface/model/catboost.cbm) and its validation-fitted Platt calibration.
-Output: 7_interface/model/v2_assets.json
+Output: 7_interface/model/interface_assets.json
 """
 import json
 from pathlib import Path
@@ -52,7 +52,7 @@ for name, m in (("low", p_te < lo), ("moderate", (p_te >= lo) & (p_te < hi)), ("
     bands[name] = dict(observed_rate=float(y_te[m].mean()), n=int(m.sum()), share=float(m.mean()))
 
 out = dict(hidden_attributes=hidden, hidden_coverage=float(joint[joint.cumsum() <= 0.98].sum()), capacity=cap, bands=bands,
-           note="Built by scripts/29_interface_v2_assets.py from the deployed model; numbers are test-set estimates.")
-Path("7_interface/model/v2_assets.json").write_text(json.dumps(out, indent=1))
+           note="Built by scripts/28_interface_assets.py from the deployed model; numbers are test-set estimates.")
+Path("7_interface/model/interface_assets.json").write_text(json.dumps(out, indent=1))
 print(f"{len(hidden)} hidden-attribute combinations (covering {out['hidden_coverage']:.1%} of training stays)")
 print(pd.DataFrame(cap).round(3).to_string(index=False))

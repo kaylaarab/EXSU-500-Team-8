@@ -12,7 +12,8 @@ Part A. Routes to a higher number, each on our patient-level split with the CatB
   A legitimate route (past-only history features, script 26) is shown for comparison.
 
 Part B. The deployed interface model on the test set: sex / race / payer entered exactly ("visible") versus averaged
-  over the training mix ("hidden", what app_v2 does) versus fixed to one default value (what app.py does).
+  over the training mix ("hidden", what the interface app.py v3 does) versus fixed to one default value (what the earlier
+  archive/v2/app.py did).
 
 Outputs: 5_results/extended/what_reaches_0_8.csv, 5_results/extended/hidden_vs_visible_attributes.csv
 """
@@ -69,7 +70,7 @@ pd.DataFrame(rows).round(4).to_csv(OUT / "what_reaches_0_8.csv", index=False)
 
 # ---------------- Part B
 cfg = json.loads(Path("7_interface/model/config.json").read_text())
-v2 = json.loads(Path("7_interface/model/v2_assets.json").read_text())
+v2 = json.loads(Path("7_interface/model/interface_assets.json").read_text())
 model = CatBoostClassifier(); model.load_model("7_interface/model/catboost.cbm")
 tst = pd.read_csv("data/test.csv", keep_default_na=False)
 y = tst[E.TARGET].to_numpy()
@@ -91,8 +92,8 @@ for c in ("gender", "race", "payer_code"):
 p_def = score(X)
 idx = list(E.patient_boot_idx(tst["patient_nbr"], n_boot=500))
 out = []
-for name, p in (("visible: sex, race, payer entered", p_vis), ("hidden: averaged over training mix (app_v2)", p_hid),
-                ("hidden: fixed default values (app.py)", p_def)):
+for name, p in (("visible: sex, race, payer entered", p_vis), ("hidden: averaged over training mix (app.py v3)", p_hid),
+                ("hidden: fixed default values (archive/v2/app.py)", p_def)):
     d = [roc_auc_score(y[i], p[i]) - roc_auc_score(y[i], p_vis[i]) for i in idx]
     out.append(dict(version=name, auroc=roc_auc_score(y, p), diff_vs_visible=roc_auc_score(y, p) - roc_auc_score(y, p_vis),
                     diff_lo=np.percentile(d, 2.5), diff_hi=np.percentile(d, 97.5)))

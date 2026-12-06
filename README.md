@@ -5,6 +5,17 @@
 
 Team members: Siham Khaldoun, Larissa Chiu, Magalie Achim, Kayla Arab
 
+## Interactive demo
+
+**[Open the interface (English / French) →](7_interface/)**: discharge readmission check, patient view,
+worklist and a walk-through of how the model was built. Screenshots in
+[`7_interface/examples/`](7_interface/examples/README.md); how to run it in
+[`7_interface/README.md`](7_interface/README.md).
+
+**Live app:** *not online yet; the public link will be added here once it is deployed on Streamlit Community Cloud.*
+
+Course prototype for research and education. Not a medical device. Not for clinical use.
+
 ## Problem statement
 
 Diabetic patients are at elevated risk of early hospital readmission, which is
@@ -80,9 +91,8 @@ This produces `data/diabetic_data.csv` (~19 MB) and `data/IDS_mapping.csv`.
 - **Tune on validation, report on test.** The test set is scored once per model.
 - **Metrics:** AUROC and AUPRC (primary, given class imbalance); sensitivity and
   specificity at a stated threshold of 0.5. Accuracy is always reported **together with** sensitivity and specificity, never alone: the always-"no" baseline scores 88.9% accuracy with 0% sensitivity.
-- **Uncertainty:** 95% bootstrap confidence intervals on the test set. The main
-  table uses encounter-level resampling; `scripts/07_sensitivity.py` adds
-  patient-level (cluster) bootstrap intervals, which are slightly wider.
+- **Uncertainty:** 95% confidence intervals from resampling patients (1,000
+  resamples) on the test set (`scripts/21_patient_level_cis.py`).
 - **Interpretability:** SHAP feature importance (`5_results/main_models/shap_summary.png`).
   Top drivers: prior-year inpatient visits, then discharge destination.
 - **Imbalance handling:** class weights. SMOTE-NC was tested as an ablation and was
@@ -97,31 +107,28 @@ This produces `data/diabetic_data.csv` (~19 MB) and `data/IDS_mapping.csv`.
 3. **Classical ML**: XGBoost, tuned on validation (depth, trees, learning rate).
 4. **Classical ML**: CatBoost with native categorical handling and engineered features.
 5. **Deep learning**: MLP on one-hot features.
-6. **Ensemble**: validation-tuned blend of XGBoost and CatBoost.
+6. **Ensemble**: blend of logistic regression, XGBoost and CatBoost, weights chosen on validation (0, 0.5, 0.5).
 
-All metrics below are at a fixed 0.5 probability threshold, from the patient-level-CI run
+All metrics below are at a fixed 0.5 probability threshold, from the patient-level run
 ([`5_results/main_models/model_comparison_patient_ci.csv`](5_results/main_models/model_comparison_patient_ci.csv)),
-matching the manuscript's Table I. (An earlier, slightly different XGBoost refit in
-[`5_results/main_models/model_comparison.csv`](5_results/main_models/model_comparison.csv) gave
-AUROC 0.672 / accuracy 0.682 / sensitivity 0.539 / specificity 0.700 — within normal run-to-run
-variance for an independently retrained model, not a threshold difference, but superseded by the
-numbers below for consistency with the manuscript.)
+re-run on 6 Dec 2026 with the settings chosen on validation; the CatBoost row is the deployed model.
+What changed and why: [`5_results/main_models/README.md`](5_results/main_models/README.md).
 
 | Model | AUROC | AUPRC | Accuracy | Sensitivity | Specificity |
 |---|---|---|---|---|---|
 | Baseline (majority-class) | 0.500 | 0.111 | 0.889 | 0.000 | 1.000 |
-| Logistic Regression | 0.668 | 0.214 | 0.670 | 0.547 | 0.685 |
-| XGBoost | 0.673 | 0.224 | 0.673 | 0.561 | 0.687 |
-| MLP | 0.668 | 0.222 | 0.616 | 0.617 | 0.616 |
-| CatBoost | 0.676 | 0.227 | 0.672 | 0.555 | 0.686 |
-| Ensemble | 0.676 | 0.228 | 0.674 | 0.560 | 0.688 |
+| Logistic Regression | 0.667 | 0.213 | 0.669 | 0.546 | 0.684 |
+| XGBoost | 0.673 | 0.227 | 0.680 | 0.551 | 0.696 |
+| MLP | 0.674 | 0.223 | 0.587 | 0.668 | 0.577 |
+| CatBoost | 0.677 | 0.228 | 0.671 | 0.555 | 0.685 |
+| Ensemble | 0.678 | 0.231 | 0.679 | 0.553 | 0.695 |
 
-95% CI on the best models is roughly +/-0.015; the models are statistically close.
+95% CI on the best models is roughly +/-0.016. CatBoost, XGBoost, the ensemble and the MLP are statistically tied; logistic regression is about 0.009 lower.
 `medical_specialty` and `payer_code` are kept (they add about +0.008 AUROC, paired 95% CI
 +0.005 to +0.011). Restricting to each patient's first
 encounter gives about 0.652, and patient-history features add about +0.007 (paired 95% CI +0.003 to +0.011).
 
-**Further experiments (all in [`5_results/model_variations_log.md`](5_results/model_variations_log.md), 80 variations; none beats CatBoost reliably):**
+**Further experiments (all in [`5_results/model_variations_log.md`](5_results/model_variations_log.md), 84 variations; none beats CatBoost reliably):**
 tuned MLP 0.674, entity embeddings 0.668, RealMLP 0.669, TabM 0.674, FT-Transformer 0.675 (AUROC); different target definitions and combined targets;
 LACE clinical score alone 0.575 and as an added feature (no gain); SMOTE worse than class weights; adding history features +0.007.
 A learning curve shows boosted trees still gain about +0.005 AUROC per doubling of data (0.640 at 5% to 0.677 at 100%), so the ceiling is soft, not a wall.
@@ -141,11 +148,15 @@ requirements.txt          pinned packages
 4_benchmarking/           what other work on this dataset reports, and how we compare
                           (benchmarking_report.md, EmbPred30 review, sources table, downloaded papers)
 5_results/                all tables and figures; start with model_variations_log.md (every model variation we ran)
-7_interface/              demo web app (Streamlit): risk calculator + results, examples, run steps (local or GitHub Codespaces); private, not deployed, not for clinical use
-8_final_deliverables/     manuscript outline and 7-minute presentation script (drafts)
+7_interface/              demo web app (Streamlit, English/French): risk check, patient view, worklist, how it works; run steps and public-deployment steps; not for clinical use
+8_final_deliverables/     final report (with review) and 7-minute presentation script
+9_mimic_experimental/     optional MIMIC-IV external validation (protocol, scripts, aggregate results; no data)
 6_project_progress/       PROJECT_STATUS.md (current status + to-dos), progress_log.md, statements.md, CONTRIBUTING.md
 .devcontainer/           one-click GitHub Codespaces setup for the interface
 scripts/                  all code, numbered in run order
+
+archive/ subfolders       superseded drafts and old versions, kept unchanged (2_midterm_report/archive,
+                          5_results/archive, 7_interface/archive, 8_final_deliverables/archive)
 data/                     raw CSV + generated splits (git-ignored; never committed)
 ```
 
@@ -154,9 +165,9 @@ patient-level split) · `02_train_evaluate` (baseline, LogReg, XGBoost) · `03_i
 (SHAP) · `04_deep_learning` (MLP) · `05_catboost` · `06_ensemble` · `07_sensitivity`
 (specialty/payer, first-encounter, patient-level CIs) · `08_trajectory_features` (patient history) ·
 `09_smote_ablation` · `10_hospice_death_ablation` · `11_smote_leakage_demo` ·
-`12_embeddings_tuning` · `13_target_definitions` · `14_combined_targets` · `15_lace_and_comorbidity` · `16_tabular_dl` (RealMLP, TabM, FT-Transformer) · `17_build_demo_model` (final model for the interface) · `18_calibration_subgroups` · `19_learning_curve` · `20_sex_gap` · `21_patient_level_cis` (patient-level confidence intervals for every headline model, `5_results/main_models/README.md`).
+`12_embeddings_tuning` · `13_target_definitions` · `14_combined_targets` · `15_lace_and_comorbidity` · `16_tabular_dl` (RealMLP, TabM, FT-Transformer) · `17_build_demo_model` (final model for the interface) · `18_calibration_subgroups` · `19_learning_curve` · `20_sex_gap` · `21_patient_level_cis` (patient-level confidence intervals for every headline model, `5_results/main_models/README.md`) · `22_stacking_and_wider_search` · `23_validation_feature_check` (payer/specialty choice re-checked on validation only) · `24_shap_stability_and_no_payer` · `25_repeated_grouped_cv` (5 folds x 3 seeds, grouped by patient) · `27_figure2_leakage` (redraws the report's Fig. 2 from script 11's results) · `26_clinical_utility` (threshold table, risk bands, clinical impact curve, `5_results/extended/`).
 
-Run order: `00` (optional) then `01` to `06`; `07` to `20` are analyses and the interface model (full list in `3_dataset/dataset_analysis_report.md` section 10). Run all
+Run order: `00` (optional) then `01` to `06`; `07` to `27` are analyses and the interface model (full list in `3_dataset/dataset_analysis_report.md` section 10). Run all
 from the repo root after downloading the data per above and installing the pinned
 `requirements.txt`.
 

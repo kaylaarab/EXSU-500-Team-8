@@ -1,0 +1,86 @@
+# French review of the interface (manual review of translation)
+
+**What was reviewed:** `7_interface/i18n/strings.json` (136 strings) and the French option labels coded in the
+app (then `app_v2.py` on branch `claude/vibrant-ramanujan-suegds`, now `7_interface/app.py`).
+
+**Status (6 Dec 2026): all sections applied.** Sections 1–3 in `strings.json`; the banner's second sentence was
+also given a subject (*Il a été entraîné… et n’a été validé…*). Section 4 in `app.py`: the option labels, plus
+French versions of the worklist "Problem" messages the app writes itself. The page title stays bilingual. Error
+text that comes from Python itself (for example a column missing from an uploaded CSV) is still in English.
+
+**Who reviewed it:** Claude, reading the English and French side by side, aiming at Québec French and OQLF usage.
+This is not a check by a francophone clinician. The file's own `_note` asks for one before any public use, and
+it is still needed.
+
+**Overall:** the French is good. It is complete and accurate, it uses Québec health-care terms (*congé*,
+*urgence*, *bilan comparatif des médicaments*, *téléverser*), and it keeps a plain tone for patients.
+No string is missing. Every `{placeholder}` and every `**bold**` marker matches the English. The apostrophes
+are curly throughout. Below: 3 meaning errors, 1 typography issue that affects about 20 strings, and some
+optional wording fixes.
+
+---
+
+## 1. Fix these: the meaning is wrong or missing
+
+| Key | Current French | Suggested French | Why |
+|---|---|---|---|
+| `act_high_2` | Appel rapide pour revoir les glycémies… | **Appel téléphonique peu après le congé** pour revoir les glycémies et les changements de médicaments | *Early* means soon after discharge. *Rapide* means a short or quick call. |
+| `how_7_t` | Comment 0,68 devient 0,97 : une mise en garde | Comment 0,68 devient 0,97 : une mise en garde **sur les résultats publiés** | The French drops "about published results", which is the point of the step. |
+| `limits_line` | Au seuil actuel, il manque environ 4 réadmissions sur 10 | Au seuil actuel, **il ne repère pas** environ 4 réadmissions sur 10 | *Il manque* reads as "4 in 10 readmissions are missing". |
+
+## 2. Typography: non-breaking spaces (about 20 strings)
+
+French puts a space before `:` and `%` and between groups of thousands. In `strings.json` that space is
+an ordinary space, so a line can break and leave `:` or `%` alone at the start of the next line. This shows up
+on the iPhone layout. The app's `colon()` helper already uses a non-breaking space; the JSON should do the same.
+
+- **Before `:`:** `check_intro`, `example_low`, `example_high`, `band_observed`, `next_steps_note`, `act_low_2`,
+  `act_mod_4`, `print_hint`, `worklist_intro`, `capacity_result`, `how_1_b`, `how_2_t`, `how_2_b`, `how_5_b`,
+  `how_7_t`, `how_8_b`, `band_scale`
+- **Before `%`:** `capacity`, `how_4_t`, `how_6_b` (and the `>7 %` / `>8 %` labels in `app_v2.py`)
+- **Thousands:** `how_1_b` (101 766, 99 343, 69 990), `how_5_b` (1 000)
+
+Fix: replace these spaces with ` `. This can be scripted. In Québec usage (OQLF) there is no space
+before `?`, `!` or `;`, and the file already follows that, so leave those alone.
+
+## 3. Recommended: clearer or more standard wording
+
+| Key | Current French | Suggested French | Why |
+|---|---|---|---|
+| `act_high_4` | Impliquer l’aidant | Faire participer **la personne proche aidante** | *Proche aidant* is the Québec term. *Impliquer* here is a calque of "involve". |
+| `f_on_dm` | Prend un médicament contre le diabète? | **Le patient prend-il un antidiabétique?** | The question has no subject. The app already uses *antidiabétique* elsewhere (`FEAT`). |
+| `f_nmed`, `f_nlab`, `f_nproc` | Médicaments différents administrés / Analyses… / Autres interventions | **Nombre de** médicaments différents administrés / **Nombre d’**analyses de laboratoire / **Nombre d’**autres interventions | These are number fields. Without *Nombre de*, the label reads like a list. |
+| `hidden_note`, `how_6_b` | l’origine | **l’origine ethnique** | *L’origine* alone could mean place of origin. |
+| `col_id` | ID patient | **Identifiant du patient** | *ID* is English. |
+| `step` / `of` | Étape 2 de 8 | Étape 2 **sur** 8 | *Sur* is the usual French. Change `of` → `sur`. |
+| `how_2_t` | Une évaluation juste | Une évaluation **rigoureuse** | *Juste* can mean "accurate" as well as "fair". |
+| `how_3_b` | aucune variable ne divulgue la réponse | aucune variable ne **laisse fuir** la réponse (**fuite de données**) | *Fuite de données* is the standard term for leakage. |
+| `how_4_b` | Brier 0,094 | **score de Brier** 0,094 | Name the measure. |
+| `how_6_b` | dans la vue clinicien | dans la vue **destinée aux cliniciens** | Smoother. |
+| `capacity` | les … % de congés les plus à risque | les … % **des** congés les plus à risque | Grammar. |
+| `worklist_bad_rows` | {n} ligne(s) n’ont pas pu être évaluées; le problème est indiqué. | **Lignes non évaluées : {n}.** Le problème est indiqué pour chacune. | Avoids the *ligne(s) n’ont* agreement problem when n = 1. |
+| `banner` | Prototype de cours… non validé sur une population actuelle | **Prototype réalisé dans le cadre d’un cours**… **n’a été validé sur aucune population de patients actuelle** | *Prototype de cours* sounds odd. The English says "not validated on **any** current patient population". |
+| `tab_how` | Comment ça fonctionne | **Fonctionnement de l’outil** | *Ça* is informal next to the other tab names. |
+| `pt_reason_number_inpatient`, `pt_reason_number_emergency` | Vous avez été hospitalisé(e)… / Vous êtes allé(e) à l’urgence… | **Vous avez eu plusieurs hospitalisations**… / **Vous avez consulté à l’urgence**… | Gender-neutral without the *(e)*, which is easier to read aloud with a patient. |
+| `f_d1` | Raison principale du séjour | **Motif principal d’hospitalisation** | Standard clinical wording. Optional. |
+
+## 4. Option labels coded in `app_v2.py` (not in the JSON)
+
+| Code | Current French | Suggested French | Why |
+|---|---|---|---|
+| `ADM_SRC` 1, 2, 3 | Référence d’un médecin / d’une clinique / d’un HMO | **Orientation par** un médecin / une clinique / un HMO | OQLF lists *référence* in this sense as an anglicism. |
+| `ADM_TYPE` 3 | Non urgent (électif) | **Non urgente (programmée)** | *Électif* is an anglicism. |
+| `ADM_TYPE` 1 vs 2 | Urgence / Urgent | **Urgence immédiate** / Urgent | Side by side in the drop-down, *Urgence* and *Urgent* look like the same choice. |
+| `DISCH` 8 | Domicile avec perfusion à domicile | **Domicile, avec service de perfusion intraveineuse** | Repeats *domicile*. |
+| `DISCH`, `ADM_TYPE`, `ADM_SRC`, `DIAG` | Non inscrit | **Non documenté** | More natural for "not recorded". |
+
+Also in the code: the worklist "Problem" column shows English error text (`app_v2.py` lines 510–527, e.g.
+`died / hospice: not scored`) in both languages, and the page title is always the bilingual
+`Readmission check / Vérification de réadmission`. The figures in "How this works" are PNG images, so check
+whether their axis labels are in English only.
+
+## 5. Checked and fine
+
+`app_title`, `subtitle`, all `band_*`, `risk_label`, `patient_*`, `help_1`–`help_5`, `act_low_*`, `act_mod_*`,
+`excluded_dispo`, `next_steps_note` (keeping the ADA title in English is right), `how_1_b`, `how_8_b`, `masthead`,
+*ASC* for AUROC, decimal commas (`0,68`, `11,4 %`), *téléverser*, *coordonnateur*.

@@ -539,5 +539,5 @@
    "share": 0.19385770803996513
   }
  },
- "note": "Built by scripts/29_interface_v2_assets.py from the deployed model; numbers are test-set estimates."
+ "note": "Built by scripts/28_interface_assets.py from the deployed model; numbers are test-set estimates."
 }

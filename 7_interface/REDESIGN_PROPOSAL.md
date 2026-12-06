@@ -1,4 +1,7 @@
-# Interface redesign proposal (draft for team decision, 6 Dec 2026)
+# Interface redesign proposal (6 Dec 2026)
+
+> **Status:** built and adopted. The redesign is now the live app, `app.py` (v3); the app this proposal calls
+> "the current app" is archived in `archive/v2/`. Decisions are recorded in section 5.
 
 The current app (`app.py`) stays in place until a replacement passes the same tests (`test_app.py`).
 Nothing here changes the model.
@@ -166,7 +169,7 @@ A step-by-step walk-through with Next/Back buttons:
 | 2 | Suggested actions | Agreed, provided they follow current guidance. Wording now follows the ADA Standards of Care in Diabetes 2026, section 16 (follow-up within 1 month, or 1–2 weeks if diabetes medications changed) and the AHRQ minimum discharge plan; still shown as a draft for the clinical lead |
 | 3 | Worklist | Included, with the demo CSV upload ready for the demo |
 | 4 | Public deployment | Yes (Streamlit Community Cloud); see `README.md`, "Deploying" |
-| 5 | French review | French text to be checked with DeepL's correction tool, then by a francophone clinician |
+| 5 | French review | French text reviewed and corrected by hand (6 Dec 2026, `i18n/FR_REVIEW.md`; DeepL was not used); still to be approved by a francophone clinician |
 | 6 | Sex, race, payer | Hidden in the clinician view (see `5_results/extended/hidden_vs_visible_attributes.csv`) |
 
 ## 6. Original list of decisions needed (kept for the record)

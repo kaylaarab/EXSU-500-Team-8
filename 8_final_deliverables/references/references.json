@@ -1,0 +1,2054 @@
+[
+ {
+  "issue": "Supplement_1",
+  "DOI": "10.2337/dc26-s016",
+  "type": "journal-article",
+  "page": "S339-S355",
+  "title": "16. Diabetes Care in the Hospital: Standards of Care in Diabetes—2026",
+  "volume": "49",
+  "author": [
+   {
+    "literal": "American Diabetes Association Professional Practice Committee"
+   }
+  ],
+  "container-title": "Diabetes Care",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "id": "ref01",
+  "note": "Report reference [1]"
+ },
+ {
+  "issue": "6",
+  "DOI": "10.3390/jcm11061471",
+  "type": "journal-article",
+  "page": "1471",
+  "title": "The Diabetes Transition of Hospital Care (DiaTOHC) Pilot Study: A Randomized Controlled Trial of an Intervention Designed to Reduce Readmission Risk of Adults with Diabetes",
+  "volume": "11",
+  "author": [
+   {
+    "given": "Daniel J.",
+    "family": "Rubin",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Preethi",
+    "family": "Gogineni",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Andrew",
+    "family": "Deak",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Cherie",
+    "family": "Vaz",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Samantha",
+    "family": "Watts",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Dominic",
+    "family": "Recco",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Felicia",
+    "family": "Dillard",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jingwei",
+    "family": "Wu",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Abhijana",
+    "family": "Karunakaran",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Neil",
+    "family": "Kondamuri",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Huaqing",
+    "family": "Zhao",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mary D.",
+    "family": "Naylor",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Sherita H.",
+    "family": "Golden",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Shaneisha",
+    "family": "Allen",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": "Journal of Clinical Medicine",
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "container-title-short": "JCM",
+  "id": "ref02",
+  "number": "1471",
+  "note": "Report reference [2]"
+ },
+ {
+  "DOI": "10.7759/cureus.82437",
+  "type": "journal-article",
+  "title": "Predicting 30-Day Hospital Readmission in Patients With Diabetes Using Machine Learning on Electronic Health Record Data",
+  "author": [
+   {
+    "given": "Oluwabukola G",
+    "family": "Emi-Johnson",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Kwame J",
+    "family": "Nkrumah",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": "Cureus",
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "id": "ref03",
+  "volume": "17",
+  "issue": "4",
+  "page": "e82437",
+  "number": "e82437",
+  "note": "Report reference [3]"
+ },
+ {
+  "issue": "1",
+  "DOI": "10.1155/jdr/3148242",
+  "type": "journal-article",
+  "title": "Derivation and Validation of Prediction Models for Prolonged Length of Stay and 30‐Day Readmission in Elderly Patients With Type 2 Diabetes Mellitus: A Multicenter Study",
+  "volume": "2025",
+  "author": [
+   {
+    "given": "Juntao",
+    "family": "Tan",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yuxin",
+    "family": "He",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Zhengyu",
+    "family": "Zhang",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jiaxiu",
+    "family": "Liu",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jinglong",
+    "family": "Du",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Wenlong",
+    "family": "Zhao",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yanbing",
+    "family": "Liu",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": "Journal of Diabetes Research",
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "container-title-short": "Journal of Diabetes Research",
+  "article-number": "3148242",
+  "id": "ref04",
+  "page": "3148242",
+  "number": "3148242",
+  "note": "Report reference [4]"
+ },
+ {
+  "type": "article",
+  "author": [
+   {
+    "literal": "Sarthak"
+   },
+   {
+    "family": "Shukla",
+    "given": "Shikhar"
+   },
+   {
+    "family": "Tripathi",
+    "given": "Surya Prakash"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "DOI": "10.48550/ARXIV.2002.11215",
+  "publisher": "arXiv",
+  "title": "EmbPred30: Assessing 30-days Readmission for Diabetic Patients using Categorical Embeddings",
+  "id": "ref05",
+  "number": "arXiv:2002.11215",
+  "note": "Report reference [5]"
+ },
+ {
+  "DOI": "10.1136/bmj-2023-078378",
+  "type": "journal-article",
+  "page": "e078378",
+  "title": "TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods",
+  "volume": "385",
+  "author": [
+   {
+    "given": "Gary S",
+    "family": "Collins",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Karel G M",
+    "family": "Moons",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Paula",
+    "family": "Dhiman",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Richard D",
+    "family": "Riley",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Andrew L",
+    "family": "Beam",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ben",
+    "family": "Van Calster",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Marzyeh",
+    "family": "Ghassemi",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xiaoxuan",
+    "family": "Liu",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Johannes B",
+    "family": "Reitsma",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Maarten",
+    "family": "van Smeden",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Anne-Laure",
+    "family": "Boulesteix",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jennifer Catherine",
+    "family": "Camaradou",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Leo Anthony",
+    "family": "Celi",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Spiros",
+    "family": "Denaxas",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Alastair K",
+    "family": "Denniston",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ben",
+    "family": "Glocker",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Robert M",
+    "family": "Golub",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Hugh",
+    "family": "Harvey",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Georg",
+    "family": "Heinze",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Michael M",
+    "family": "Hoffman",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "André Pascal",
+    "family": "Kengne",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Emily",
+    "family": "Lam",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Naomi",
+    "family": "Lee",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Elizabeth W",
+    "family": "Loder",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Lena",
+    "family": "Maier-Hein",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Bilal A",
+    "family": "Mateen",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Melissa D",
+    "family": "McCradden",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Lauren",
+    "family": "Oakden-Rayner",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Johan",
+    "family": "Ordish",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Richard",
+    "family": "Parnell",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Sherri",
+    "family": "Rose",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Karandeep",
+    "family": "Singh",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Laure",
+    "family": "Wynants",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Patricia",
+    "family": "Logullo",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": "BMJ",
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "container-title-short": "BMJ",
+  "id": "ref06",
+  "number": "e078378",
+  "note": "Report reference [6]"
+ },
+ {
+  "DOI": "10.1016/j.imu.2025.101686",
+  "type": "journal-article",
+  "page": "101686",
+  "title": "Towards an explainable machine learning model to reduce readmission risks for diabetes patients",
+  "volume": "58",
+  "author": [
+   {
+    "given": "Changfeng",
+    "family": "Guo",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Haoran",
+    "family": "Zhou",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ivan Miguel",
+    "family": "Pires",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Paulo Jorge",
+    "family": "Coelho",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Runzhe",
+    "family": "Tong",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Farnaz",
+    "family": "Farid",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": "Informatics in Medicine Unlocked",
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "container-title-short": "Informatics in Medicine Unlocked",
+  "article-number": "101686",
+  "id": "ref07",
+  "number": "101686",
+  "note": "Report reference [7]"
+ },
+ {
+  "DOI": "10.21037/jmai-24-70",
+  "type": "journal-article",
+  "page": "23",
+  "title": "Comparison of machine learning models for predicting 30-day readmission rates for patients with diabetes",
+  "volume": "7",
+  "author": [
+   {
+    "given": "Vincent B.",
+    "family": "Liu",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Laura Y.",
+    "family": "Sue",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yingnian",
+    "family": "Wu",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": "Journal of Medical Artificial Intelligence",
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "container-title-short": "J Med Artif Intell",
+  "id": "ref08",
+  "number": "23",
+  "note": "Report reference [8]"
+ },
+ {
+  "DOI": "10.1155/2014/781670",
+  "type": "journal-article",
+  "page": "781670",
+  "title": "Impact of HbA1c Measurement on Hospital Readmission Rates: Analysis of 70,000 Clinical Database Patient Records",
+  "volume": "2014",
+  "author": [
+   {
+    "given": "Beata",
+    "family": "Strack",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jonathan P.",
+    "family": "DeShazo",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Chris",
+    "family": "Gennings",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Juan L.",
+    "family": "Olmo",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Sebastian",
+    "family": "Ventura",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Krzysztof J.",
+    "family": "Cios",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "John N.",
+    "family": "Clore",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": "BioMed Research International",
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "container-title-short": "BioMed Research International",
+  "id": "ref09",
+  "number": "781670",
+  "note": "Report reference [9]"
+ },
+ {
+  "DOI": "10.1016/j.compbiomed.2025.110616",
+  "type": "journal-article",
+  "page": "110616",
+  "title": "Prediction of 30-day readmission in diabetes management using Machine learning",
+  "volume": "195",
+  "author": [
+   {
+    "given": "Vinaytosh",
+    "family": "Mishra",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mohan R.",
+    "family": "Tanniru",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jayadevan",
+    "family": "Sreedharan",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": "Computers in Biology and Medicine",
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "container-title-short": "Computers in Biology and Medicine",
+  "article-number": "110616",
+  "id": "ref10",
+  "number": "110616",
+  "note": "Report reference [10]"
+ },
+ {
+  "issue": "9",
+  "DOI": "10.3390/healthcare14091185",
+  "type": "journal-article",
+  "page": "1185",
+  "title": "A Machine Learning Approach for Predicting 30-Day Hospital Readmission in Patients with Diabetes",
+  "volume": "14",
+  "author": [
+   {
+    "given": "Safaa Saad",
+    "family": "Salim",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Abdullahi Abdu",
+    "family": "Ibrahim",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": "Healthcare",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "container-title-short": "Healthcare",
+  "id": "ref11",
+  "number": "1185",
+  "note": "Report reference [11]"
+ },
+ {
+  "issue": "10",
+  "DOI": "10.3390/diabetology7100197",
+  "type": "journal-article",
+  "page": "197",
+  "title": "A Robust and Explainable Framework for Predicting Hospital Readmission in Patients with Diabetes",
+  "volume": "7",
+  "author": [
+   {
+    "given": "Adil Ayaz",
+    "family": "Afridi",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     },
+     {
+      "role": "writing-original-draft",
+      "vocabulary": "credit"
+     },
+     {
+      "role": "conceptualization",
+      "vocabulary": "credit"
+     },
+     {
+      "role": "investigation",
+      "vocabulary": "credit"
+     }
+    ]
+   },
+   {
+    "given": "Muhammad",
+    "family": "Usman",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     },
+     {
+      "role": "methodology",
+      "vocabulary": "credit"
+     },
+     {
+      "role": "resources",
+      "vocabulary": "credit"
+     },
+     {
+      "role": "supervision",
+      "vocabulary": "credit"
+     }
+    ]
+   },
+   {
+    "given": "Daniel J.",
+    "family": "Rubin",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     },
+     {
+      "role": "software",
+      "vocabulary": "credit"
+     },
+     {
+      "role": "validation",
+      "vocabulary": "credit"
+     },
+     {
+      "role": "data-curation",
+      "vocabulary": "credit"
+     }
+    ]
+   },
+   {
+    "given": "Muhammad Rizwan Rashid",
+    "family": "Rana",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     },
+     {
+      "role": "writing-review-editing",
+      "vocabulary": "credit"
+     },
+     {
+      "role": "formal-analysis",
+      "vocabulary": "credit"
+     },
+     {
+      "role": "visualization",
+      "vocabulary": "credit"
+     }
+    ]
+   }
+  ],
+  "container-title": "Diabetology",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "container-title-short": "Diabetology",
+  "id": "ref12",
+  "number": "197",
+  "note": "Report reference [12]"
+ },
+ {
+  "issue": "1",
+  "DOI": "10.1186/s12911-022-01995-3",
+  "type": "journal-article",
+  "title": "Machine learning methods to predict 30-day hospital readmission outcome among US adults with pneumonia: analysis of the national readmission database",
+  "volume": "22",
+  "author": [
+   {
+    "given": "Yinan",
+    "family": "Huang",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ashna",
+    "family": "Talwar",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ying",
+    "family": "Lin",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Rajender R.",
+    "family": "Aparasu",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": "BMC Medical Informatics and Decision Making",
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "container-title-short": "BMC Med Inform Decis Mak",
+  "article-number": "288",
+  "id": "ref13",
+  "page": "288",
+  "number": "288",
+  "note": "Report reference [13]"
+ },
+ {
+  "issue": "11",
+  "DOI": "10.1007/s11605-022-05443-5",
+  "type": "journal-article",
+  "page": "2342-2350",
+  "title": "Development and Validation of Machine Learning Models to Predict Readmission After Colorectal Surgery",
+  "volume": "26",
+  "author": [
+   {
+    "given": "Kevin A.",
+    "family": "Chen",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Chinmaya U.",
+    "family": "Joisa",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Karyn B.",
+    "family": "Stitzenberg",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jonathan",
+    "family": "Stem",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jose G.",
+    "family": "Guillem",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Shawn M.",
+    "family": "Gomez",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Muneera R.",
+    "family": "Kapadia",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": "Journal of Gastrointestinal Surgery",
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "container-title-short": "Journal of Gastrointestinal Surgery",
+  "id": "ref14",
+  "note": "Report reference [14]"
+ },
+ {
+  "DOI": "10.1016/j.compbiomed.2025.110024",
+  "type": "journal-article",
+  "page": "110024",
+  "title": "Explainable machine learning to identify risk factors for unplanned hospital readmissions in Nova Scotian hospitals",
+  "volume": "190",
+  "author": [
+   {
+    "given": "Mariano",
+    "family": "Maisonnave",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Enayat",
+    "family": "Rajabi",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Majid",
+    "family": "Taghavi",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Peter",
+    "family": "VanBerkel",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": "Computers in Biology and Medicine",
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "container-title-short": "Computers in Biology and Medicine",
+  "article-number": "110024",
+  "id": "ref15",
+  "number": "110024",
+  "note": "Report reference [15]"
+ },
+ {
+  "issue": "1",
+  "DOI": "10.1186/s12877-026-07468-w",
+  "type": "journal-article",
+  "title": "Development and internal validation of a 30-day readmission risk model for older adults using Swiss electronic health record data: a retrospective cohort study",
+  "volume": "26",
+  "author": [
+   {
+    "given": "Laura Maria",
+    "family": "Steiner",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Sandra M. G.",
+    "family": "Zwakhalen",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Loris",
+    "family": "Bonetti",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Sabine",
+    "family": "Hahn",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": "BMC Geriatrics",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "container-title-short": "BMC Geriatr",
+  "article-number": "846",
+  "id": "ref16",
+  "page": "846",
+  "number": "846",
+  "note": "Report reference [16]"
+ },
+ {
+  "DOI": "10.1177/20552076241277030",
+  "type": "journal-article",
+  "title": "Machine learning-based prediction of coronary care unit readmission: A multihospital validation study",
+  "volume": "10",
+  "author": [
+   {
+    "given": "Fei-Fei Flora",
+    "family": "Yau",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "I-Min",
+    "family": "Chiu",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Kuan-Han",
+    "family": "Wu",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Chi-Yung",
+    "family": "Cheng",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Wei-Chieh",
+    "family": "Lee",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Huang-Chung",
+    "family": "Chen",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Cheng-I",
+    "family": "Cheng",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Tien-Yu",
+    "family": "Chen",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": "Digital Health",
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "container-title-short": "DIGITAL HEALTH",
+  "article-number": "20552076241277030",
+  "id": "ref17",
+  "page": "20552076241277030",
+  "number": "20552076241277030",
+  "note": "Report reference [17]"
+ },
+ {
+  "issue": "3",
+  "DOI": "10.1371/journal.pone.0118432",
+  "type": "journal-article",
+  "page": "e0118432",
+  "title": "The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets",
+  "volume": "10",
+  "author": [
+   {
+    "given": "Takaya",
+    "family": "Saito",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Marc",
+    "family": "Rehmsmeier",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": "PLoS ONE",
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "container-title-short": "PLoS ONE",
+  "id": "ref18",
+  "number": "e0118432",
+  "note": "Report reference [18]"
+ },
+ {
+  "type": "dataset",
+  "author": [
+   {
+    "family": "Clore",
+    "given": "John"
+   },
+   {
+    "family": "Cios",
+    "given": "Krzysztof"
+   },
+   {
+    "family": "DeShazo",
+    "given": "Jon"
+   },
+   {
+    "family": "Strack",
+    "given": "Beata"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "DOI": "10.24432/C5230J",
+  "publisher": "UCI Machine Learning Repository",
+  "title": "Diabetes 130-US Hospitals for Years 1999-2008",
+  "id": "ref19",
+  "note": "Report reference [19]"
+ },
+ {
+  "DOI": "10.1145/2939672.2939785",
+  "type": "paper-conference",
+  "page": "785-794",
+  "title": "XGBoost: A scalable tree boosting system",
+  "author": [
+   {
+    "given": "Tianqi",
+    "family": "Chen",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Carlos",
+    "family": "Guestrin",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": "Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "id": "ref20",
+  "note": "Report reference [20]"
+ },
+ {
+  "type": "paper-conference",
+  "title": "CatBoost: Unbiased boosting with categorical features",
+  "author": [
+   {
+    "family": "Prokhorenkova",
+    "given": "Liudmila"
+   },
+   {
+    "family": "Gusev",
+    "given": "Gleb"
+   },
+   {
+    "family": "Vorobev",
+    "given": "Aleksandr"
+   },
+   {
+    "family": "Dorogush",
+    "given": "Anna Veronika"
+   },
+   {
+    "family": "Gulin",
+    "given": "Andrey"
+   }
+  ],
+  "container-title": "Advances in Neural Information Processing Systems 31 (NeurIPS 2018)",
+  "page": "6638-6648",
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "URL": "https://proceedings.neurips.cc/paper/2018/hash/14491b756b3a51daac41c24863285549-Abstract.html",
+  "id": "ref21",
+  "note": "Report reference [21]"
+ },
+ {
+  "issue": "6",
+  "DOI": "10.1503/cmaj.091117",
+  "type": "journal-article",
+  "page": "551-557",
+  "title": "Derivation and validation of an index to predict early death or unplanned readmission after discharge from hospital to the community",
+  "volume": "182",
+  "author": [
+   {
+    "given": "C.",
+    "family": "van Walraven",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "I. A.",
+    "family": "Dhalla",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "C.",
+    "family": "Bell",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "E.",
+    "family": "Etchells",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "I. G.",
+    "family": "Stiell",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "K.",
+    "family": "Zarnke",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "P. C.",
+    "family": "Austin",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "A. J.",
+    "family": "Forster",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": "Canadian Medical Association Journal",
+  "issued": {
+   "date-parts": [
+    [
+     2010
+    ]
+   ]
+  },
+  "container-title-short": "Canadian Medical Association Journal",
+  "id": "ref22",
+  "note": "Report reference [22]"
+ },
+ {
+  "issue": "5",
+  "DOI": "10.1016/0021-9681(87)90171-8",
+  "type": "journal-article",
+  "page": "373-383",
+  "title": "A new method of classifying prognostic comorbidity in longitudinal studies: Development and validation",
+  "volume": "40",
+  "author": [
+   {
+    "given": "Mary E.",
+    "family": "Charlson",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Peter",
+    "family": "Pompei",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Kathy L.",
+    "family": "Ales",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "C.Ronald",
+    "family": "MacKenzie",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": "Journal of Chronic Diseases",
+  "issued": {
+   "date-parts": [
+    [
+     1987
+    ]
+   ]
+  },
+  "container-title-short": "Journal of Chronic Diseases",
+  "id": "ref23",
+  "note": "Report reference [23]"
+ },
+ {
+  "type": "paper-conference",
+  "title": "A unified approach to interpreting model predictions",
+  "author": [
+   {
+    "family": "Lundberg",
+    "given": "Scott M."
+   },
+   {
+    "family": "Lee",
+    "given": "Su-In"
+   }
+  ],
+  "container-title": "Advances in Neural Information Processing Systems 30 (NeurIPS 2017)",
+  "page": "4765-4774",
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "URL": "https://proceedings.neurips.cc/paper/2017/hash/8a20a8621978632d76c43dfd28b67767-Abstract.html",
+  "id": "ref24",
+  "note": "Report reference [24]"
+ },
+ {
+  "issue": "6",
+  "DOI": "10.1177/0272989x06295361",
+  "type": "journal-article",
+  "page": "565-574",
+  "title": "Decision Curve Analysis: A Novel Method for Evaluating Prediction Models",
+  "volume": "26",
+  "author": [
+   {
+    "given": "Andrew J.",
+    "family": "Vickers",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Elena B.",
+    "family": "Elkin",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": "Medical Decision Making",
+  "issued": {
+   "date-parts": [
+    [
+     2006
+    ]
+   ]
+  },
+  "container-title-short": "Med Decis Making",
+  "id": "ref25",
+  "note": "Report reference [25]"
+ },
+ {
+  "DOI": "10.1613/jair.953",
+  "type": "journal-article",
+  "page": "321-357",
+  "title": "SMOTE: Synthetic Minority Over-sampling Technique",
+  "volume": "16",
+  "author": [
+   {
+    "given": "N. V.",
+    "family": "Chawla",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "K. W.",
+    "family": "Bowyer",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "L. O.",
+    "family": "Hall",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "W. P.",
+    "family": "Kegelmeyer",
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": "Journal of Artificial Intelligence Research",
+  "issued": {
+   "date-parts": [
+    [
+     2002
+    ]
+   ]
+  },
+  "container-title-short": "jair",
+  "id": "ref26",
+  "note": "Report reference [26]"
+ },
+ {
+  "type": "article",
+  "author": [
+   {
+    "family": "Chowdhury",
+    "given": "Sayeed Shafayet"
+   },
+   {
+    "family": "Jahan",
+    "given": "Nusrat"
+   },
+   {
+    "family": "Mukhopadhyay",
+    "given": "Snehasis"
+   },
+   {
+    "family": "Fang",
+    "given": "Shiaofen"
+   },
+   {
+    "family": "Ramakrishnan",
+    "given": "Vijay R."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "DOI": "10.48550/ARXIV.2609.01909",
+  "publisher": "arXiv",
+  "title": "The Ceiling Is in the Channel: Auditing Learner Gaps and Measurement Frontiers in Clinical Prediction",
+  "id": "ref27",
+  "number": "arXiv:2609.01909",
+  "note": "Report reference [27]"
+ },
+ {
+  "type": "paper-conference",
+  "title": "Why do tree-based models still outperform deep learning on typical tabular data?",
+  "author": [
+   {
+    "family": "Grinsztajn",
+    "given": "Léo"
+   },
+   {
+    "family": "Oyallon",
+    "given": "Edouard"
+   },
+   {
+    "family": "Varoquaux",
+    "given": "Gaël"
+   }
+  ],
+  "container-title": "Advances in Neural Information Processing Systems 35 (NeurIPS 2022), Datasets and Benchmarks Track",
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "URL": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/0378c7692da36807bdec87ab043cdadc-Abstract-Datasets_and_Benchmarks.html",
+  "id": "ref28",
+  "note": "Report reference [28]"
+ },
+ {
+  "type": "article-journal",
+  "title": "Benchmarking machine learning classifiers for hospital readmission prediction in diabetes care",
+  "author": [
+   {
+    "family": "Gupta",
+    "given": "Amit Kumar"
+   },
+   {
+    "family": "Choudhary",
+    "given": "Arun"
+   }
+  ],
+  "container-title": "Genetics and Molecular Research",
+  "volume": "25",
+  "issue": "11s",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "URL": "https://geneticsmr.com/index.php/gmr/article/view/2444",
+  "id": "ref29",
+  "note": "Report reference [29]"
+ }
+]

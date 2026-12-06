@@ -1,170 +1,116 @@
 # 7. Demo interface (optional course bonus)
 
-A small web app that shows the model's 30-day readmission risk for one hypothetical patient, why the model gave that estimate, and the project's results.
+A bilingual (English / French) web app for the **discharge-planning team**. It estimates a diabetic patient's
+chance of being readmitted within 30 days, explains the estimate in plain words, suggests next steps, and
+shows how the model was built and tested.
 
-**Course prototype for research and educational purposes. Not a medical device. Not for clinical use.** The app shows this notice at the top and bottom of every page, as the specification requires.
+**Course prototype for research and educational purposes. Not a medical device. Not for clinical use.**
+The app shows this notice on every tab. Never enter real patient information.
 
-## Run it on your computer (about 10 minutes the first time)
-You need **Python 3.10 to 3.12** (3.12 is the safest choice for the CatBoost package) and a copy of this repository. The app uses the saved model in `model/`, so no dataset is needed. **Git is not required.**
+**Public link:** *not deployed yet.* See [Put it online](#put-it-online-public-link) below. Once it is live,
+put the link here, in the main `README.md` and in the report.
 
-### Windows, without Git (easiest)
-1. **Download the repository as a ZIP:** open <https://github.com/skhaldoun/EXSU-500-/archive/refs/heads/main.zip> in your browser, then right-click the downloaded file, choose *Extract All*, and note where the new folder is (for example `C:\Users\Siham\Desktop\EXSU-500--main`).
-2. **Check that Python is installed.** Open PowerShell and run `python --version`. If it says the command is not recognized, install Python from <https://www.python.org/downloads/>; on the first installer screen **tick "Add python.exe to PATH"**, then open a new PowerShell window.
-3. **Go into the folder** (PowerShell must be inside the project folder, not in `C:\Users\Siham`):
-   ```powershell
-   cd "C:\Users\Siham\Desktop\EXSU-500--main"      # use your own path
+| Screen | For | What it does |
+|---|---|---|
+| **Quick risk check** | discharge nurse or physician | 8 key inputs (the rest under *More details*); the % risk; the risk group with how often such patients were really readmitted; the top 3 reasons in plain words; suggested next steps, marked as a draft for the clinical lead to approve |
+| **Patient & family** | to go through together with a clinician | a 100-person picture, plain sentences and a "what helps" list; no chart, and it never says "you will be readmitted" |
+| **Worklist** | care coordinator | upload a CSV (template provided) or use made-up demo patients; ranked list; choose how many the team can follow up (top X%) and see what that catches; download the list |
+| **How this works** | graders and curious users | an 8-step walk-through with Back / Next, reusing the result tables and figures |
+
+- **English / French** switch at the top. All text is in [`i18n/strings.json`](i18n/strings.json). The French was
+  reviewed by hand and corrected on 6 Dec 2026 ([`i18n/FR_REVIEW.md`](i18n/FR_REVIEW.md)); a francophone
+  clinician still needs to approve it before real use.
+- **Sex, race and insurance are not asked.** The estimate is averaged over how these were distributed in the
+  training patients ([`model/interface_assets.json`](model/interface_assets.json), built by
+  [`scripts/28_interface_assets.py`](../scripts/28_interface_assets.py)), and they are never shown as reasons.
+- **Works on desktop, iPad and iPhone** browsers. Screenshots: [`examples/`](examples/README.md).
+- **Same model as before:** CatBoost with Platt calibration, test AUROC 0.677 ([`model/`](model/), see
+  [`../MODEL_CARD.md`](../MODEL_CARD.md)). Only the interface changed.
+- **Typeface:** Atkinson Hyperlegible, designed for low-vision readers, stored in [`fonts/`](fonts/) (SIL Open
+  Font License), so the app does not call a font service.
+- **Earlier versions** are kept unchanged in [`archive/`](archive/README.md).
+
+## Put it online (public link)
+
+The team chose **Streamlit Community Cloud** (free; see decision 4 in
+[`REDESIGN_PROPOSAL.md`](REDESIGN_PROPOSAL.md)). The repository is public, the model ships with it and
+`requirements.txt` sits next to the app, so nothing else needs to change. It has to be done once, by a team
+member, from their own GitHub login:
+
+1. Go to <https://share.streamlit.io> and sign in with GitHub, using an account with write access to
+   `kaylaarab/EXSU-500-Team-8`.
+2. Click **Create app**, then **Deploy a public app from GitHub**, and fill in:
+   - **Repository:** `kaylaarab/EXSU-500-Team-8`
+   - **Branch:** `main`
+   - **Main file path:** `7_interface/app.py`
+   - **App URL:** the app's own address, for example `exsu500-team8-readmission` →
+     `https://exsu500-team8-readmission.streamlit.app` (pick another name if it is taken)
+   - **Advanced settings → Python version: 3.12.** No secrets are needed.
+3. Click **Deploy** and wait a few minutes for the first build.
+4. Check it: press both example buttons, open each tab, try the worklist demo and switch to French.
+5. Make sure it is public: in the app's **Settings → Sharing**, *Who can view this app* must be
+   **"This app is public and searchable"** (or public by link). Open the URL in a private browser window to confirm.
+6. Put the link at the top of this README, in the main `README.md` and in the report.
+
+Good to know:
+- Every push to `main` updates the app automatically.
+- The app goes to sleep after some days without visitors; whoever opens the link next can wake it (about 30 s).
+  It must stay reachable until **1 May 2027** for the bonus.
+- Nothing typed or uploaded is stored.
+
+## Run it on your computer
+
+You need **Python 3.11 or 3.12** (3.12 is safest for CatBoost). No dataset is needed; the app uses the saved
+model in `model/`. Git is not required.
+
+1. **Get the files.** Download <https://github.com/kaylaarab/EXSU-500-Team-8/archive/refs/heads/main.zip>, extract
+   it, and note the folder (for example `C:\Users\You\Desktop\EXSU-500-Team-8-main`). With Git: `git pull origin main`.
+2. **Open a terminal in that folder** (PowerShell on Windows, Terminal on Mac):
+   ```bash
+   cd "path/to/EXSU-500-Team-8-main"
    ```
-4. **Install the packages and start the app:**
-   ```powershell
+3. **Install and start:**
+   ```bash
    python -m pip install -r 7_interface/requirements.txt
+   ```
+   ```bash
    python -m streamlit run 7_interface/app.py
    ```
-5. Your browser opens at <http://localhost:8501>. Stop the app with Ctrl+C in PowerShell. The page is visible only on your own computer.
+4. The browser opens at <http://localhost:8501>. Stop with Ctrl+C.
 
-Things that go wrong, and the fix:
 | Message | Fix |
 |---|---|
-| `python` is not recognized | Install Python and tick "Add python.exe to PATH", then open a new PowerShell window. If `py --version` works, use `py -m pip ...` and `py -m streamlit ...` instead |
-| `git` is not recognized | You do not need Git; use the ZIP route above |
-| `No such file` for `7_interface/...` | PowerShell is in the wrong folder; `cd` into the extracted folder first (it contains `README.md` and the `7_interface` folder) |
-| pip fails building `catboost` or numpy | Your Python is too new or too old; install Python 3.12 and try again |
+| `python` is not recognized | Install Python from <https://www.python.org/downloads/> and tick "Add python.exe to PATH"; or use `py -m pip ...` and `py -m streamlit ...` |
+| `No such file` for `7_interface/...` | The terminal is in the wrong folder; `cd` into the extracted folder (it contains `README.md` and `7_interface`) |
+| pip fails building `catboost`, numpy or pandas | Your Python is too new or too old; install Python 3.12 |
 | Browser did not open | Open <http://localhost:8501> by hand |
 
-To update later, download the ZIP again (or use Git if you install it).
+**Without installing anything:** on the repository page, click **Code → Codespaces → Create codespace on main**.
+The app starts by itself (setup in `../.devcontainer/`); open port **8501** from the **Ports** tab if no tab opens.
+Stop the codespace when you are done so it does not use your free hours.
 
-### Windows or Mac/Linux with Git
+## Tests
+
 ```bash
-git pull origin main
-python -m pip install -r 7_interface/requirements.txt
-python -m streamlit run 7_interface/app.py
+python -m pytest 7_interface/test_app.py -v
 ```
-(Optional: create a virtual environment first with `python -m venv .venv`, then activate it: `.venv\Scripts\Activate.ps1` on Windows PowerShell, `source .venv/bin/activate` on Mac/Linux. If PowerShell blocks the activation script, run `Set-ExecutionPolicy -Scope Process Bypass` first.)
 
-## Run it without installing anything: GitHub Codespaces
-Short version for teammates: see [`TEAM_ACCESS.md`](TEAM_ACCESS.md).
-
-GitHub can run the app for you in the cloud and show it in your browser, with nothing installed on your computer. The repository contains the setup file (`.devcontainer/devcontainer.json`), so it starts and installs by itself.
-
-1. Sign in to GitHub and open the repository page: Siham's copy <https://github.com/skhaldoun/EXSU-500-> or Kayla's copy <https://github.com/kaylaarab/EXSU-500-> (both hold the same files; each person's codespace uses their own free hours).
-2. Click the green **Code** button, open the **Codespaces** tab, then **Create codespace on main**.
-3. Wait 2-4 minutes the first time (it installs the packages). A window that looks like an editor opens in your browser.
-4. When the app starts, a browser tab opens automatically, or open the **Ports** tab at the bottom, find port **8501**, and click the globe icon next to its address.
-5. **Stop the codespace when you are done** (Codespaces menu on the repository page, or the bottom-left corner of the editor, then *Stop Current Codespace*), so it does not use up your free hours.
-
-Notes
-- **It stays private.** A codespace and its forwarded port are visible only to the person who created it by default. Do not change the port to *Public* while we have decided not to publish the interface.
-- **Free allowance.** GitHub gives personal accounts a monthly free amount of Codespaces use (check the current limit under GitHub *Settings, Billing and plans*); a stopped codespace uses none.
-- **A real Codespace has not been tested by us yet.** We rehearsed the same install and start commands in a clean Python 3.12 copy of the repository (the same Python as the Codespaces image) and the app ran correctly in a browser. If it does not start, open the **Terminal** tab in the codespace and run `python -m pip install -r 7_interface/requirements.txt` then `python -m streamlit run 7_interface/app.py`, and tell us what message you see.
-
-## Other ways to see it
-- **Screenshots only:** the `examples/` folder shows the main screens, no running needed.
-- **GitHub itself cannot run it.** GitHub Pages serves only static web pages; this app needs Python and the model running on a server.
-- **Public hosting services** (Streamlit Community Cloud, Hugging Face Spaces) would make it reachable by anyone, so we are not using them until the team decides to publish.
-
-## What it looks like
-| Higher-risk example | Lower-risk example |
-|---|---|
-| ![higher-risk example](examples/03_higher_risk_example.png) | ![lower-risk example](examples/02_lower_risk_example.png) |
-
-More screenshots (start screen, the "not scored" case, the results tab) with captions: [`examples/`](examples/README.md).
-
-## What it shows
-- **Risk calculator:** form for the main fields known at discharge, with range checks. Output: calibrated risk %, risk band (low, moderate, high), the observed readmission rate for that band on unseen test patients, and the features that pushed the estimate up or down (SHAP). Patients who died or went to hospice are not scored (they were excluded from training).
-- **Example buttons** fill the form with a lower-risk and a higher-risk made-up patient so a reviewer can try the tool in one click.
-- **About, results and limits:** calibration curve and decision curve, a subgroup audit table (race, sex, age), test AUROC, AUPRC, sensitivity and accuracy (always shown together), the model comparison table, the full experiment log, and the limitations.
+12 headless tests (Streamlit's test harness): every string has English and French, both examples score, the
+excluded "died or hospice" case is refused, the French switch works, the worklist demo and CSV upload rank
+patients, and so on. Last run 6 Dec 2026: 12 passed.
 
 ## Files
-| File | What it is |
+
+| Path | What it is |
 |---|---|
-| `app.py` | the Streamlit app |
-| `test_app.py` | committed regression tests (Streamlit's `AppTest` harness) — run with `python -m pytest 7_interface/test_app.py -v` |
-| `model/catboost.cbm` | the trained model (about 1 MB) |
-| `model/config.json` | feature list, allowed values, calibration, risk bands, test metrics, model training date |
-| `assets/` | copies of the results tables the app displays |
-| `examples/` | screenshots of the interface with captions |
-| `requirements.txt` | packages the app needs, pinned to the exact versions tested |
-
-## Known bug (fix attempted, not confirmed live)
-On a very fast interaction right after a fresh page load, the Race selectbox
-was observed to send its first option instead of the intended default
-(logged 2026-10-26), changing the output risk score in those runs (27.1%
-instead of 27.3% for the documented high-risk example). Likely cause: a
-freshly connected browser can render a widget's default HTML state before
-the backend's first response (carrying the correct `session_state` values)
-arrives, so an interaction inside that window can submit a stale default.
-
-**Mitigation added 2026-10-30:** the app now forces one silent rerun before
-building any widget, on a session's very first script run (see `_booted` in
-`app.py`), so the first content the browser ever receives already has every
-widget's correct value baked into its initial spec. This closes the
-specific race window described above, but it has **not been confirmed in a
-real browser** — it was only verified not to break anything (health check,
-`test_app.py`, a local run with no errors). The committed tests run
-synchronously and cannot trigger timing races either way. **Before relying
-on this, someone should repeat the original test:** open the app in an
-actual browser and click an example button as fast as possible right after
-the page loads, several times, and confirm the Race box and the score stay
-consistent.
-
-Rebuild the model and config with `python scripts/17_build_demo_model.py` (needs the data and `scripts/01_preprocess.py` run first).
-
-## Publishing it (bonus +2%; decision for the team)
-The specification awards +2 percentage points if the interface is live at a public URL, without login, until at least 1 May 2027, runs our own trained model, and shows the prototype notice. Free options are listed on myCourses; Streamlit Community Cloud and Hugging Face Spaces both host Streamlit apps.
-
-1. The repository must be **public** for Streamlit Community Cloud (a public repo also earns the separate +3% code bonus; the specification says to publish only when you are satisfied, because public commits are permanent and attributed by name).
-2. Create the app in the host, point it at this repository, branch `main`, main file `7_interface/app.py`, and requirements file `7_interface/requirements.txt`.
-3. Open the live URL, test the three cases in the checklist below, and add the URL to the top-level README.
-
-Checklist before publishing: the notice is visible on both tabs; the default patient returns a score; a "died or hospice" discharge is refused with a message; wild values (for example 0 diagnoses) cannot be entered; no patient data or dataset files are in the repository.
-
-## Known limits of the interface
-- Unlisted diabetes drugs are assumed "No" (over 99% of training rows), and untouched fields use the training median or mode.
-- Race is an input because it is in the dataset. Performance by race, age and sex has not yet been audited, so do not read the output as fair across groups.
-- The calibrated percentage is only as good as a model with AUROC about 0.68.
-
-## New interface (v2, draft for team sign-off, 6 Dec 2026)
-
-`app_v2.py` is a redesign for the **transitions-of-care (discharge-planning) team**, following `REDESIGN_PROPOSAL.md`.
-It uses the same model, calibration and risk bands as `app.py`. `app.py` is unchanged and stays the working demo until the team signs off.
-
-```bash
-streamlit run 7_interface/app_v2.py
-python -m pytest 7_interface/test_app_v2.py 7_interface/test_app.py -v
-```
-
-| Tab | For | What it does |
-|---|---|---|
-| Quick risk check | discharge nurse / physician | 8 key inputs (the rest under "More details"), % risk, risk group with observed rate, top 3 reasons in plain words, suggested next steps marked as draft for the clinical lead to approve |
-| Patient & family | read together with a clinician | 100-person icon array, plain sentences, "what helps" list; no chart, never says "you will be readmitted" |
-| Worklist | care coordinator | CSV upload (template provided) or made-up demo patients, ranked list, capacity slider (top X%) with sensitivity / PPV from the test set, download |
-| How this works | graders, curious users | 8-step walk-through with Back / Next, reusing the result tables and figures |
-
-- **English / French** toggle at the top; all text is in `i18n/strings.json`. The French text still needs review by a francophone clinician.
-- **Sex, race and payer are not asked.** The estimate is averaged over the training-set mix of these three fields (`model/v2_assets.json`, built by `scripts/29_interface_v2_assets.py`), and they are never shown as reasons.
-- **Responsive:** works in desktop, iPad and iPhone browsers. Screenshots: `examples/v2_*.png` (first-draft screenshots in `examples/archive/`).
-- **Visual design:** the result is shown as a patient wristband in the risk-group colour; everything else is kept quiet
-  (cool ward white, chart ink, signage teal). One typeface, Atkinson Hyperlegible, chosen because it was designed for
-  low-vision readers. The font is self-hosted in `fonts/` (SIL Open Font License, licence file included), so the
-  deployed app does not call a font service. Styling is CSS inside `app_v2.py` only, so `app.py` looks exactly as before.
-- **Demo data only:** `examples/worklist_demo_made_up.csv` is invented. Never upload identifiable patient information.
-- New copies of the extended results in `assets/` (`threshold_table.csv`, `clinical_impact_curve.png`, `grouped_cv_summary.csv`, `temporal_external.csv`).
-
-## Deploying `app_v2.py` publicly (Streamlit Community Cloud, free)
-
-The repository is public, the model file is small (it ships with the repo) and `requirements.txt` sits next to the app,
-so no code changes are needed.
-
-1. Go to <https://share.streamlit.io>, sign in with a GitHub account that has write access to `kaylaarab/EXSU-500-Team-8`.
-2. **Create app → Deploy a public app from GitHub**:
-   - Repository: `kaylaarab/EXSU-500-Team-8`
-   - Branch: `main` once the interface work is merged (until then, the working branch)
-   - Main file path: `7_interface/app_v2.py`
-   - **App URL**: choose the subdomain here, e.g. `exsu500-team8-readmission` → `https://exsu500-team8-readmission.streamlit.app`
-     (the name is only reserved once the app is deployed; pick another if it is taken)
-   - Advanced settings → Python 3.12. No secrets are needed.
-3. Deploy, open the URL, run the two example buttons, the worklist demo and the French toggle, then put the link in
-   the main README and the report.
-
-Keep in mind: the app must stay live until 1 May 2027 for the bonus. Community Cloud puts apps to sleep after a period
-without visitors; anyone opening the link can wake it (about 30 s). Inputs are not stored. The "not a medical device"
-notice and "do not enter real patient information" stay on every tab.
+| `app.py` | the app (v3) |
+| `test_app.py` | its tests |
+| `i18n/strings.json` | all interface text, English and French |
+| `i18n/FR_REVIEW.md` | hand review of the French, with what was changed |
+| `model/` | the saved CatBoost model, its input settings (`config.json`) and lookup tables (`interface_assets.json`) |
+| `assets/` | result tables and figures shown in *How this works* |
+| `fonts/` | the Atkinson Hyperlegible typeface and its licence |
+| `examples/` | screenshots and the made-up worklist CSV |
+| `REDESIGN_PROPOSAL.md` | why the app is built this way, and the team's decisions (6 Dec 2026) |
+| `requirements.txt` | pinned packages (also used by Streamlit Community Cloud) |
+| `archive/` | earlier versions, unchanged: v1 (Oct 2026), v2 (layout clean-up, 6 Dec 2026), the first draft of the proposal and first-draft screenshots of v3 |
