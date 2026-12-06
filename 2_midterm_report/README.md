@@ -1,14 +1,13 @@
 # 2. Midterm report (due Mon 9 Nov 2026, 20% of the course grade)
 
-> **Folder layout (updated 6 Dec 2026):** two finished versions of the midterm paper are kept here. We cannot tell
-> from the files alone which one was uploaded to myCourses, so both are kept and the team should confirm:
+> **Folder layout (updated 6 Dec 2026):** the submitted midterm paper is
+> **[`EXSU500 Team8 Midterm paper (final version).pdf`](EXSU500%20Team8%20Midterm%20paper%20(final%20version).pdf)**
+> with its source [`.docx`](EXSU500%20Team8%20Midterm%20paper%20(final%20version).docx) (3 pages; uploaded to myCourses by
+> Siham Khaldoun on 9 Nov 2026, confirmed by the team on 6 Dec). Its work plan declares the four roles: Siham Khaldoun
+> data and modelling lead, Kayla Arab and Magalie Achim writing leads, Larissa Chiu interface lead.
 >
-> | Files | Last saved by | Saved (Montreal time) | Pages |
-> |---|---|---|---|
-> | [`EXSU500 Team8 Midterm paper (final version).pdf`](EXSU500%20Team8%20Midterm%20paper%20(final%20version).pdf) and [`.docx`](EXSU500%20Team8%20Midterm%20paper%20(final%20version).docx) | Siham Khaldoun | 9 Nov 2026, about 21:56 (the later of the two) | 3 |
-> | [`midterm paper (final version).pdf`](midterm%20paper%20(final%20version).pdf) and [`.docx`](midterm%20paper%20(final%20version).docx) | Kayla Arab | 9 Nov 2026, about 20:12 | 3 |
->
-> Every earlier draft was moved, unchanged, to [`archive/`](archive/README.md). The table below is the original
+> Every earlier draft was moved, unchanged, to [`archive/`](archive/README.md), including the other finished version,
+> `midterm paper (final version)` (Kayla Arab, saved 9 Nov about 20:12, not the one submitted). The table below is the original
 > record of those drafts, written before the midterm was finished; the "current" labels in it no longer apply.
 
 | File | What it is |

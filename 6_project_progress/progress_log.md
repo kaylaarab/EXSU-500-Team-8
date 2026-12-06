@@ -2,6 +2,14 @@
 
 Newest first. One entry per significant piece of work, added when it is finished. The current summary, to-dos and key dates are in [`PROJECT_STATUS.md`](PROJECT_STATUS.md).
 
+## 2026-12-06 (team decisions recorded)
+
+- **Decisions confirmed by Larissa:** MIT licence; GenAI statement keeps "ChatGPT (OpenAI, GPT-6)"; the midterm that
+  was submitted is Siham's `EXSU500 Team8 Midterm paper (final version)` (uploaded 9 Nov). Kayla's
+  `midterm paper (final version)` pair moved to `2_midterm_report/archive/` (unchanged).
+- **Interface checked at three screen sizes** (desktop 1440 px, tablet 820 px, phone 390 px): no sideways scrolling,
+  disclaimer visible at the top, tabs scroll on the phone. One public Streamlit URL will serve all three.
+
 ## 2026-12-06 (final check against the specification)
 
 - **Report polished** (`8_final_deliverables/Final_report_FINAL.docx`, still 8 pages, abstract 248 words): citation
