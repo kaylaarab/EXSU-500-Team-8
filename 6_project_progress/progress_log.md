@@ -12,6 +12,17 @@ Newest first. One entry per significant piece of work, added when it is finished
 - **Final model re-run** (`scripts/31_final_model.py`, after `scripts/01_preprocess.py` on a fresh download): every
   output table matched the committed one exactly.
 
+## 2026-12-06 (3) (Larissa, with Claude Code)
+- Final-model update added to Larissa's reviewed report as tracked changes: `8_final_deliverables/Final_report_LCcomments_final_model (tracked changes).docx` (13 changes, pictures in `manuscript_changes/LCcomments_version/`). Each change needs team approval in Word.
+- `Final_report_LCcomments_accepted.docx` (its base) moved unchanged to `8_final_deliverables/archive/`.
+
+## 2026-12-06 (2) (Larissa, with Claude Code)
+
+- **Final model adopted** (`scripts/31_final_model.py`, `5_results/final_model/`): CatBoost plus features known at discharge, AUROC 0.685 (0.670–0.701), +0.008 (0.003–0.014) over the original features; shuffled-label test 0.51, so no leakage. Model tuning (Optuna, focal loss, bagging, stacking) gave no AUROC gain (`5_results/extended/`).
+- **Manuscript (Siham's version) updated** with the final model, the shuffle test and a tuning sentence, all accepted into `8_final_deliverables/Final report - final model numbers (clean).docx`; pictures of each change in `8_final_deliverables/manuscript_changes/`. It still has to be combined with `Final_report_LCcomments.docx`.
+- **Presentation rebuilt** with the 6 Dec numbers (new deck link and slide pictures in `8_final_deliverables/presentation/`).
+- Summary of all 6 Dec work, terminal and cloud: [`session_summary_2026-12-06.md`](session_summary_2026-12-06.md).
+
 ## 2026-12-06 (Larissa)
 
 - **Final report reviewed** (`8_final_deliverables/Final_report_LCcomments.docx`, with tracked changes and comments, plus `_accepted.docx` with every change accepted). The review covers wording, citations (seven missing references added as [23] to [29]), the CRediT statement, and a check of each number against the results files. Siham's version is kept unchanged in `8_final_deliverables/archive/`.

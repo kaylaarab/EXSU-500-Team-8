@@ -1,51 +1,34 @@
 # Slide deck (7-minute recorded presentation)
 
-**Status:** built, numbers verified against the repo 2026-11-17. Speaker-slot
-assignment and the actual recording are still open — see `PROJECT_STATUS.md`.
+**Status (6 Dec 2026):** rebuilt with the 6 Dec numbers: Table I re-run, final model (AUROC 0.685), tuning
+results and the shuffled-label test. Speaker-slot assignment and the recording are still open.
 
-The deck is a Claude Artifact (editable, exportable to Google Slides/PPTX),
-not a file in this repo, because that is where it was built and where the
-team can keep editing it without a local PowerPoint/Keynote install:
+**Deck link:** https://claude.ai/artifact/8oiLC7KM88GiUa4XX7xhxA
+("30-Day Readmission Prediction — Team 8 Final Presentation (6 Dec numbers)"). It is private to its owner until
+shared (Share in the deck); it exports to PowerPoint or PDF. The first deck (17 Nov) could not be opened from the
+session that rebuilt it, so it was rebuilt rather than edited; its notes are in `archive/`.
 
-**Deck link:** https://claude.ai/artifact/ABbRNb5wSw4CUc6Qc9KvAr
-("30-Day Readmission Prediction — Team 8 Final Presentation")
+Pictures of every slide: [`slides_preview/`](slides_preview/) (`00_all_slides.png` shows all ten). They are
+rendered from the deck's files, so they match its layout closely but are not the deck viewer itself.
 
-To export it to a local `.pptx` or Google Slides file, open the link and use
-Share / Export.
+## Slides and their numbers
 
-## Slides (10, matching `presentation_script_draft.md`)
+| # | Slide | Numbers shown | Source |
+|---|---|---|---|
+| 1 | Title | Team names | |
+| 2 | Problem | 1 in 9 stays (11.4%) | `3_dataset/` |
+| 3 | Data | 101,766 → 99,343 stays, 69,990 patients, 11.4% | `3_dataset/` |
+| 4 | Protocol | Split 69,519 / 14,911 / 14,913; always "no" = 88.9% accuracy, 0% sensitivity | `5_results/main_models/` |
+| 5 | Results | LACE 0.575; LR 0.667, XGBoost 0.673, MLP 0.674, CatBoost 0.677, ensemble 0.678 (6 Dec re-run); **final model 0.685 (0.670–0.701)**, AUPRC 0.239, gain +0.008 (0.003–0.014) | `5_results/main_models/model_comparison_patient_ci.csv`, `5_results/final_model/` |
+| 6 | What helped | Optuna +0.001, focal +0.001, stacking +0.002, bagging −0.001, LightGBM −0.015; features +0.008; shuffled labels 0.51 | `5_results/extended/models_and_tuning.csv`, `5_results/final_model/shuffle_test.csv` |
+| 7 | Cautionary result | 0.974 published; 0.964 / 0.640 / 0.614 | `5_results/ablations/fig2_smote_leakage.png` |
+| 8 | Trust and fairness | Brier 0.093, ECE 0.007; bands 5.4 / 11.5 / 22.5%; sensitivity women 66% (62–70) vs men 58% (54–62), gap 8 points (was 10); age AUROC 0.72 → 0.64 | `5_results/final_model/` |
+| 9 | Limits and demo | Interface screenshot; interface uses the 8-input model (0.677) | `7_interface/examples/desktop_patient.png` |
+| 10 | Take-aways | +0.008 from features, nothing from tuning | |
 
-| # | Slide | Content |
-|---|---|---|
-| 1 | Title | Team names, course, "leak-free, honestly evaluated" framing |
-| 2 | Problem | 1 in 9 diabetic stays readmitted in 30 days; the prediction task |
-| 3 | Data | Diabetes 130-US Hospitals, 101,766 -> 99,343 stays after death/hospice exclusion, 11.4% readmitted |
-| 4 | Protocol | Patient-level split; why sensitivity is reported alongside accuracy (89%/0% baseline trap) |
-| 5 | Results | Model comparison table (CatBoost 0.677 AUROC, best) + SHAP summary figure |
-| 6 | What didn't help | 80+ experiments; the stacked meta-learner / wider-search result that looked promising but didn't hold up |
-| 7 | Cautionary result | EmbPred30 SMOTE-leakage demo: 0.96 (leaked) vs 0.64 (correct) on the same model |
-| 8 | Fairness | Calibration + decision-curve figure; sex-sensitivity gap figure (62% women vs. 52% men, CIs don't overlap) |
-| 9 | Limits & demo | Research prototype, not a medical device; interface demo mention |
-| 10 | Conclusion | Three take-aways + thank you |
-
-Each slide carries speaker notes (adapted from `presentation_script_draft.md`)
-in an on-slide notes field, visible to presenters when editing the deck.
-
-## Figures embedded
-1. SHAP summary plot (`5_results/main_models/shap_summary.png`) — slide 5.
-2. Calibration + decision-curve panel (`5_results/evaluation/`) — slide 8.
-3. Sex-gap sensitivity bar chart (`5_results/evaluation/`) — slide 8.
-
-These are the same 3 figures embedded in `Manuscript_Draft.docx`.
-
-## Verified against the repo, 2026-11-17
-Every number on the deck was checked against current source files and
-matches: CatBoost 0.677 AUROC (`PROJECT_STATUS.md`, `README.md`), XGBoost
-0.673 (`model_comparison_patient_ci.csv`), sex-gap 0.622/0.519 rounding to
-62%/52% (`PROJECT_STATUS.md`, Script 18). No corrections were needed.
+Each slide has speaker notes with the script below; time ranges are in the notes.
 
 ## Still needed before recording
-- [ ] Assign who presents which slide(s) (placeholders `[A]`/`[B]`/`[C]`/`[D]`
-      in `presentation_script_draft.md`).
+- [ ] Assign who presents which slide(s) ([A]/[B]/[C]/[D] in `presentation_script_draft.md`).
 - [ ] Rehearse to the 7-minute limit.
 - [ ] Record and upload per the course submission instructions.
