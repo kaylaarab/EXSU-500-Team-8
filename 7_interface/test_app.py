@@ -114,6 +114,31 @@ def test_race_selectbox_default_matches_config():
 
 def test_all_models_table_present():
     at = _fresh()
-    at.tabs[1].run(timeout=60) if hasattr(at.tabs[1], "run") else None
-    # The "About" tab content is rendered on initial load regardless of active tab.
+    # Tab content is rendered on initial load regardless of the active tab.
     assert any("All models compared" in (h.value or "") for h in at.subheader)
+
+
+def _score_with(app_path, preset):
+    at = AppTest.from_file(str(app_path))
+    at.run(timeout=60)
+    next(b for b in at.button if b.label == preset).click().run(timeout=60)
+    next(b for b in at.button if b.label == "Estimate risk").click().run(timeout=60)
+    return next(m for m in at.metric if m.label == RISK_LABEL).value
+
+
+def test_same_risk_as_archived_v1():
+    """v2 changed the layout only: both example patients must get exactly the v1 estimate."""
+    v1 = Path(__file__).parent / "archive/v1/app.py"
+    for preset in ("Example: lower-risk patient", "Example: higher-risk patient"):
+        assert _score_with(APP, preset) == _score_with(v1, preset), preset
+
+
+def test_explanations_use_readable_labels():
+    """The v1 chart showed raw codes such as 'discharge disposition 3'; v2 maps them to words."""
+    at = _fresh()
+    _click_by_label(at, "Example: higher-risk patient")
+    _click_by_label(at, "Estimate risk")
+    assert not at.exception
+    labels = at.session_state["explanation_labels"]
+    assert labels and not any("disposition" in l or "admission_source_" in l or "admission_type_" in l for l in labels), labels
+    assert any("Skilled nursing facility" in l for l in labels), labels

@@ -61,17 +61,20 @@ Notes
 - **GitHub itself cannot run it.** GitHub Pages serves only static web pages; this app needs Python and the model running on a server.
 - **Public hosting services** (Streamlit Community Cloud, Hugging Face Spaces) would make it reachable by anyone, so we are not using them until the team decides to publish.
 
-## What it looks like
+## What it looks like (v2, 6 Dec 2026)
 | Higher-risk example | Lower-risk example |
 |---|---|
 | ![higher-risk example](examples/03_higher_risk_example.png) | ![lower-risk example](examples/02_lower_risk_example.png) |
 
-More screenshots (start screen, the "not scored" case, the results tab) with captions: [`examples/`](examples/README.md).
+More screenshots (start screen and the two results tabs): [`examples/`](examples/README.md). The first version of the app, its tests, screenshots and README are kept unchanged in [`archive/v1/`](archive/README.md).
 
 ## What it shows
-- **Risk calculator:** form for the main fields known at discharge, with range checks. Output: calibrated risk %, risk band (low, moderate, high), the observed readmission rate for that band on unseen test patients, and the features that pushed the estimate up or down (SHAP). Patients who died or went to hospice are not scored (they were excluded from training).
-- **Example buttons** fill the form with a lower-risk and a higher-risk made-up patient so a reviewer can try the tool in one click.
-- **About, results and limits:** calibration curve and decision curve, a subgroup audit table (race, sex, age), test AUROC, AUPRC, sensitivity and accuracy (always shown together), the model comparison table, the full experiment log, and the limitations.
+- **Risk calculator:** the form (patient, this stay, past year and diabetes care) sits on the left and the result on the right. The result shows the calibrated risk %, the risk band on a colour scale with the patient and the average marked, and the readmission rate seen in that band among unseen test patients. Below, a chart shows the ten features that pushed the estimate up or down (SHAP), with coded values such as discharge destination written out in words. Patients who died or went to hospice are not scored, because they were excluded from training.
+- **Example and Reset buttons** fill the form with a lower-risk or higher-risk made-up patient, or restore the defaults.
+- **How well it works:** test AUROC, AUPRC, sensitivity, specificity and accuracy, the calibration and decision curves, the model comparison table and the full experiment log.
+- **Fairness and limits:** the subgroup audit (race, sex, age), the limitations, and the data source.
+
+v2 changed the layout only. The model, the inputs sent to it, the calibration and the bands are the same as v1, and `test_app.py` checks that both example patients get exactly the v1 estimate.
 
 ## Files
 | File | What it is |
@@ -81,7 +84,8 @@ More screenshots (start screen, the "not scored" case, the results tab) with cap
 | `model/catboost.cbm` | the trained model (about 1 MB) |
 | `model/config.json` | feature list, allowed values, calibration, risk bands, test metrics, model training date |
 | `assets/` | copies of the results tables the app displays |
-| `examples/` | screenshots of the interface with captions |
+| `examples/` | screenshots of the current interface |
+| `archive/v1/` | the first version of the app, kept unchanged |
 | `requirements.txt` | packages the app needs, pinned to the exact versions tested |
 
 ## Known bug (fix attempted, not confirmed live)
