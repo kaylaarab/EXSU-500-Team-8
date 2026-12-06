@@ -168,7 +168,7 @@ A step-by-step walk-through with Next/Back buttons:
 | 1 | Primary user | Transitions-of-care team, as recommended |
 | 2 | Suggested actions | Agreed, provided they follow current guidance. Wording now follows the ADA Standards of Care in Diabetes 2026, section 16 (follow-up within 1 month, or 1–2 weeks if diabetes medications changed) and the AHRQ minimum discharge plan; still shown as a draft for the clinical lead |
 | 3 | Worklist | Included, with the demo CSV upload ready for the demo |
-| 4 | Public deployment | Yes (Streamlit Community Cloud); see `README.md`, "Deploying" |
+| 4 | Public deployment | Yes (Streamlit Community Cloud), live at <https://exsu-500-team-8-readmission.streamlit.app/>; see `README.md` |
 | 5 | French review | French text reviewed and corrected by hand (6 Dec 2026, `i18n/FR_REVIEW.md`; DeepL was not used); still to be approved by a francophone clinician |
 | 6 | Sex, race, payer | Hidden in the clinician view (see `5_results/extended/hidden_vs_visible_attributes.csv`) |
 

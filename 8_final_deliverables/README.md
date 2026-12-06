@@ -14,7 +14,7 @@
 | — outline it was built from | [`manuscript_outline.md`](archive/manuscript_outline.md) | mapping to repo material, kept for reference |
 | 7-minute recorded presentation | [`presentation/`](presentation/) — script, slide deck notes | script numbers refreshed 2026-11-16; 10-slide deck built (link in `presentation/slide_deck_notes.md`) with the 3 result figures embedded and matching speaker notes; **still needed**: speaker-slot assignment (who presents which slide), the actual recording |
 | Repository (public release optional, +3%) | this repository | model card done; licence **proposed, not yet formally confirmed by the team**; statements drafted, pending member sign-off |
-| Interface (optional, +2% if public) | `../7_interface/` | v3 built (English/French), tests pass; **public deployment on Streamlit Community Cloud still to do** (steps in `7_interface/README.md`) |
+| Interface (optional, +2% if public) | `../7_interface/` | **public** at <https://exsu-500-team-8-readmission.streamlit.app/> (Streamlit Community Cloud, deployed 6 Dec 2026); English/French; tests pass |
 | Peer evaluation | submitted separately by each student on myCourses | each member |
 | Automated tests (repo hygiene / robustness) | [`test_pipeline_integrity.py`](test_pipeline_integrity.py), results in [`test_results.md`](test_results.md) | **run 2026-11-10**, found a real local reproducibility drift — see results |
 
