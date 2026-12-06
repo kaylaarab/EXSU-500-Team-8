@@ -1,0 +1,4 @@
+variant,auroc,auprc,d_auroc,d_auroc_lo,d_auroc_hi,d_auprc,d_auprc_lo,d_auprc_hi
+all features,0.6745,0.2234,0.0,0.0,0.0,0.0,0.0,0.0
+without payer_code,0.6726,0.2269,-0.0019,-0.0049,0.001,0.0035,-0.0006,0.0081
+without payer_code and medical_specialty,0.6682,0.2219,-0.0063,-0.0092,-0.0034,-0.0015,-0.0052,0.0029

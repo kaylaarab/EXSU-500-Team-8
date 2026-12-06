@@ -1,0 +1,71 @@
+scheme,seed,fold,model,n_test,shared_patients,auroc,auprc
+grouped (by patient),0,0,Logistic regression,16886,0,0.658,0.21741
+grouped (by patient),0,0,XGBoost,16886,0,0.67073,0.2324
+grouped (by patient),0,0,LightGBM,16886,0,0.66947,0.23155
+grouped (by patient),0,0,CatBoost,16886,0,0.66774,0.22902
+grouped (by patient),0,1,Logistic regression,16886,0,0.66411,0.2164
+grouped (by patient),0,1,XGBoost,16886,0,0.67235,0.21896
+grouped (by patient),0,1,LightGBM,16886,0,0.66388,0.22043
+grouped (by patient),0,1,CatBoost,16886,0,0.67585,0.23289
+grouped (by patient),0,2,Logistic regression,16886,0,0.66661,0.2139
+grouped (by patient),0,2,XGBoost,16886,0,0.67764,0.22694
+grouped (by patient),0,2,LightGBM,16886,0,0.6755,0.23311
+grouped (by patient),0,2,CatBoost,16886,0,0.67847,0.22784
+grouped (by patient),0,3,Logistic regression,16886,0,0.66663,0.22477
+grouped (by patient),0,3,XGBoost,16886,0,0.67592,0.23641
+grouped (by patient),0,3,LightGBM,16886,0,0.67608,0.23544
+grouped (by patient),0,3,CatBoost,16886,0,0.67878,0.24052
+grouped (by patient),0,4,Logistic regression,16886,0,0.66127,0.21215
+grouped (by patient),0,4,XGBoost,16886,0,0.67293,0.227
+grouped (by patient),0,4,LightGBM,16886,0,0.67005,0.23158
+grouped (by patient),0,4,CatBoost,16886,0,0.67157,0.22693
+row-level (leaky),0,0,Logistic regression,16886,5727,0.66409,0.21823
+row-level (leaky),0,0,CatBoost,16886,5727,0.67494,0.23101
+row-level (leaky),0,1,Logistic regression,16886,5721,0.67294,0.22335
+row-level (leaky),0,1,CatBoost,16886,5721,0.68386,0.23928
+row-level (leaky),0,2,Logistic regression,16886,5784,0.66476,0.22967
+row-level (leaky),0,2,CatBoost,16886,5784,0.67711,0.24848
+row-level (leaky),0,3,Logistic regression,16886,5715,0.66235,0.21
+row-level (leaky),0,3,CatBoost,16886,5715,0.67264,0.22141
+row-level (leaky),0,4,Logistic regression,16886,5670,0.65744,0.20708
+row-level (leaky),0,4,CatBoost,16886,5670,0.66941,0.22597
+grouped (by patient),1,0,Logistic regression,16886,0,0.66281,0.22134
+grouped (by patient),1,0,XGBoost,16886,0,0.67527,0.23249
+grouped (by patient),1,0,LightGBM,16886,0,0.67449,0.23558
+grouped (by patient),1,0,CatBoost,16886,0,0.6726,0.23394
+grouped (by patient),1,1,Logistic regression,16886,0,0.67743,0.23499
+grouped (by patient),1,1,XGBoost,16886,0,0.69243,0.24753
+grouped (by patient),1,1,LightGBM,16886,0,0.69075,0.24854
+grouped (by patient),1,1,CatBoost,16886,0,0.69161,0.24913
+grouped (by patient),1,2,Logistic regression,16886,0,0.65699,0.20813
+grouped (by patient),1,2,XGBoost,16886,0,0.66728,0.22244
+grouped (by patient),1,2,LightGBM,16886,0,0.67072,0.22327
+grouped (by patient),1,2,CatBoost,16886,0,0.67022,0.22589
+grouped (by patient),1,3,Logistic regression,16886,0,0.65906,0.21011
+grouped (by patient),1,3,XGBoost,16886,0,0.66953,0.21977
+grouped (by patient),1,3,LightGBM,16886,0,0.66732,0.21998
+grouped (by patient),1,3,CatBoost,16886,0,0.67015,0.22754
+grouped (by patient),1,4,Logistic regression,16886,0,0.6627,0.21088
+grouped (by patient),1,4,XGBoost,16886,0,0.66972,0.22692
+grouped (by patient),1,4,LightGBM,16886,0,0.66594,0.22302
+grouped (by patient),1,4,CatBoost,16886,0,0.66983,0.22405
+grouped (by patient),2,0,Logistic regression,16886,0,0.65882,0.20518
+grouped (by patient),2,0,XGBoost,16886,0,0.66841,0.21427
+grouped (by patient),2,0,LightGBM,16886,0,0.67157,0.2224
+grouped (by patient),2,0,CatBoost,16886,0,0.67092,0.21577
+grouped (by patient),2,1,Logistic regression,16886,0,0.67261,0.22292
+grouped (by patient),2,1,XGBoost,16886,0,0.6845,0.24004
+grouped (by patient),2,1,LightGBM,16886,0,0.67979,0.23546
+grouped (by patient),2,1,CatBoost,16886,0,0.68249,0.23573
+grouped (by patient),2,2,Logistic regression,16886,0,0.65702,0.21405
+grouped (by patient),2,2,XGBoost,16886,0,0.66815,0.23082
+grouped (by patient),2,2,LightGBM,16886,0,0.66282,0.22475
+grouped (by patient),2,2,CatBoost,16886,0,0.66944,0.22566
+grouped (by patient),2,3,Logistic regression,16886,0,0.66394,0.21705
+grouped (by patient),2,3,XGBoost,16886,0,0.67607,0.23347
+grouped (by patient),2,3,LightGBM,16886,0,0.67532,0.23262
+grouped (by patient),2,3,CatBoost,16886,0,0.67491,0.23851
+grouped (by patient),2,4,Logistic regression,16886,0,0.66096,0.22067
+grouped (by patient),2,4,XGBoost,16886,0,0.67424,0.23421
+grouped (by patient),2,4,LightGBM,16886,0,0.67137,0.23217
+grouped (by patient),2,4,CatBoost,16886,0,0.67272,0.23652
