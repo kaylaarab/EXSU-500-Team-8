@@ -2,8 +2,16 @@
 Step 21: patient-level 95% confidence intervals for every model in model_comparison.csv,
 and paired differences against CatBoost.
 
-Retrains each headline model with the settings used in scripts 02, 04, 05 and 06 (same split,
-same seeds), stores the test-set probabilities in data/preds_21.npz (git-ignored) so the bootstrap
+Retrains each headline model with the settings chosen on validation for the final pipeline (v3, see
+5_results/model_variations_log.md): XGBoost depth 5, 400 trees, lr 0.05 (script 02); CatBoost depth 4,
+lr 0.1 with early stopping on validation (script 05). The CatBoost row scores the saved deployed model
+(7_interface/model/catboost.cbm, built by script 17) instead of retraining it: CatBoost's early stopping
+stops at a different tree on different platforms (423 trees on the build machine, 308 on macOS arm64,
+test AUROC 0.677 vs 0.675), so loading the saved model makes Table I show exactly the model in the
+interface and model card, on any machine.
+Until 6 Dec 2026 this script hard-coded the earlier v1 settings (XGBoost lr 0.03; CatBoost depth 6, lr 0.03,
+791 iterations), so Table I did not show the validation-selected models.
+Same split and seeds; stores the test-set probabilities in data/preds_21_v3.npz (git-ignored) so the bootstrap
 can be rerun without retraining, then resamples PATIENTS (not encounters) with replacement.
 Reports AUROC, AUPRC, accuracy, sensitivity and specificity (threshold 0.5, as in the main table).
 Output: 5_results/main_models/model_comparison_patient_ci.csv and model_paired_differences.csv.
@@ -24,7 +32,7 @@ from sklearn.preprocessing import OneHotEncoder, StandardScaler
 from xgboost import XGBClassifier
 
 TARGET, ID = "readmit_30d", "patient_nbr"
-CACHE = Path("data/preds_21.npz")
+CACHE = Path("data/preds_21_v3.npz")
 N_BOOT = 1000
 OUT = Path("5_results/main_models")
 
@@ -49,15 +57,15 @@ def fit_all():
     P["Logistic Regression"] = lr.predict_proba(X_te)[:, 1]
     lr_va = lr.predict_proba(X_va)[:, 1]
     xg = Pipeline([("prep", prep()), ("clf", XGBClassifier(
-        max_depth=5, n_estimators=400, learning_rate=0.03, eval_metric="aucpr", subsample=0.8, colsample_bytree=0.8,
+        max_depth=5, n_estimators=400, learning_rate=0.05, eval_metric="aucpr", subsample=0.8, colsample_bytree=0.8,
         scale_pos_weight=pos_weight, random_state=42, n_jobs=-1))]).fit(X_tr, y_tr)
     P["XGBoost (tuned on val)"] = xg.predict_proba(X_te)[:, 1]
     xg_va = xg.predict_proba(X_va)[:, 1]
     # CatBoost: script 05 selects depth/lr on validation AUPRC with early stopping; script 06 records the winner
     cb_tr, cb_va, cb_te = (d.astype({c: str for c in cat_cols}) for d in (X_tr, X_va, X_te))
-    cb = CatBoostClassifier(depth=6, learning_rate=0.03, iterations=791, loss_function="Logloss", eval_metric="AUC",
-                            scale_pos_weight=pos_weight, random_seed=42, verbose=False)
-    cb.fit(Pool(cb_tr, y_tr, cat_features=cat_cols))
+    cb = CatBoostClassifier()
+    cb.load_model("7_interface/model/catboost.cbm")                     # deployed model (script 17)
+    assert cb.feature_names_ == list(cb_tr.columns), "deployed model expects different features"
     P["CatBoost (engineered features)"] = cb.predict_proba(Pool(cb_te, cat_features=cat_cols))[:, 1]
     cb_val = cb.predict_proba(Pool(cb_va, cat_features=cat_cols))[:, 1]
     # Ensemble: script 06 grid over weights, step 0.1, maximising validation AUPRC

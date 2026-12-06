@@ -80,9 +80,8 @@ This produces `data/diabetic_data.csv` (~19 MB) and `data/IDS_mapping.csv`.
 - **Tune on validation, report on test.** The test set is scored once per model.
 - **Metrics:** AUROC and AUPRC (primary, given class imbalance); sensitivity and
   specificity at a stated threshold of 0.5. Accuracy is always reported **together with** sensitivity and specificity, never alone: the always-"no" baseline scores 88.9% accuracy with 0% sensitivity.
-- **Uncertainty:** 95% bootstrap confidence intervals on the test set. The main
-  table uses encounter-level resampling; `scripts/07_sensitivity.py` adds
-  patient-level (cluster) bootstrap intervals, which are slightly wider.
+- **Uncertainty:** 95% confidence intervals from resampling patients (1,000
+  resamples) on the test set (`scripts/21_patient_level_cis.py`).
 - **Interpretability:** SHAP feature importance (`5_results/main_models/shap_summary.png`).
   Top drivers: prior-year inpatient visits, then discharge destination.
 - **Imbalance handling:** class weights. SMOTE-NC was tested as an ablation and was
@@ -97,26 +96,23 @@ This produces `data/diabetic_data.csv` (~19 MB) and `data/IDS_mapping.csv`.
 3. **Classical ML**: XGBoost, tuned on validation (depth, trees, learning rate).
 4. **Classical ML**: CatBoost with native categorical handling and engineered features.
 5. **Deep learning**: MLP on one-hot features.
-6. **Ensemble**: validation-tuned blend of XGBoost and CatBoost.
+6. **Ensemble**: blend of logistic regression, XGBoost and CatBoost, weights chosen on validation (0, 0.5, 0.5).
 
-All metrics below are at a fixed 0.5 probability threshold, from the patient-level-CI run
+All metrics below are at a fixed 0.5 probability threshold, from the patient-level run
 ([`5_results/main_models/model_comparison_patient_ci.csv`](5_results/main_models/model_comparison_patient_ci.csv)),
-matching the manuscript's Table I. (An earlier, slightly different XGBoost refit in
-[`5_results/main_models/model_comparison.csv`](5_results/main_models/model_comparison.csv) gave
-AUROC 0.672 / accuracy 0.682 / sensitivity 0.539 / specificity 0.700 — within normal run-to-run
-variance for an independently retrained model, not a threshold difference, but superseded by the
-numbers below for consistency with the manuscript.)
+re-run on 6 Dec 2026 with the settings chosen on validation; the CatBoost row is the deployed model.
+What changed and why: [`5_results/main_models/README.md`](5_results/main_models/README.md).
 
 | Model | AUROC | AUPRC | Accuracy | Sensitivity | Specificity |
 |---|---|---|---|---|---|
 | Baseline (majority-class) | 0.500 | 0.111 | 0.889 | 0.000 | 1.000 |
-| Logistic Regression | 0.668 | 0.214 | 0.670 | 0.547 | 0.685 |
-| XGBoost | 0.673 | 0.224 | 0.673 | 0.561 | 0.687 |
-| MLP | 0.668 | 0.222 | 0.616 | 0.617 | 0.616 |
-| CatBoost | 0.676 | 0.227 | 0.672 | 0.555 | 0.686 |
-| Ensemble | 0.676 | 0.228 | 0.674 | 0.560 | 0.688 |
+| Logistic Regression | 0.667 | 0.213 | 0.669 | 0.546 | 0.684 |
+| XGBoost | 0.673 | 0.227 | 0.680 | 0.551 | 0.696 |
+| MLP | 0.674 | 0.223 | 0.587 | 0.668 | 0.577 |
+| CatBoost | 0.677 | 0.228 | 0.671 | 0.555 | 0.685 |
+| Ensemble | 0.678 | 0.231 | 0.679 | 0.553 | 0.695 |
 
-95% CI on the best models is roughly +/-0.015; the models are statistically close.
+95% CI on the best models is roughly +/-0.016. CatBoost, XGBoost, the ensemble and the MLP are statistically tied; logistic regression is about 0.009 lower.
 `medical_specialty` and `payer_code` are kept (they add about +0.008 AUROC, paired 95% CI
 +0.005 to +0.011). Restricting to each patient's first
 encounter gives about 0.652, and patient-history features add about +0.007 (paired 95% CI +0.003 to +0.011).
