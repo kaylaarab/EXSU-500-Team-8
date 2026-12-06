@@ -1,0 +1,7 @@
+scheme,band,lower,upper,n,share,mean_predicted,observed_rate,rr_high_vs_low,rr_lo,rr_hi
+interface bands (validation 40th/80th percentiles),low,0.0,0.0823,6010,0.403,0.0599,0.0561,3.8925,3.3986,4.5029
+interface bands (validation 40th/80th percentiles),moderate,0.0823,0.1607,6012,0.4031,0.1139,0.1148,3.8925,3.3986,4.5029
+interface bands (validation 40th/80th percentiles),high,0.1607,1.0,2891,0.1939,0.2408,0.2183,3.8925,3.3986,4.5029
+tertiles (validation),T1 low,0.0,0.0752,5010,0.3359,0.0561,0.0513,3.5648,3.1208,4.1219
+tertiles (validation),T2 middle,0.0752,0.1222,4954,0.3322,0.0962,0.1001,3.5648,3.1208,4.1219
+tertiles (validation),T3 high,0.1222,1.0,4949,0.3319,0.1987,0.1829,3.5648,3.1208,4.1219

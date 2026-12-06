@@ -1,14 +1,19 @@
 # 2. Midterm report (due Mon 9 Nov 2026, 20% of the course grade)
 
+> **Folder layout (updated 6 Dec 2026):** the submitted midterm is kept here
+> (`EXSU500 Team8 Midterm paper (final version).docx/.pdf` and `midterm paper (final version).docx/.pdf`;
+> the team should confirm which pair was the one uploaded to myCourses). Every earlier draft was moved,
+> unchanged, to [`archive/`](archive/); the table below is the original record of those drafts.
+
 | File | What it is |
 |---|---|
-| [`Midterm_Report_Claude_Draft.docx`](Midterm_Report_Claude_Draft.docx) | **Current lead draft.** Complete, built to spec: IEEE two-column, all six required sections, 17 references. Trimmed to exactly what the midterm rubric scores — no results section (that content is saved for the final manuscript in `material_for_final_report.md`). Every item needing human sign-off (unread references, unassigned roles, draft statements) is highlighted yellow inside the file itself. |
+| [`Midterm_Report_Claude_Draft.docx`](archive/Midterm_Report_Claude_Draft.docx) | **Current lead draft.** Complete, built to spec: IEEE two-column, all six required sections, 17 references. Trimmed to exactly what the midterm rubric scores — no results section (that content is saved for the final manuscript in `material_for_final_report.md`). Every item needing human sign-off (unread references, unassigned roles, draft statements) is highlighted yellow inside the file itself. |
 | [`material_for_final_report.md`](material_for_final_report.md) | Results table, findings, and sensitivity-by-sex analysis removed from the midterm draft — not required until the final manuscript, kept here so nothing is lost |
-| [`midterm_report.docx`](midterm_report.docx) | Kayla's earlier working draft in the IEEE Word template |
-| [`Midterm report (2).docx`](Midterm%20report%20%282%29.docx) | Magalie's uploaded draft of the introduction and clinical significance (25 Oct) |
-| [`intro + lit review IEEE.docx`](intro%20%2B%20lit%20review%20IEEE.docx) | Kayla's IEEE-formatted introduction and literature review (about 2,800 words, 28 Oct) |
-| [`midterm report (3).docx`](midterm%20report%20%283%29.docx), [`Midterm report (4).docx`](Midterm%20report%20%284%29.docx) | Magalie's and Kayla's later versions of the introduction and clinical significance (27-28 Oct) |
-| [`midterm_draft_for_editing.md`](midterm_draft_for_editing.md) | Source draft text `Midterm_Report_Claude_Draft.docx` was built from, with the reference-read-status table |
+| [`midterm_report.docx`](archive/midterm_report.docx) | Kayla's earlier working draft in the IEEE Word template |
+| [`Midterm report (2).docx`](archive/Midterm%20report%20%282%29.docx) | Magalie's uploaded draft of the introduction and clinical significance (25 Oct) |
+| [`intro + lit review IEEE.docx`](archive/intro%20%2B%20lit%20review%20IEEE.docx) | Kayla's IEEE-formatted introduction and literature review (about 2,800 words, 28 Oct) |
+| [`midterm report (3).docx`](archive/midterm%20report%20%283%29.docx), [`Midterm report (4).docx`](archive/Midterm%20report%20%284%29.docx) | Magalie's and Kayla's later versions of the introduction and clinical significance (27-28 Oct) |
+| [`midterm_draft_for_editing.md`](archive/midterm_draft_for_editing.md) | Source draft text `Midterm_Report_Claude_Draft.docx` was built from, with the reference-read-status table |
 
 Content across these files has not yet been merged/reconciled by the team — `Midterm_Report_Claude_Draft.docx` is the one built to final spec and ready for review.
 

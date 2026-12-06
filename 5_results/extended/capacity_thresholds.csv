@@ -1,0 +1,4 @@
+capacity,threshold,share_flagged,sensitivity,sensitivity_lo,sensitivity_hi,ppv,ppv_lo,ppv_hi,npv,nne
+top 10% (cut chosen on validation),0.2125,0.101,0.2413,0.2125,0.2768,0.2656,0.2383,0.2957,0.9062,3.765
+top 20% (cut chosen on validation),0.1607,0.1939,0.3806,0.3517,0.4144,0.2183,0.1999,0.2385,0.9146,4.5816
+top 30% (cut chosen on validation),0.129,0.3003,0.5151,0.4864,0.5465,0.1907,0.1757,0.2061,0.923,5.2436
