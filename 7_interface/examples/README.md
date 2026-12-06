@@ -1,13 +1,18 @@
-# Screenshots of the interface (v2)
+# Screenshots of the interface (v3)
 
-Taken on 6 Dec 2026 from a local run (`streamlit run 7_interface/app.py`). The patients are the made-up examples behind the two example buttons.
+Taken on 6 Dec 2026 from a local run (`streamlit run 7_interface/app.py`) in a headless browser. All patients are made up;
+no real patient data is used anywhere in the app.
 
 | File | Screen |
 |---|---|
-| `01_start_screen.png` | first load, before any estimate |
-| `02_lower_risk_example.png` | lower-risk example after *Estimate risk* |
-| `03_higher_risk_example.png` | higher-risk example after *Estimate risk* (27.3%, high band) |
-| `04_how_well_it_works.png` | test metrics, calibration and decision curves, model comparison |
-| `05_fairness_and_limits.png` | subgroup audit and limitations |
+| `desktop_quick_check.png` | Quick risk check, higher-risk example, after *Estimate risk* (desktop) |
+| `desktop_patient.png` | Patient & family view for the same patient (desktop) |
+| `desktop_worklist.png` | Worklist with the made-up demo patients (desktop) |
+| `desktop_how_it_works.png` | How this works, one step of the walk-through (desktop) |
+| `iphone_fr_result.png` | Quick risk check result in French (iPhone size) |
+| `iphone_fr_patient.png` | Patient & family view in French (iPhone size) |
+| `worklist_demo_made_up.csv` | invented discharges for trying the Worklist upload |
 
-Screenshots of the first version are in [`../archive/v1/examples/`](../archive/v1/examples/README.md).
+Screenshots of earlier versions: [`../archive/v1/examples/`](../archive/v1/examples/README.md),
+[`../archive/v2/examples/`](../archive/v2/examples/README.md) and
+[`../archive/v3_draft_screenshots/`](../archive/v3_draft_screenshots/).

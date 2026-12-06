@@ -1,12 +1,12 @@
 # French review of the interface (manual review of translation)
 
-**What was reviewed:** `7_interface/i18n/strings.json` (136 strings) and the French option labels coded in
-`7_interface/app_v2.py` (lines 65–114), both from branch `claude/vibrant-ramanujan-suegds` (commit 5d03dda).
-The file is not on `main` or on this branch.
+**What was reviewed:** `7_interface/i18n/strings.json` (136 strings) and the French option labels coded in the
+app (then `app_v2.py` on branch `claude/vibrant-ramanujan-suegds`, now `7_interface/app.py`).
 
-**Status:** sections 1–3 are applied to `strings.json` on `claude/vibrant-ramanujan-suegds` (commit e1e80f8).
-The banner's second sentence was also given a subject: *Il a été entraîné… et n’a été validé…*.
-Section 4 (labels in `app_v2.py`) is not applied yet.
+**Status (6 Dec 2026): all sections applied.** Sections 1–3 in `strings.json`; the banner's second sentence was
+also given a subject (*Il a été entraîné… et n’a été validé…*). Section 4 in `app.py`: the option labels, plus
+French versions of the worklist "Problem" messages the app writes itself. The page title stays bilingual. Error
+text that comes from Python itself (for example a column missing from an uploaded CSV) is still in English.
 
 **Who reviewed it:** Claude, reading the English and French side by side, aiming at Québec French and OQLF usage.
 This is not a check by a francophone clinician. The file's own `_note` asks for one before any public use, and

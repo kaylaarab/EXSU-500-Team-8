@@ -1,0 +1,7 @@
+scheme,model,folds,auroc_mean,auroc_sd,auroc_p2_5,auroc_p97_5,auprc_mean,auprc_sd,diff_vs_catboost_mean,diff_vs_catboost_sd,folds_better_than_catboost,optimism_vs_grouped
+grouped (by patient),CatBoost,15,0.6745,0.0063,0.6683,0.6884,0.2313,0.0081,0.0,0.0,0,
+grouped (by patient),XGBoost,15,0.6743,0.0067,0.6676,0.6897,0.2296,0.0087,-0.0001,0.0021,7,
+grouped (by patient),LightGBM,15,0.6723,0.007,0.6632,0.6869,0.23,0.0077,-0.0021,0.0036,5,
+grouped (by patient),Logistic regression,15,0.6633,0.0058,0.657,0.6757,0.2167,0.0075,-0.0112,0.0017,0,
+row-level (leaky),CatBoost,5,0.6756,0.0054,0.6697,0.6832,0.2332,0.0108,0.0,0.0,0,0.0011
+row-level (leaky),Logistic regression,5,0.6643,0.0056,0.6579,0.6721,0.2177,0.0093,-0.0113,0.0009,0,0.001
