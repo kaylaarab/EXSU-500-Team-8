@@ -1,11 +1,12 @@
 # 8. Final deliverables (due Fri 11 Dec 2026, 45% of the course grade)
 
 > **Folder layout (updated 6 Dec 2026):** the current manuscript is
-> [`Final report - final model numbers (tracked changes).docx`](Final%20report%20-%20final%20model%20numbers%20(tracked%20changes).docx):
-> Siham's reviewed report with her comments kept, plus tracked changes (author "Claude") that add the adopted final
-> model (AUROC 0.685) and the shuffled-label test to the Abstract, Methods, Results, Table I, Discussion and Conclusion, and a Discussion sentence on the model-tuning
-> experiments (script 27: no significant AUROC gain).
-> Accept or reject each change in Word (Review > Track Changes); rejecting all of them gives back Siham's version exactly.
+> [`Final report - final model numbers (clean).docx`](Final%20report%20-%20final%20model%20numbers%20(clean).docx):
+> Siham's reviewed report (her comments kept) with all tracked changes of 6 Dec accepted: the adopted final model
+> (AUROC 0.685), the shuffled-label test, and a Discussion sentence on the model-tuning experiments (script 27).
+> The marked-up version showing each change is
+> [`archive/Final report - final model numbers (tracked changes).docx`](archive/Final%20report%20-%20final%20model%20numbers%20(tracked%20changes).docx);
+> a picture of every change is in [`manuscript_changes/`](manuscript_changes/).
 > Number sources: [`FINAL_MODEL_NUMBERS_TO_UPDATE.md`](FINAL_MODEL_NUMBERS_TO_UPDATE.md) and
 > [`../5_results/final_model/`](../5_results/final_model/). Earlier versions were moved, unchanged, to
 > [`archive/`](archive/): `Final report Siham Comments.docx` (before the final-model update), the per-section Word
