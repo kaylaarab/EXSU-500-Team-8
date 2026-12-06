@@ -1,0 +1,4 @@
+model,test_auroc,test_auprc,d_auroc,d_auroc_lo,d_auroc_hi,d_auprc,d_auprc_lo,d_auprc_hi,trees
+baseline (current features),0.6745,0.2234,0.0,0.0,0.0,0.0,0.0,0.0,184.0
+combined: history+elix+ccs+anypos+rawicd+meds+agemid,0.68701,0.23825,0.01251,0.00651,0.01849,0.01485,0.00512,0.02555,302.0
+combined without history: elix+ccs+anypos+rawicd+meds+agemid,0.67929,0.23027,0.00479,-0.00051,0.01006,0.00688,0.00018,0.01364,

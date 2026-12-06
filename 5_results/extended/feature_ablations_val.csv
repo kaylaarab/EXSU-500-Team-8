@@ -1,0 +1,16 @@
+model,block,n_features,val_auroc,val_auprc,d_auroc,d_lo,d_hi
+CatBoost,baseline,49,0.67814,0.24523,0.0,0.0,0.0
+CatBoost,history,53,0.68419,0.2522,0.00605,0.00145,0.01147
+CatBoost,elix,81,0.67938,0.24287,0.00124,-0.00293,0.00529
+CatBoost,ccs,52,0.68113,0.25199,0.00299,-8e-05,0.00659
+CatBoost,anypos,59,0.68004,0.24864,0.0019,-0.00103,0.00449
+CatBoost,rawicd,52,0.68265,0.25023,0.00451,0.00077,0.00859
+CatBoost,meds,55,0.67864,0.24836,0.00049,-0.00219,0.00309
+CatBoost,agemid,49,0.68103,0.24825,0.00289,-5e-05,0.00556
+CatBoost,inter,52,0.67787,0.24597,-0.00028,-0.00294,0.00269
+CatBoost,logcounts,53,0.67677,0.24851,-0.00138,-0.00375,0.00093
+Logistic regression,baseline,49,0.66922,0.22649,0.0,0.0,0.0
+Logistic regression,logcounts,53,0.66939,0.22594,0.00017,-0.00196,0.00221
+Logistic regression,agemid,49,0.67061,0.22756,0.00139,-0.00046,0.00361
+Logistic regression,elix,81,0.67128,0.22787,0.00207,-0.00195,0.00619
+Logistic regression,meds,55,0.66986,0.22688,0.00065,-5e-05,0.00137
